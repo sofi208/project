@@ -1,0 +1,63 @@
+
+[
+  {
+    "word": "arrive",
+    "translation": "прибувати",
+    "transcription": "/əˈraɪv/",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "category": "Travel",
+    "example": "The train arrives at six.",
+    "exampleTranslation": "Поїзд прибуває о шостій."
+  },
+  {
+    "word": "careful",
+    "translation": "обережний",
+    "transcription": "/ˈkeə.fəl/",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "category": "Descriptions",
+    "example": "Be careful with that glass.",
+    "exampleTranslation": "Будь обережним із тією склянкою."
+  },
+  {
+    "word": "discover",
+    "translation": "відкривати; знаходити",
+    "transcription": "/dɪˈskʌv.ər/",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "category": "Travel",
+    "example": "We want to discover new places.",
+    "exampleTranslation": "Ми хочемо відкривати нові місця."
+  },
+  {
+    "word": "improve",
+    "translation": "покращувати",
+    "transcription": "/ɪmˈpruːv/",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "category": "Learning",
+    "example": "I want to improve my English.",
+    "exampleTranslation": "Я хочу покращити свою англійську."
+  },
+  {
+    "word": "journey",
+    "translation": "подорож",
+    "transcription": "/ˈdʒɜː.ni/",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "category": "Travel",
+    "example": "The journey was long but fun.",
+    "exampleTranslation": "Подорож була довгою, але цікавою."
+  },
+  {
+    "word": "healthy",
+    "translation": "здоровий; корисний",
+    "transcription": "/ˈhel.θi/",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "category": "Health",
+    "example": "Fruit is healthy food.",
+    "exampleTranslation": "Фрукти — корисна їжа."
+  }
+]

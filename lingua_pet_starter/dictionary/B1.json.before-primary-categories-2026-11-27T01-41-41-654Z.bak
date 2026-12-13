@@ -1,0 +1,43 @@
+
+[
+  {
+    "word": "although",
+    "translation": "хоча",
+    "transcription": "/ɔːlˈðəʊ/",
+    "partOfSpeech": "conjunction",
+    "level": "B1",
+    "category": "Communication",
+    "example": "Although it was cold, we went outside.",
+    "exampleTranslation": "Хоча було холодно, ми вийшли надвір."
+  },
+  {
+    "word": "confident",
+    "translation": "впевнений",
+    "transcription": "/ˈkɒn.fɪ.dənt/",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "category": "Feelings",
+    "example": "She feels confident when speaking English.",
+    "exampleTranslation": "Вона почувається впевнено, коли говорить англійською."
+  },
+  {
+    "word": "environment",
+    "translation": "довкілля; середовище",
+    "transcription": "/ɪnˈvaɪ.rən.mənt/",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "category": "Nature",
+    "example": "We should protect the environment.",
+    "exampleTranslation": "Ми повинні захищати довкілля."
+  },
+  {
+    "word": "opportunity",
+    "translation": "можливість",
+    "transcription": "/ˌɒp.əˈtjuː.nə.ti/",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "category": "Education",
+    "example": "This is a great opportunity to learn.",
+    "exampleTranslation": "Це чудова можливість навчатися."
+  }
+]

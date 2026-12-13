@@ -1,0 +1,202 @@
+[
+  {
+    "word": "apple",
+    "translation": "яблуко",
+    "transcription": "/ˈæp.əl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "I eat an apple every day.",
+    "exampleTranslation": "Я їм яблуко щодня."
+  },
+  {
+    "word": "book",
+    "translation": "книга",
+    "transcription": "/bʊk/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "This is my favourite book.",
+    "exampleTranslation": "Це моя улюблена книга."
+  },
+  {
+    "word": "family",
+    "translation": "сім'я",
+    "transcription": "/ˈfæm.əl.i/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Family",
+    "example": "My family is very kind.",
+    "exampleTranslation": "Моя сім'я дуже добра."
+  },
+  {
+    "word": "friend",
+    "translation": "друг; подруга",
+    "transcription": "/frend/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "She is my best friend.",
+    "exampleTranslation": "Вона моя найкраща подруга."
+  },
+  {
+    "word": "house",
+    "translation": "будинок",
+    "transcription": "/haʊs/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Home",
+    "example": "Their house is big.",
+    "exampleTranslation": "Їхній будинок великий."
+  },
+  {
+    "word": "water",
+    "translation": "вода",
+    "transcription": "/ˈwɔː.tər/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "Can I have some water?",
+    "exampleTranslation": "Можна мені трохи води?"
+  },
+  {
+    "word": "beautiful",
+    "translation": "гарний; красивий",
+    "transcription": "/ˈbjuː.tɪ.fəl/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "It is a beautiful day.",
+    "exampleTranslation": "Сьогодні чудовий день."
+  },
+  {
+    "word": "happy",
+    "translation": "щасливий; радісний",
+    "transcription": "/ˈhæp.i/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Feelings",
+    "example": "I feel happy today.",
+    "exampleTranslation": "Сьогодні я почуваюся щасливим."
+  },
+  {
+    "word": "learn",
+    "translation": "вчити; навчатися",
+    "transcription": "/lɜːn/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Education",
+    "example": "I learn English at school.",
+    "exampleTranslation": "Я вивчаю англійську у школі."
+  },
+  {
+    "word": "play",
+    "translation": "грати",
+    "transcription": "/pleɪ/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Free time",
+    "example": "We play football after school.",
+    "exampleTranslation": "Ми граємо у футбол після школи."
+  },
+  {
+    "word": "arrive",
+    "translation": "прибувати",
+    "transcription": "/əˈraɪv/",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "category": "Travel",
+    "example": "The train arrives at six.",
+    "exampleTranslation": "Поїзд прибуває о шостій."
+  },
+  {
+    "word": "careful",
+    "translation": "обережний",
+    "transcription": "/ˈkeə.fəl/",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "category": "Descriptions",
+    "example": "Be careful with that glass.",
+    "exampleTranslation": "Будь обережним із тією склянкою."
+  },
+  {
+    "word": "discover",
+    "translation": "відкривати; знаходити",
+    "transcription": "/dɪˈskʌv.ər/",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "category": "Travel",
+    "example": "We want to discover new places.",
+    "exampleTranslation": "Ми хочемо відкривати нові місця."
+  },
+  {
+    "word": "improve",
+    "translation": "покращувати",
+    "transcription": "/ɪmˈpruːv/",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "category": "Learning",
+    "example": "I want to improve my English.",
+    "exampleTranslation": "Я хочу покращити свою англійську."
+  },
+  {
+    "word": "journey",
+    "translation": "подорож",
+    "transcription": "/ˈdʒɜː.ni/",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "category": "Travel",
+    "example": "The journey was long but fun.",
+    "exampleTranslation": "Подорож була довгою, але цікавою."
+  },
+  {
+    "word": "healthy",
+    "translation": "здоровий; корисний",
+    "transcription": "/ˈhel.θi/",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "category": "Health",
+    "example": "Fruit is healthy food.",
+    "exampleTranslation": "Фрукти — корисна їжа."
+  },
+  {
+    "word": "although",
+    "translation": "хоча",
+    "transcription": "/ɔːlˈðəʊ/",
+    "partOfSpeech": "conjunction",
+    "level": "B1",
+    "category": "Communication",
+    "example": "Although it was cold, we went outside.",
+    "exampleTranslation": "Хоча було холодно, ми вийшли надвір."
+  },
+  {
+    "word": "confident",
+    "translation": "впевнений",
+    "transcription": "/ˈkɒn.fɪ.dənt/",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "category": "Feelings",
+    "example": "She feels confident when speaking English.",
+    "exampleTranslation": "Вона почувається впевнено, коли говорить англійською."
+  },
+  {
+    "word": "environment",
+    "translation": "довкілля; середовище",
+    "transcription": "/ɪnˈvaɪ.rən.mənt/",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "category": "Nature",
+    "example": "We should protect the environment.",
+    "exampleTranslation": "Ми повинні захищати довкілля."
+  },
+  {
+    "word": "opportunity",
+    "translation": "можливість",
+    "transcription": "/ˌɒp.əˈtjuː.nə.ti/",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "category": "Education",
+    "example": "This is a great opportunity to learn.",
+    "exampleTranslation": "Це чудова можливість навчатися."
+  }
+]

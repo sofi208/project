@@ -1,0 +1,742 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f8fc">
+  <title>Lingua Pet — Learn English</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+
+  <aside class="sidebar">
+    <a class="brand" href="#" aria-label="Lingua Pet home">
+      <span class="brand-mark">✦</span>
+      <span>lingua<span class="brand-accent">pet</span></span>
+    </a>
+
+    <p class="nav-caption">MENU</p>
+
+    <nav class="main-nav">
+      <button class="nav-link active" data-view="home"><span>⌂</span> Головна</button>
+      <button class="nav-link" data-view="dictionary"><span>▤</span> Словник</button>
+      <button class="nav-link" data-view="learning"><span>✎</span> Навчання</button>
+      <button class="nav-link" data-view="pets"><span>♧</span> Улюбленці</button>
+      <button class="nav-link" data-view="shop"><span>◇</span> Магазин</button>
+      <button class="nav-link" data-view="progress"><span>▥</span> Мій прогрес</button>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="sidebar-tip">
+        <span class="tip-icon">✦</span>
+        <strong>Маленькі кроки — великі результати!</strong>
+        <p>Навчайся потроху щодня.</p>
+      </div>
+
+      <div class="profile-mini">
+        <div class="avatar">🌱</div>
+        <div>
+          <strong>Мій профіль</strong>
+          <small>Початківець</small>
+        </div>
+        <span class="more">···</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="topbar">
+      <div class="mobile-brand">
+        <span class="brand-mark">✦</span> linguapet
+      </div>
+
+      <div class="breadcrumb">
+        Мій простір <span>/</span>
+        <strong id="page-title">Головна</strong>
+      </div>
+
+      <div class="top-actions">
+        <div class="coin-pill">🪙 <strong id="coin-count">30</strong></div>
+        <button class="icon-button" aria-label="Сповіщення">♧</button>
+      </div>
+    </header>
+
+    <!-- ГОЛОВНА -->
+    <section class="view active-view" id="home-view">
+
+      <div class="welcome-row">
+        <div>
+          <p class="eyebrow">ВІТАЄМО У LINGUA PET!</p>
+          <h1>Привіт! Час вивчати <span>англійську</span> ✨</h1>
+          <p class="muted">Кожне нове слово — ще один крок до твоєї мети.</p>
+        </div>
+
+        <div class="date-chip">☀️ Твій навчальний простір</div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-copy">
+          <span class="hero-label">ТВОЯ МОВНА ПОДОРОЖ</span>
+          <h2>Твій прогрес починається тут!</h2>
+          <p>Вивчай слова, виконуй завдання та відкривай нових друзів.</p>
+          <button class="primary-button" data-go="learning">
+            Почати навчання <span>→</span>
+          </button>
+        </div>
+
+        <div class="hero-art">
+          <div class="sun"></div>
+          <div class="pet-blob">🦊</div>
+          <div class="sparkle sparkle-one">✦</div>
+          <div class="sparkle sparkle-two">✧</div>
+          <div class="hill hill-back"></div>
+          <div class="hill hill-front"></div>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">ТВІЙ РЕЗУЛЬТАТ</p>
+          <h2>Навчальна панель</h2>
+        </div>
+        <span class="muted small">Оновлюється під час навчання</span>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card">
+          <div class="stat-icon purple">▤</div>
+          <span class="stat-label">Слова у словнику</span>
+          <strong id="total-words">—</strong>
+          <small>Доступно для вивчення</small>
+        </article>
+
+        <article class="stat-card">
+          <div class="stat-icon green">✓</div>
+          <span class="stat-label">Вивчені слова</span>
+          <strong>0</strong>
+          <small>Твій шлях тільки починається</small>
+        </article>
+
+        <article class="stat-card">
+          <div class="stat-icon yellow">⚡</div>
+          <span class="stat-label">Досвід (XP)</span>
+          <strong>0</strong>
+          <small>Заробляй за заняття</small>
+        </article>
+
+        <article class="stat-card">
+          <div class="stat-icon pink">♧</div>
+          <span class="stat-label">Рівень</span>
+          <strong>A1</strong>
+          <small>Початковий рівень</small>
+        </article>
+      </div>
+
+      <div class="lower-grid">
+        <article class="panel lesson-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">ПЛАН НА СЬОГОДНІ</p>
+              <h3>Твої завдання</h3>
+            </div>
+            <span class="soft-tag">3 завдання</span>
+          </div>
+
+          <div class="task-row">
+            <span class="task-icon">📚</span>
+            <div><strong>Вивчи нові слова</strong><small>Познайомся з 5 словами</small></div>
+            <span class="task-reward">+5 🪙</span>
+          </div>
+
+          <div class="task-row">
+            <span class="task-icon">🧩</span>
+            <div><strong>Пройди мінітест</strong><small>Перевір свої знання</small></div>
+            <span class="task-reward">+5 🪙</span>
+          </div>
+
+          <div class="task-row">
+            <span class="task-icon">🔁</span>
+            <div><strong>Повтори слова</strong><small>Закріпи вивчене</small></div>
+            <span class="task-reward">+5 🪙</span>
+          </div>
+        </article>
+
+        <article class="panel pet-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">ТВІЙ МАЙБУТНІЙ ДРУГ</p>
+              <h3>Відкрий улюбленця</h3>
+            </div>
+            <span class="lock">♧</span>
+          </div>
+
+          <div class="pet-preview">🐾</div>
+          <p class="pet-description">
+            Виконуй навчальні завдання, збирай нагороди та відкривай милих персонажів.
+          </p>
+          <button class="secondary-button" data-go="pets">Переглянути улюбленців</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- СЛОВНИК -->
+    <section class="view" id="dictionary-view">
+
+      <div class="page-intro">
+        <p class="eyebrow">ТВОЯ КОЛЕКЦІЯ СЛІВ</p>
+        <h1>Англійський словник <span>📖</span></h1>
+        <p class="muted">
+          Вивчай слова зі словника або шукай нові англійські слова.
+        </p>
+      </div>
+
+      <!-- ВКЛАДКИ -->
+      <div class="dictionary-tabs">
+        <button class="dictionary-tab active" data-dictionary-tab="learning">
+          📚 Навчальний словник
+        </button>
+
+        <button class="dictionary-tab" data-dictionary-tab="lookup">
+          🔎 Знайти слово
+        </button>
+
+        <button class="dictionary-tab" data-dictionary-tab="saved">
+          ⭐ Мої слова
+        </button>
+      </div>
+
+      <!-- НАВЧАЛЬНИЙ СЛОВНИК -->
+      <div id="learning-dictionary-panel">
+
+        <div class="dictionary-toolbar">
+          <label class="search-box">
+            <span>⌕</span>
+            <input id="word-search" type="search" placeholder="Пошук англійського слова або перекладу...">
+          </label>
+
+          <select id="level-filter" aria-label="Рівень">
+            <option value="">Усі рівні</option>
+            <option>A1</option>
+            <option>A2</option>
+            <option>B1</option>
+          </select>
+
+          <select id="type-filter" aria-label="Частина мови">
+            <option value="">Усі частини мови</option>
+            <option value="noun">Іменник</option>
+            <option value="verb">Дієслово</option>
+            <option value="adjective">Прикметник</option>
+            <option value="adverb">Прислівник</option>
+            <option value="conjunction">Сполучник</option>
+          </select>
+
+          <select id="sort-filter" aria-label="Сортування">
+            <option value="alphabetical">За алфавітом</option>
+            <option value="level">За рівнем</option>
+          </select>
+        </div>
+
+        <div class="alphabet" id="alphabet-filter"></div>
+
+        <div class="dictionary-meta">
+          <span id="word-count">Завантаження словника...</span>
+          <span class="muted small">Почни з одного нового слова сьогодні 💚</span>
+        </div>
+
+        <div class="word-grid" id="word-grid"></div>
+        <div class="pagination" id="pagination"></div>
+      </div>
+
+      <!-- ПОШУК НОВОГО СЛОВА -->
+      <div id="lookup-dictionary-panel" hidden>
+
+        <div class="lookup-intro">
+          <h2>Знайди будь-яке англійське слово 🔎</h2>
+          <p class="muted">
+            Введи слово англійською, щоб побачити переклад,
+            транскрипцію та значення.
+          </p>
+        </div>
+
+        <div class="lookup-search">
+          <input
+            id="lookup-word"
+            type="search"
+            placeholder="Наприклад: beautiful, adventure, knowledge..."
+            autocomplete="off"
+          >
+
+          <button id="lookup-button" class="primary-button" type="button">
+            Знайти слово →
+          </button>
+        </div>
+
+        <p class="muted small" id="lookup-status" aria-live="polite"></p>
+
+        <div id="lookup-results" class="lookup-results"></div>
+      </div>
+
+      <!-- МОЇ СЛОВА -->
+      <div id="saved-dictionary-panel" hidden>
+        <div class="coming-panel">
+          <div>⭐</div>
+          <h2>Тут будуть твої слова</h2>
+          <p>
+            Зберігай цікаві слова із зовнішнього словника,
+            щоб повертатися до них під час навчання.
+          </p>
+        </div>
+      </div>
+
+    </section>
+
+  
+    
+
+<!-- НАВЧАННЯ -->
+<section class="view" id="learning-view">
+
+  <div class="page-intro">
+    <p class="eyebrow">ЧАС ПРАКТИКУВАТИСЯ</p>
+    <h1>Навчання <span>✏️</span></h1>
+    <p class="muted">Вивчай англійські слова за допомогою карток.</p>
+  </div>
+
+  <div class="learning-exercises">
+    <h2>Обери вправу 📚</h2>
+    <p class="muted">Тренуй англійську різними способами.</p>
+
+    <div class="exercise-menu">
+
+      <button type="button" class="exercise-card" onclick="showView('matching')">
+        <span>🔗</span>
+        <strong>З'єднай слова</strong>
+        <small>Поєднуй англійські слова з перекладами.</small>
+      </button>
+
+      <button type="button" class="exercise-card" onclick="showView('flashcards')">
+        <span>🃏</span>
+        <strong>Картки слів</strong>
+        <small>Вивчай англійські слова та їхні переклади.</small>
+      </button>
+
+      <button type="button" class="exercise-card" onclick="showView('quiz')">
+        <span>🧠</span>
+        <strong>Мінітест</strong>
+        <small>Перевір, наскільки добре ти запам'ятав слова.</small>
+      </button>
+
+      <button type="button" class="exercise-card" onclick="showView('speed')">
+        <span>⚡</span>
+        <strong>Швидкісний виклик</strong>
+        <small>Дай якомога більше правильних відповідей за 30 секунд.</small>
+      </button>
+
+      <button type="button" class="exercise-card" onclick="showView('writing')">
+        <span>✍️</span>
+        <strong>Напиши слово</strong>
+        <small>Відновлюй англійські слова за перекладом.</small>
+      </button>
+
+      <button type="button" class="exercise-card"
+        onclick="showView('stories')">
+        <span>📖</span>
+        <strong>Мініісторії</strong>
+        <small>Читай історії англійською та перевіряй розуміння.</small>
+      </button>
+
+      <button type="button" class="exercise-card" disabled>
+        <span>🏆</span>
+        <strong>Щоденний виклик</strong>
+        <small>Виконуй завдання та відстежуй прогрес. Скоро</small>
+      </button>
+
+      <button type="button" class="exercise-card" disabled>
+        <span>🧠</span>
+        <strong>Розумне повторення</strong>
+        <small>Повторюй слова, які складно запам'ятати. Скоро</small>
+      </button>
+
+    </div>
+  </div>
+
+</section>
+<!-- КІНЕЦЬ НАВЧАННЯ -->
+
+<!-- ОКРЕМИЙ ЕКРАН: З'ЄДНАЙ СЛОВА -->
+<section class="view" id="matching-view">
+
+  <button type="button" class="secondary-button"
+    onclick="showView('learning')">
+    ← Назад до навчання
+  </button>
+
+  <div class="page-intro">
+    <p class="eyebrow">ТРЕНУЙ СВОЮ ПАМ'ЯТЬ</p>
+    <h1>З'єднай слова 🔗</h1>
+    <p class="muted">
+      Обери англійське слово та знайди його правильний переклад.
+    </p>
+  </div>
+
+  <div class="matching-panel">
+    <p id="matching-progress">З'єднано: 0 із 5</p>
+
+    <div id="matching-game">
+      <div id="matching-english" class="matching-column"></div>
+      <div id="matching-ukrainian" class="matching-column"></div>
+    </div>
+
+    <p id="matching-feedback" class="muted"></p>
+
+    <div id="matching-result" hidden>
+      <h2>Чудова робота! 🎉</h2>
+      <p>Ти успішно з'єднав усі слова.</p>
+      <button type="button" id="matching-restart" class="primary-button">
+        Наступний раунд
+      </button>
+    </div>
+
+  </div>
+</section>
+<!-- КІНЕЦЬ ОКРЕМОГО ЕКРАНУ -->
+<!-- ОКРЕМА СТОРІНКА КАРТОК -->
+<section class="view" id="flashcards-view">
+
+  <button type="button" class="secondary-button"
+    onclick="showView('learning')">
+    ← Назад до навчання
+  </button>
+
+  <div class="page-intro">
+    <p class="eyebrow">ВИВЧАЙ НОВІ СЛОВА</p>
+    <h1>Картки слів 🃏</h1>
+    <p class="muted">Обирай режим навчання та перевіряй свої знання.</p>
+  </div>
+
+  <div class="flashcards-panel">
+
+  <div class="flashcards-controls">
+    <label for="flashcard-mode">Як хочеш навчатися?</label>
+    <select id="flashcard-mode">
+      <option value="all">Усі слова</option>
+      <option value="level">За рівнем</option>
+      <option value="category">За категорією</option>
+    </select>
+
+    <div id="flashcard-level-wrapper" hidden>
+      <label for="flashcard-level">Обери рівень</label>
+      <select id="flashcard-level">
+        <option value="">Обери рівень</option>
+        <option value="A1">A1 — Початковий</option>
+        <option value="A2">A2 — Нижче середнього</option>
+        <option value="B1">B1 — Середній</option>
+      </select>
+    </div>
+
+    <div id="flashcard-category-wrapper" hidden>
+      <label for="flashcard-category">Обери категорію</label>
+      <select id="flashcard-category">
+        <option value="">Завантаження категорій...</option>
+      </select>
+    </div>
+
+    <button type="button" id="flashcard-shuffle" class="secondary-button">
+      <span>🔀</span> Перемішати картки
+    </button>
+  </div>
+
+  <p id="flashcard-status" class="muted">
+    Обери режим навчання, щоб почати.
+  </p>
+
+  <div id="flashcard-area" hidden>
+    <p id="flashcard-counter" class="muted"></p>
+
+    <button type="button" id="flashcard" class="flashcard">
+      <span id="flashcard-hint">Натисни, щоб побачити переклад</span>
+      <strong id="flashcard-word"></strong>
+      <span id="flashcard-transcription"></span>
+      <span id="flashcard-translation" hidden></span>
+    </button>
+
+    <div class="flashcard-navigation">
+      <button type="button" id="flashcard-prev" class="secondary-button">
+        ← Назад
+      </button>
+      <button type="button" id="flashcard-next" class="primary-button">
+        Далі →
+      </button>
+    </div>
+  </div>
+
+</div>
+
+</section>
+<!-- МІНІТЕСТ -->
+<section class="view" id="quiz-view">
+
+  <button type="button" class="secondary-button"
+    onclick="showView('learning')">
+    ← Назад до навчання
+  </button>
+
+  <div class="page-intro">
+    <p class="eyebrow">ПЕРЕВІР СЕБЕ</p>
+    <h1>Мінітест 🧠</h1>
+    <p class="muted">Перевір, наскільки добре ти запам'ятав слова.</p>
+  </div>
+
+  <div class="quiz-panel">
+    <div class="quiz-controls">
+      <label for="quiz-level">Рівень складності</label>
+      <select id="quiz-level">
+        <option value="all">Усі рівні</option>
+        <option value="A1">A1 — Початковий</option>
+        <option value="A2">A2 — Нижче середнього</option>
+        <option value="B1">B1 — Середній</option>
+      </select>
+
+      <button type="button" id="quiz-start" class="primary-button">
+        Почати тест
+      </button>
+    </div>
+
+    <div id="quiz-area" hidden>
+      <p id="quiz-counter" class="muted"></p>
+      <h3 id="quiz-question">Обери правильний переклад:</h3>
+      <div id="quiz-options" class="quiz-options"></div>
+      <p id="quiz-feedback" class="muted"></p>
+      <button type="button" id="quiz-next" class="primary-button" hidden>
+        Наступне питання →
+      </button>
+    </div>
+
+    <div id="quiz-result" hidden>
+      <h3>Тест завершено! 🎉</h3>
+      <p id="quiz-score"></p>
+      <button type="button" id="quiz-restart" class="primary-button">
+        Пройти ще раз
+      </button>
+    </div>
+  </div>
+
+</section>
+<!-- ОКРЕМИЙ ЕКРАН: ШВИДКІСНИЙ ВИКЛИК -->
+<section class="view" id="speed-view">
+
+  <button type="button" class="secondary-button"
+    onclick="showView('learning')">
+    ← Назад до навчання
+  </button>
+
+  <div class="page-intro">
+    <p class="eyebrow">ПЕРЕВІР СВОЮ ШВИДКІСТЬ</p>
+    <h1>Швидкісний виклик ⚡</h1>
+    <p class="muted">Дай якомога більше правильних відповідей за 30 секунд!</p>
+  </div>
+
+  <div class="speed-panel">
+
+    <div class="speed-game-info">
+      <div class="speed-stat">
+        <span>Час</span>
+        <strong id="speed-timer">30</strong>
+      </div>
+
+      <div class="speed-stat">
+        <span>Бали</span>
+        <strong id="speed-score">0</strong>
+      </div>
+
+      <div class="speed-stat">
+        <span>Рекорд</span>
+        <strong id="speed-record">0</strong>
+      </div>
+    </div>
+
+    <button type="button" id="speed-start" class="primary-button">
+      Почати гру ⚡
+    </button>
+
+    <div id="speed-game-area" hidden>
+      <h3 id="speed-question"></h3>
+      <div id="speed-options" class="quiz-options"></div>
+      <p id="speed-feedback" class="muted"></p>
+    </div>
+
+    <div id="speed-result" hidden>
+      <h3>Час вийшов! 🎉</h3>
+      <p id="speed-final-score"></p>
+      <p id="speed-record-message"></p>
+
+      <button type="button" id="speed-restart" class="primary-button">
+        Спробувати ще раз
+      </button>
+    </div>
+
+  </div>
+
+</section>
+<!-- ОКРЕМИЙ ЕКРАН: НАПИШИ СЛОВО -->
+<section class="view" id="writing-view">
+
+  <button type="button" class="secondary-button"
+    onclick="showView('learning')">
+    ← Назад до навчання
+  </button>
+
+  <div class="page-intro">
+    <p class="eyebrow">ТРЕНУЙ СВОЮ ПАМ'ЯТЬ</p>
+    <h1>Напиши слово ✍️</h1>
+    <p class="muted">Прочитай переклад і введи відповідне англійське слово.</p>
+  </div>
+
+  <div class="speed-panel">
+    <div class="speed-game-info">
+      <div class="speed-stat">
+        <span>Бали</span>
+        <strong id="writing-score">0</strong>
+      </div>
+      <div class="speed-stat">
+        <span>Слів пройдено</span>
+        <strong id="writing-count">0</strong>
+      </div>
+    </div>
+
+    <button type="button" id="writing-start" class="primary-button">
+      Почати вправу ✍️
+    </button>
+
+    <div id="writing-game-area" hidden>
+      <h3 id="writing-question"></h3>
+
+      <input
+        type="text"
+        id="writing-answer"
+        placeholder="Введи англійське слово"
+        autocomplete="off"
+      >
+
+      <button type="button" id="writing-check" class="primary-button">
+        Перевірити
+      </button>
+
+      <p id="writing-feedback" class="muted"></p>
+    </div>
+
+    <div id="writing-result" hidden>
+      <h3>Вправу завершено! 🎉</h3>
+      <p id="writing-final-score"></p>
+      <button type="button" id="writing-restart" class="primary-button">
+        Спробувати ще раз
+      </button>
+    </div>
+  </div>
+
+</section>
+
+<!-- МІНІІСТОРІЇ -->
+<section class="view" id="stories-view">
+
+  <button type="button" class="secondary-button"
+    onclick="showView('learning')">
+    ← Назад до навчання
+  </button>
+
+  <div class="page-intro">
+    <p class="eyebrow">ЧИТАЙ ТА ВИВЧАЙ</p>
+    <h1>Мініісторії 📖</h1>
+    <p class="muted">
+      Читай англійською, перевіряй розуміння та вивчай нові слова.
+    </p>
+  </div>
+
+  <div class="speed-panel">
+    <div class="speed-game-info">
+      <div class="speed-stat">
+        <span>Завершено історій</span>
+        <strong id="stories-completed">0</strong>
+      </div>
+      <div class="speed-stat">
+        <span>Усього історій</span>
+        <strong id="stories-total">30</strong>
+      </div>
+    </div>
+
+    <div class="quiz-options">
+      <label for="stories-level">Рівень англійської</label>
+      <select id="stories-level">
+        <option value="A1">A1 — Початковий</option>
+        <option value="A2">A2 — Елементарний</option>
+        <option value="B1">B1 — Середній</option>
+      </select>
+    </div>
+
+    <div id="stories-list"></div>
+    <div id="story-content" hidden></div>
+  </div>
+
+</section>
+
+<!-- КІНЕЦЬ ОКРЕМОГО ЕКРАНУ -->
+
+    <!-- УЛЮБЛЕНЦІ -->
+    <section class="view" id="pets-view">
+      <div class="page-intro">
+        <p class="eyebrow">ТВОЇ МАЙБУТНІ ДРУЗІ</p>
+        <h1>Улюбленці <span>🐾</span></h1>
+        <p class="muted">Навчайся, щоб відкривати нових персонажів.</p>
+      </div>
+
+      <div class="coming-panel">
+        <div>🦊 🐰 🐱</div>
+        <h2>Кожен друг має свою історію</h2>
+        <p>Система відкриття улюбленців з'явиться після навчальних завдань.</p>
+      </div>
+    </section>
+
+    <!-- МАГАЗИН -->
+    <section class="view" id="shop-view">
+      <div class="page-intro">
+        <p class="eyebrow">ТВОЇ МАЙБУТНІ НАГОРОДИ</p>
+        <h1>Магазин <span>🛍️</span></h1>
+        <p class="muted">Збирай монетки та готуйся прикрашати свого улюбленця.</p>
+      </div>
+
+      <div class="coming-panel">
+        <div>🎀 🧢 👟</div>
+        <h2>Магазин скоро відкриється</h2>
+        <p>Спочатку створимо систему монеток та інвентар.</p>
+      </div>
+    </section>
+
+    <!-- ПРОГРЕС -->
+    <section class="view" id="progress-view">
+      <div class="page-intro">
+        <p class="eyebrow">ТВОЇ ДОСЯГНЕННЯ</p>
+        <h1>Мій прогрес <span>📈</span></h1>
+        <p class="muted">Відстежуй свій шлях від A1 до B1.</p>
+      </div>
+
+      <div class="coming-panel">
+        <div>🌱</div>
+        <h2>Тут зростатимуть твої результати</h2>
+        <p>Статистика запрацює разом із навчальними вправами.</p>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

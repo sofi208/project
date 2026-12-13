@@ -1,0 +1,303 @@
+
+[
+  {
+    "word": "animal",
+    "translation": "тварина",
+    "transcription": "/ˈæn.ɪ.məl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Animals",
+    "example": "My favourite animal is a cat.",
+    "exampleTranslation": "Моя улюблена тварина — кіт."
+  },
+  {
+    "word": "answer",
+    "translation": "відповідь; відповідати",
+    "transcription": "/ˈɑːn.sər/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Communication",
+    "example": "I know the answer.",
+    "exampleTranslation": "Я знаю відповідь."
+  },
+  {
+    "word": "ask",
+    "translation": "запитувати",
+    "transcription": "/ɑːsk/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Communication",
+    "example": "Can I ask you a question?",
+    "exampleTranslation": "Можна поставити тобі запитання?"
+  },
+  {
+    "word": "baby",
+    "translation": "немовля; малюк",
+    "transcription": "/ˈbeɪ.bi/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Family",
+    "example": "The baby is sleeping.",
+    "exampleTranslation": "Немовля спить."
+  },
+  {
+    "word": "bed",
+    "translation": "ліжко",
+    "transcription": "/bed/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Home",
+    "example": "My bed is very comfortable.",
+    "exampleTranslation": "Моє ліжко дуже зручне."
+  },
+  {
+    "word": "breakfast",
+    "translation": "сніданок",
+    "transcription": "/ˈbrek.fəst/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "I have breakfast at eight.",
+    "exampleTranslation": "Я снідаю о восьмій."
+  },
+  {
+    "word": "busy",
+    "translation": "зайнятий",
+    "transcription": "/ˈbɪz.i/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "My mother is busy today.",
+    "exampleTranslation": "Моя мама сьогодні зайнята."
+  },
+  {
+    "word": "cat",
+    "translation": "кіт; кішка",
+    "transcription": "/kæt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Animals",
+    "example": "The cat is under the table.",
+    "exampleTranslation": "Кіт під столом."
+  },
+  {
+    "word": "city",
+    "translation": "місто",
+    "transcription": "/ˈsɪt.i/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Places",
+    "example": "I live in a big city.",
+    "exampleTranslation": "Я живу у великому місті."
+  },
+  {
+    "word": "clean",
+    "translation": "чистий; прибирати",
+    "transcription": "/kliːn/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Daily routine",
+    "example": "I clean my room every Saturday.",
+    "exampleTranslation": "Я прибираю свою кімнату щосуботи."
+  },
+  {
+    "word": "close",
+    "translation": "закривати; близький",
+    "transcription": "/kləʊz/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Daily routine",
+    "example": "Please close the door.",
+    "exampleTranslation": "Будь ласка, зачини двері."
+  },
+  {
+    "word": "coffee",
+    "translation": "кава",
+    "transcription": "/ˈkɒf.i/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "My father drinks coffee every morning.",
+    "exampleTranslation": "Мій батько п'є каву щоранку."
+  },
+  {
+    "word": "country",
+    "translation": "країна",
+    "transcription": "/ˈkʌn.tri/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Travel",
+    "example": "Ukraine is a beautiful country.",
+    "exampleTranslation": "Україна — красива країна."
+  },
+  {
+    "word": "dance",
+    "translation": "танцювати; танець",
+    "transcription": "/dɑːns/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Free time",
+    "example": "They dance at the party.",
+    "exampleTranslation": "Вони танцюють на вечірці."
+  },
+  {
+    "word": "day",
+    "translation": "день",
+    "transcription": "/deɪ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Time",
+    "example": "Have a nice day!",
+    "exampleTranslation": "Гарного дня!"
+  },
+  {
+    "word": "drink",
+    "translation": "пити; напій",
+    "transcription": "/drɪŋk/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Food",
+    "example": "I drink tea in the evening.",
+    "exampleTranslation": "Я п'ю чай увечері."
+  },
+  {
+    "word": "easy",
+    "translation": "легкий; нескладний",
+    "transcription": "/ˈiː.zi/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "This exercise is easy.",
+    "exampleTranslation": "Ця вправа легка."
+  },
+  {
+    "word": "evening",
+    "translation": "вечір",
+    "transcription": "/ˈiːv.nɪŋ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Time",
+    "example": "I read books in the evening.",
+    "exampleTranslation": "Я читаю книжки ввечері."
+  },
+  {
+    "word": "flower",
+    "translation": "квітка",
+    "transcription": "/ˈflaʊ.ər/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Nature",
+    "example": "This flower is beautiful.",
+    "exampleTranslation": "Ця квітка красива."
+  },
+  {
+    "word": "food",
+    "translation": "їжа",
+    "transcription": "/fuːd/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "The food is delicious.",
+    "exampleTranslation": "Їжа смачна."
+  },
+  {
+    "word": "garden",
+    "translation": "сад",
+    "transcription": "/ˈɡɑː.dən/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Nature",
+    "example": "There are flowers in the garden.",
+    "exampleTranslation": "У саду є квіти."
+  },
+  {
+    "word": "give",
+    "translation": "давати",
+    "transcription": "/ɡɪv/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Daily routine",
+    "example": "Please give me your book.",
+    "exampleTranslation": "Будь ласка, дай мені свою книгу."
+  },
+  {
+    "word": "help",
+    "translation": "допомагати; допомога",
+    "transcription": "/help/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Communication",
+    "example": "Can you help me?",
+    "exampleTranslation": "Ти можеш мені допомогти?"
+  },
+  {
+    "word": "home",
+    "translation": "дім; домівка",
+    "transcription": "/həʊm/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Home",
+    "example": "I go home after school.",
+    "exampleTranslation": "Я йду додому після школи."
+  },
+  {
+    "word": "kind",
+    "translation": "добрий; привітний",
+    "transcription": "/kaɪnd/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "She is a kind person.",
+    "exampleTranslation": "Вона добра людина."
+  },
+  {
+    "word": "morning",
+    "translation": "ранок",
+    "transcription": "/ˈmɔː.nɪŋ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Time",
+    "example": "I wake up early in the morning.",
+    "exampleTranslation": "Я прокидаюся рано вранці."
+  },
+  {
+    "word": "music",
+    "translation": "музика",
+    "transcription": "/ˈmjuː.zɪk/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Free time",
+    "example": "I listen to music every day.",
+    "exampleTranslation": "Я слухаю музику щодня."
+  },
+  {
+    "word": "open",
+    "translation": "відкривати; відкритий",
+    "transcription": "/ˈəʊ.pən/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Daily routine",
+    "example": "Open your book, please.",
+    "exampleTranslation": "Відкрий свою книгу, будь ласка."
+  },
+  {
+    "word": "school",
+    "translation": "школа",
+    "transcription": "/skuːl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "My school is near my home.",
+    "exampleTranslation": "Моя школа розташована біля мого дому."
+  },
+  {
+    "word": "small",
+    "translation": "маленький; невеликий",
+    "transcription": "/smɔːl/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "They live in a small house.",
+    "exampleTranslation": "Вони живуть у маленькому будинку."
+  }
+]

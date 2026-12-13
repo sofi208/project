@@ -1,0 +1,196 @@
+
+[
+  {
+    "id": 1,
+    "level": "A1",
+    "title": "A New Friend",
+    "text": "Tom is a new student at school. He is a little shy. On Monday, he sits next to a boy named Ben. Ben smiles and says hello. They talk about football and music. After school, they walk home together. Tom is happy because he has a new friend.",
+    "translation": "Том — новий учень у школі. Він трохи сором'язливий. У понеділок він сідає поруч із хлопчиком на ім'я Бен. Бен усміхається і вітається. Вони розмовляють про футбол і музику. Після школи вони йдуть додому разом. Том щасливий, бо в нього з'явився новий друг.",
+    "vocabulary": [
+      { "word": "student", "translation": "учень" },
+      { "word": "shy", "translation": "сором'язливий" },
+      { "word": "next to", "translation": "поруч із" },
+      { "word": "smile", "translation": "усміхатися" },
+      { "word": "together", "translation": "разом" }
+    ],
+    "questions": [
+      {
+        "question": "Who is Tom?",
+        "options": ["A new student", "A teacher", "A doctor"],
+        "correct": 0,
+        "explanation": "На початку історії сказано, що Том — новий учень."
+      },
+      {
+        "question": "How does Tom feel at first?",
+        "options": ["Angry", "A little shy", "Very tired"],
+        "correct": 1,
+        "explanation": "У тексті сказано: He is a little shy."
+      },
+      {
+        "question": "What is the boy's name?",
+        "options": ["Sam", "Tom", "Ben"],
+        "correct": 2,
+        "explanation": "Том знайомиться з хлопчиком на ім'я Бен."
+      },
+      {
+        "question": "What do they talk about?",
+        "options": ["Football and music", "Food and films", "Books and animals"],
+        "correct": 0,
+        "explanation": "Вони розмовляють про футбол і музику."
+      },
+      {
+        "question": "Why is Tom happy?",
+        "options": ["He has a new bike", "He has a new friend", "He is at home"],
+        "correct": 1,
+        "explanation": "Том радий, тому що знайшов нового друга."
+      }
+    ]
+  },
+
+  {
+    "id": 2,
+    "level": "A1",
+    "title": "A Busy Saturday",
+    "text": "Emma wakes up early on Saturday. The sun is shining, and the weather is warm. She has breakfast with her family. Then she goes to the market with her mother. They buy apples, bread, milk and some flowers. Emma helps her mother carry the bags home. In the afternoon, she meets her friend Lucy in the park. They ride their bikes and play with a small dog. Later, Emma returns home and helps her father make dinner. They eat together and watch a funny film. Emma is tired but happy. It was a wonderful Saturday.",
+    "translation": "Емма прокидається рано в суботу. Сонце світить, і погода тепла. Вона снідає зі своєю родиною. Потім вона йде на ринок із мамою. Вони купують яблука, хліб, молоко та квіти. Емма допомагає мамі нести сумки додому. Після обіду вона зустрічається зі своєю подругою Люсі в парку. Вони катаються на велосипедах і граються з маленьким собакою. Пізніше Емма повертається додому та допомагає татові готувати вечерю. Вони їдять разом і дивляться кумедний фільм. Емма втомлена, але щаслива. Це була чудова субота.",
+    "vocabulary": [
+      { "word": "wake up", "translation": "прокидатися" },
+      { "word": "shining", "translation": "сяючий" },
+      { "word": "market", "translation": "ринок" },
+      { "word": "carry", "translation": "нести" },
+      { "word": "meet", "translation": "зустрічати" },
+      { "word": "ride a bike", "translation": "кататися на велосипеді" },
+      { "word": "tired", "translation": "втомлений" }
+    ],
+    "questions": [
+      {
+        "question": "What day is it?",
+        "options": ["Monday", "Saturday", "Friday"],
+        "correct": 1,
+        "explanation": "Історія починається словами: Emma wakes up early on Saturday."
+      },
+      {
+        "question": "Where does Emma go with her mother?",
+        "options": ["To the market", "To the cinema", "To school"],
+        "correct": 0,
+        "explanation": "Емма йде на ринок разом із мамою."
+      },
+      {
+        "question": "Who does Emma meet in the park?",
+        "options": ["Her sister", "Her teacher", "Her friend Lucy"],
+        "correct": 2,
+        "explanation": "У парку Емма зустрічає свою подругу Люсі."
+      },
+      {
+        "question": "What do the girls do in the park?",
+        "options": ["Read books", "Ride their bikes", "Cook dinner"],
+        "correct": 1,
+        "explanation": "Дівчата катаються на велосипедах і граються із собакою."
+      },
+      {
+        "question": "How does Emma feel at the end of the day?",
+        "options": ["Tired but happy", "Angry and sad", "Bored and lonely"],
+        "correct": 0,
+        "explanation": "Наприкінці історії сказано, що Емма втомлена, але щаслива."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "level": "A1",
+    "title": "The Lost Key",
+    "text": "It is Monday morning. Jack wants to go to school, but he cannot find his house key. He looks in his school bag and on the kitchen table. The key is not there. His little sister Lily wants to help him. She looks under the sofa and finds a small toy. Then she looks near the door. Suddenly, she sees something shiny under a chair. It is Jack's key! Jack is very happy and thanks his sister. He puts the key in his bag. Now he is ready for school. Lily smiles because she is a good helper.",
+    "translation": "Настав ранок понеділка. Джек хоче йти до школи, але не може знайти ключ від свого будинку. Він шукає у шкільному рюкзаку та на кухонному столі. Ключа там немає. Його молодша сестра Лілі хоче допомогти йому. Вона шукає під диваном і знаходить маленьку іграшку. Потім вона дивиться біля дверей. Раптом вона бачить щось блискуче під стільцем. Це ключ Джека! Джек дуже радий і дякує сестрі. Він кладе ключ у рюкзак. Тепер він готовий до школи. Лілі усміхається, бо вона хороша помічниця.",
+    "vocabulary": [
+      { "word": "key", "translation": "ключ" },
+      { "word": "find", "translation": "знаходити" },
+      { "word": "look for", "translation": "шукати" },
+      { "word": "under", "translation": "під" },
+      { "word": "suddenly", "translation": "раптом" },
+      { "word": "shiny", "translation": "блискучий" },
+      { "word": "helper", "translation": "помічник" }
+    ],
+    "questions": [
+      {
+        "question": "What does Jack want to do?",
+        "options": ["Go to school", "Go shopping", "Visit a friend"],
+        "correct": 0,
+        "explanation": "Джек хоче піти до школи."
+      },
+      {
+        "question": "What is Jack looking for?",
+        "options": ["His phone", "His house key", "His book"],
+        "correct": 1,
+        "explanation": "Джек не може знайти ключ від будинку."
+      },
+      {
+        "question": "Who helps Jack?",
+        "options": ["His mother", "His friend", "His sister Lily"],
+        "correct": 2,
+        "explanation": "Йому допомагає молодша сестра Лілі."
+      },
+      {
+        "question": "Where does Lily find the key?",
+        "options": ["Under a chair", "In the garden", "On the table"],
+        "correct": 0,
+        "explanation": "Лілі помічає ключ під стільцем."
+      },
+      {
+        "question": "Why does Lily smile?",
+        "options": ["She has a new toy", "She helps her brother", "She can go to school"],
+        "correct": 1,
+        "explanation": "Лілі радіє, що змогла допомогти братові."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "level": "A1",
+    "title": "A Day at the Zoo",
+    "text": "On Sunday, Peter visits the zoo with his grandparents. He loves animals and wants to see the lions. First, they visit the monkey house. The monkeys are funny. They jump, play and eat bananas. Then Peter sees two tall giraffes. They have long necks and eat green leaves. His favourite animals are elephants. One big elephant is playing with water. Peter takes some photos with his camera. His grandmother buys him an ice cream. Before they go home, Peter reads the names of the animals on the signs. He learns many new things. It is a great day for Peter.",
+    "translation": "У неділю Пітер відвідує зоопарк разом із бабусею та дідусем. Він любить тварин і хоче побачити левів. Спочатку вони відвідують будиночок мавп. Мавпи кумедні. Вони стрибають, граються та їдять банани. Потім Пітер бачить двох високих жирафів. У них довгі шиї, і вони їдять зелене листя. Улюблені тварини Пітера — слони. Один великий слон грається з водою. Пітер робить кілька фотографій своєю камерою. Бабуся купує йому морозиво. Перед поверненням додому Пітер читає назви тварин на табличках. Він дізнається багато нового. Це чудовий день для Пітера.",
+    "vocabulary": [
+      { "word": "zoo", "translation": "зоопарк" },
+      { "word": "grandparents", "translation": "бабуся та дідусь" },
+      { "word": "monkey", "translation": "мавпа" },
+      { "word": "giraffe", "translation": "жирафа" },
+      { "word": "neck", "translation": "шия" },
+      { "word": "elephant", "translation": "слон" },
+      { "word": "camera", "translation": "камера, фотоапарат" },
+      { "word": "sign", "translation": "табличка, знак" }
+    ],
+    "questions": [
+      {
+        "question": "Who does Peter visit the zoo with?",
+        "options": ["His friends", "His grandparents", "His classmates"],
+        "correct": 1,
+        "explanation": "Пітер відвідує зоопарк разом із бабусею та дідусем."
+      },
+      {
+        "question": "What do the monkeys eat?",
+        "options": ["Apples", "Carrots", "Bananas"],
+        "correct": 2,
+        "explanation": "У тексті сказано, що мавпи їдять банани."
+      },
+      {
+        "question": "Which animals have long necks?",
+        "options": ["Giraffes", "Lions", "Elephants"],
+        "correct": 0,
+        "explanation": "У жирафів довгі шиї."
+      },
+      {
+        "question": "What is Peter's favourite animal?",
+        "options": ["The monkey", "The elephant", "The giraffe"],
+        "correct": 1,
+        "explanation": "Улюблені тварини Пітера — слони."
+      },
+      {
+        "question": "What does Peter's grandmother buy him?",
+        "options": ["A toy", "A book", "An ice cream"],
+        "correct": 2,
+        "explanation": "Бабуся купує Пітеру морозиво."
+      }
+    ]
+  }
+
+]

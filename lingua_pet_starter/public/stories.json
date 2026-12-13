@@ -1,0 +1,1444 @@
+
+[
+  {
+    "id": 1,
+    "level": "A1",
+    "title": "A New Friend",
+    "text": "Tom is a new student at school. He is a little shy. On Monday, he sits next to a boy named Ben. Ben smiles and says hello. They talk about football and music. After school, they walk home together. Tom is happy because he has a new friend.",
+    "translation": "Том — новий учень у школі. Він трохи сором'язливий. У понеділок він сідає поруч із хлопчиком на ім'я Бен. Бен усміхається і вітається. Вони розмовляють про футбол і музику. Після школи вони йдуть додому разом. Том щасливий, бо в нього з'явився новий друг.",
+    "vocabulary": [
+      { "word": "student", "translation": "учень" },
+      { "word": "shy", "translation": "сором'язливий" },
+      { "word": "next to", "translation": "поруч із" },
+      { "word": "smile", "translation": "усміхатися" },
+      { "word": "together", "translation": "разом" }
+    ],
+    "questions": [
+      {
+        "question": "Who is Tom?",
+        "options": ["A new student", "A teacher", "A doctor"],
+        "correct": 0,
+        "explanation": "На початку історії сказано, що Том — новий учень."
+      },
+      {
+        "question": "How does Tom feel at first?",
+        "options": ["Angry", "A little shy", "Very tired"],
+        "correct": 1,
+        "explanation": "У тексті сказано: He is a little shy."
+      },
+      {
+        "question": "What is the boy's name?",
+        "options": ["Sam", "Tom", "Ben"],
+        "correct": 2,
+        "explanation": "Том знайомиться з хлопчиком на ім'я Бен."
+      },
+      {
+        "question": "What do they talk about?",
+        "options": ["Football and music", "Food and films", "Books and animals"],
+        "correct": 0,
+        "explanation": "Вони розмовляють про футбол і музику."
+      },
+      {
+        "question": "Why is Tom happy?",
+        "options": ["He has a new bike", "He has a new friend", "He is at home"],
+        "correct": 1,
+        "explanation": "Том радий, тому що знайшов нового друга."
+      }
+    ]
+  },
+
+  {
+    "id": 2,
+    "level": "A1",
+    "title": "A Busy Saturday",
+    "text": "Emma wakes up early on Saturday. The sun is shining, and the weather is warm. She has breakfast with her family. Then she goes to the market with her mother. They buy apples, bread, milk and some flowers. Emma helps her mother carry the bags home. In the afternoon, she meets her friend Lucy in the park. They ride their bikes and play with a small dog. Later, Emma returns home and helps her father make dinner. They eat together and watch a funny film. Emma is tired but happy. It was a wonderful Saturday.",
+    "translation": "Емма прокидається рано в суботу. Сонце світить, і погода тепла. Вона снідає зі своєю родиною. Потім вона йде на ринок із мамою. Вони купують яблука, хліб, молоко та квіти. Емма допомагає мамі нести сумки додому. Після обіду вона зустрічається зі своєю подругою Люсі в парку. Вони катаються на велосипедах і граються з маленьким собакою. Пізніше Емма повертається додому та допомагає татові готувати вечерю. Вони їдять разом і дивляться кумедний фільм. Емма втомлена, але щаслива. Це була чудова субота.",
+    "vocabulary": [
+      { "word": "wake up", "translation": "прокидатися" },
+      { "word": "shining", "translation": "сяючий" },
+      { "word": "market", "translation": "ринок" },
+      { "word": "carry", "translation": "нести" },
+      { "word": "meet", "translation": "зустрічати" },
+      { "word": "ride a bike", "translation": "кататися на велосипеді" },
+      { "word": "tired", "translation": "втомлений" }
+    ],
+    "questions": [
+      {
+        "question": "What day is it?",
+        "options": ["Monday", "Saturday", "Friday"],
+        "correct": 1,
+        "explanation": "Історія починається словами: Emma wakes up early on Saturday."
+      },
+      {
+        "question": "Where does Emma go with her mother?",
+        "options": ["To the market", "To the cinema", "To school"],
+        "correct": 0,
+        "explanation": "Емма йде на ринок разом із мамою."
+      },
+      {
+        "question": "Who does Emma meet in the park?",
+        "options": ["Her sister", "Her teacher", "Her friend Lucy"],
+        "correct": 2,
+        "explanation": "У парку Емма зустрічає свою подругу Люсі."
+      },
+      {
+        "question": "What do the girls do in the park?",
+        "options": ["Read books", "Ride their bikes", "Cook dinner"],
+        "correct": 1,
+        "explanation": "Дівчата катаються на велосипедах і граються із собакою."
+      },
+      {
+        "question": "How does Emma feel at the end of the day?",
+        "options": ["Tired but happy", "Angry and sad", "Bored and lonely"],
+        "correct": 0,
+        "explanation": "Наприкінці історії сказано, що Емма втомлена, але щаслива."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "level": "A1",
+    "title": "The Lost Key",
+    "text": "It is Monday morning. Jack wants to go to school, but he cannot find his house key. He looks in his school bag and on the kitchen table. The key is not there. His little sister Lily wants to help him. She looks under the sofa and finds a small toy. Then she looks near the door. Suddenly, she sees something shiny under a chair. It is Jack's key! Jack is very happy and thanks his sister. He puts the key in his bag. Now he is ready for school. Lily smiles because she is a good helper.",
+    "translation": "Настав ранок понеділка. Джек хоче йти до школи, але не може знайти ключ від свого будинку. Він шукає у шкільному рюкзаку та на кухонному столі. Ключа там немає. Його молодша сестра Лілі хоче допомогти йому. Вона шукає під диваном і знаходить маленьку іграшку. Потім вона дивиться біля дверей. Раптом вона бачить щось блискуче під стільцем. Це ключ Джека! Джек дуже радий і дякує сестрі. Він кладе ключ у рюкзак. Тепер він готовий до школи. Лілі усміхається, бо вона хороша помічниця.",
+    "vocabulary": [
+      { "word": "key", "translation": "ключ" },
+      { "word": "find", "translation": "знаходити" },
+      { "word": "look for", "translation": "шукати" },
+      { "word": "under", "translation": "під" },
+      { "word": "suddenly", "translation": "раптом" },
+      { "word": "shiny", "translation": "блискучий" },
+      { "word": "helper", "translation": "помічник" }
+    ],
+    "questions": [
+      {
+        "question": "What does Jack want to do?",
+        "options": ["Go to school", "Go shopping", "Visit a friend"],
+        "correct": 0,
+        "explanation": "Джек хоче піти до школи."
+      },
+      {
+        "question": "What is Jack looking for?",
+        "options": ["His phone", "His house key", "His book"],
+        "correct": 1,
+        "explanation": "Джек не може знайти ключ від будинку."
+      },
+      {
+        "question": "Who helps Jack?",
+        "options": ["His mother", "His friend", "His sister Lily"],
+        "correct": 2,
+        "explanation": "Йому допомагає молодша сестра Лілі."
+      },
+      {
+        "question": "Where does Lily find the key?",
+        "options": ["Under a chair", "In the garden", "On the table"],
+        "correct": 0,
+        "explanation": "Лілі помічає ключ під стільцем."
+      },
+      {
+        "question": "Why does Lily smile?",
+        "options": ["She has a new toy", "She helps her brother", "She can go to school"],
+        "correct": 1,
+        "explanation": "Лілі радіє, що змогла допомогти братові."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "level": "A1",
+    "title": "A Day at the Zoo",
+    "text": "On Sunday, Peter visits the zoo with his grandparents. He loves animals and wants to see the lions. First, they visit the monkey house. The monkeys are funny. They jump, play and eat bananas. Then Peter sees two tall giraffes. They have long necks and eat green leaves. His favourite animals are elephants. One big elephant is playing with water. Peter takes some photos with his camera. His grandmother buys him an ice cream. Before they go home, Peter reads the names of the animals on the signs. He learns many new things. It is a great day for Peter.",
+    "translation": "У неділю Пітер відвідує зоопарк разом із бабусею та дідусем. Він любить тварин і хоче побачити левів. Спочатку вони відвідують будиночок мавп. Мавпи кумедні. Вони стрибають, граються та їдять банани. Потім Пітер бачить двох високих жирафів. У них довгі шиї, і вони їдять зелене листя. Улюблені тварини Пітера — слони. Один великий слон грається з водою. Пітер робить кілька фотографій своєю камерою. Бабуся купує йому морозиво. Перед поверненням додому Пітер читає назви тварин на табличках. Він дізнається багато нового. Це чудовий день для Пітера.",
+    "vocabulary": [
+      { "word": "zoo", "translation": "зоопарк" },
+      { "word": "grandparents", "translation": "бабуся та дідусь" },
+      { "word": "monkey", "translation": "мавпа" },
+      { "word": "giraffe", "translation": "жирафа" },
+      { "word": "neck", "translation": "шия" },
+      { "word": "elephant", "translation": "слон" },
+      { "word": "camera", "translation": "камера, фотоапарат" },
+      { "word": "sign", "translation": "табличка, знак" }
+    ],
+    "questions": [
+      {
+        "question": "Who does Peter visit the zoo with?",
+        "options": ["His friends", "His grandparents", "His classmates"],
+        "correct": 1,
+        "explanation": "Пітер відвідує зоопарк разом із бабусею та дідусем."
+      },
+      {
+        "question": "What do the monkeys eat?",
+        "options": ["Apples", "Carrots", "Bananas"],
+        "correct": 2,
+        "explanation": "У тексті сказано, що мавпи їдять банани."
+      },
+      {
+        "question": "Which animals have long necks?",
+        "options": ["Giraffes", "Lions", "Elephants"],
+        "correct": 0,
+        "explanation": "У жирафів довгі шиї."
+      },
+      {
+        "question": "What is Peter's favourite animal?",
+        "options": ["The monkey", "The elephant", "The giraffe"],
+        "correct": 1,
+        "explanation": "Улюблені тварини Пітера — слони."
+      },
+      {
+        "question": "What does Peter's grandmother buy him?",
+        "options": ["A toy", "A book", "An ice cream"],
+        "correct": 2,
+        "explanation": "Бабуся купує Пітеру морозиво."
+      }
+    ]
+  },
+
+  {
+    "id": 5,
+    "level": "A1",
+    "title": "The School Garden",
+    "text": "It is Monday morning. Emma and her classmates are in the school garden. Their teacher, Mr Brown, gives them small tools and seeds. The children want to grow flowers and vegetables. Emma plants some carrots, and her friend Ben plants yellow flowers. They water the plants and clean the garden. Every Friday, the class visits the garden. After three weeks, small green leaves appear. The children are very happy. Mr Brown says that plants need water, sun and time. Emma takes a photo of the garden. She wants to show it to her family. Everyone is proud of their work.",
+    "translation": "Зараз ранок понеділка. Емма та її однокласники перебувають у шкільному саду. Їхній учитель, містер Браун, дає їм маленькі інструменти та насіння. Діти хочуть вирощувати квіти й овочі. Емма садить моркву, а її друг Бен садить жовті квіти. Вони поливають рослини та прибирають сад. Щоп'ятниці клас відвідує сад. Через три тижні з'являються маленькі зелені листочки. Діти дуже щасливі. Містер Браун каже, що рослинам потрібні вода, сонце та час. Емма фотографує сад. Вона хоче показати його своїй родині. Усі пишаються своєю роботою.",
+    "vocabulary": [
+      { "word": "garden", "translation": "сад" },
+      { "word": "classmate", "translation": "однокласник" },
+      { "word": "teacher", "translation": "учитель" },
+      { "word": "seed", "translation": "насіння" },
+      { "word": "plant", "translation": "садити; рослина" },
+      { "word": "water", "translation": "поливати; вода" },
+      { "word": "proud", "translation": "гордий" }
+    ],
+    "questions": [
+      {
+        "question": "When does the story take place?",
+        "options": ["Monday morning", "Saturday evening", "Friday afternoon"],
+        "correct": 0,
+        "explanation": "На початку історії сказано: It is Monday morning."
+      },
+      {
+        "question": "What does Emma plant?",
+        "options": ["Apples", "Carrots", "Roses"],
+        "correct": 1,
+        "explanation": "Емма садить моркву — Emma plants some carrots."
+      },
+      {
+        "question": "What does Ben plant?",
+        "options": ["Yellow flowers", "Carrots", "Trees"],
+        "correct": 0,
+        "explanation": "Бен садить жовті квіти."
+      },
+      {
+        "question": "How often does the class visit the garden?",
+        "options": ["Every day", "Every Sunday", "Every Friday"],
+        "correct": 2,
+        "explanation": "Клас відвідує сад щоп'ятниці."
+      },
+      {
+        "question": "What do plants need?",
+        "options": ["Water, sun and time", "Books and toys", "Milk and bread"],
+        "correct": 0,
+        "explanation": "Учитель пояснює, що рослинам потрібні вода, сонце та час."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "level": "A1",
+    "title": "A Rainy Day",
+    "text": "Tom wakes up on Saturday and looks out of the window. It is raining, and the sky is grey. He wants to play football in the park, but he cannot go outside. His mother gives him a book about animals. Tom reads about lions, elephants and monkeys. Then his little sister comes into the room. They decide to make a big paper house. They use coloured paper, glue and scissors. In the afternoon, they make hot chocolate and watch a funny film. Tom is happy. The rainy day is not boring after all.",
+    "translation": "Том прокидається в суботу та дивиться у вікно. Іде дощ, а небо сіре. Він хоче пограти у футбол у парку, але не може вийти на вулицю. Мама дає йому книжку про тварин. Том читає про левів, слонів і мавп. Потім до кімнати заходить його молодша сестра. Вони вирішують зробити великий паперовий будинок. Вони використовують кольоровий папір, клей і ножиці. Після обіду вони готують гарячий шоколад і дивляться смішний фільм. Том щасливий. Дощовий день виявляється зовсім не нудним.",
+    "vocabulary": [
+      { "word": "rain", "translation": "дощ" },
+      { "word": "sky", "translation": "небо" },
+      { "word": "outside", "translation": "надворі" },
+      { "word": "animal", "translation": "тварина" },
+      { "word": "decide", "translation": "вирішувати" },
+      { "word": "glue", "translation": "клей" },
+      { "word": "boring", "translation": "нудний" }
+    ],
+    "questions": [
+      {
+        "question": "What day is it?",
+        "options": ["Monday", "Saturday", "Thursday"],
+        "correct": 1,
+        "explanation": "Том прокидається в суботу — on Saturday."
+      },
+      {
+        "question": "Where does Tom want to play football?",
+        "options": ["At school", "In the garden", "In the park"],
+        "correct": 2,
+        "explanation": "Том хоче пограти у футбол у парку."
+      },
+      {
+        "question": "What book does his mother give him?",
+        "options": ["A book about animals", "A book about cars", "A story about pirates"],
+        "correct": 0,
+        "explanation": "Мама дає Тому книжку про тварин."
+      },
+      {
+        "question": "What do Tom and his sister make?",
+        "options": ["A paper house", "A cake", "A toy car"],
+        "correct": 0,
+        "explanation": "Діти вирішують зробити паперовий будинок."
+      },
+      {
+        "question": "What do they drink in the afternoon?",
+        "options": ["Orange juice", "Hot chocolate", "Tea"],
+        "correct": 1,
+        "explanation": "Після обіду вони готують гарячий шоколад."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "level": "A1",
+    "title": "A Birthday Surprise",
+    "text": "Today is Anna's birthday. She is twelve years old. In the morning, her parents give her a small box. Inside, she finds a beautiful blue watch. Anna loves it. After breakfast, she goes to school. Her friends say happy birthday and give her a card. At home, Anna helps her mother prepare dinner. In the evening, her grandparents and cousins come to visit. There is a chocolate cake on the table. Everyone sings a birthday song. Anna makes a wish and blows out the candles. She gets many presents and has a wonderful day.",
+    "translation": "Сьогодні день народження Анни. Їй дванадцять років. Вранці батьки дарують їй маленьку коробку. Усередині вона знаходить гарний синій годинник. Анні він дуже подобається. Після сніданку вона йде до школи. Її друзі вітають її з днем народження та дарують листівку. Вдома Анна допомагає мамі приготувати вечерю. Увечері приходять її бабуся з дідусем і двоюрідні брати та сестри. На столі стоїть шоколадний торт. Усі співають пісню до дня народження. Анна загадує бажання та задуває свічки. Вона отримує багато подарунків і чудово проводить день.",
+    "vocabulary": [
+      { "word": "birthday", "translation": "день народження" },
+      { "word": "parent", "translation": "один із батьків" },
+      { "word": "watch", "translation": "наручний годинник" },
+      { "word": "card", "translation": "листівка" },
+      { "word": "prepare", "translation": "готувати; підготовлювати" },
+      { "word": "present", "translation": "подарунок" },
+      { "word": "wish", "translation": "бажання" }
+    ],
+    "questions": [
+      {
+        "question": "How old is Anna?",
+        "options": ["Eleven", "Twelve", "Thirteen"],
+        "correct": 1,
+        "explanation": "У тексті сказано, що Анні дванадцять років."
+      },
+      {
+        "question": "What do her parents give her?",
+        "options": ["A blue watch", "A red bag", "A new book"],
+        "correct": 0,
+        "explanation": "У коробці Анна знаходить синій годинник."
+      },
+      {
+        "question": "What do her friends give her?",
+        "options": ["A cake", "A card", "A watch"],
+        "correct": 1,
+        "explanation": "Друзі дарують Анні листівку."
+      },
+      {
+        "question": "Who visits Anna in the evening?",
+        "options": ["Her teachers", "Her neighbours", "Her grandparents and cousins"],
+        "correct": 2,
+        "explanation": "Увечері до Анни приходять бабуся, дідусь і двоюрідні родичі."
+      },
+      {
+        "question": "What kind of cake is on the table?",
+        "options": ["Chocolate", "Apple", "Vanilla"],
+        "correct": 0,
+        "explanation": "На столі стоїть шоколадний торт."
+      }
+    ]
+  },
+
+  {
+    "id": 8,
+    "level": "A1",
+    "title": "My New Puppy",
+    "text": "Last Sunday, Jack and his father went to an animal shelter. Jack wanted a dog for a long time. He saw many dogs, but one small brown puppy came to him and moved its tail. Jack liked the puppy at once. His father spoke to the people at the shelter, and they took the puppy home. Jack called it Max. He gave Max some food and a soft bed. Every morning, Jack takes Max for a walk. They play in the garden after school. Max is now Jack's best friend, and Jack takes good care of him.",
+    "translation": "Минулої неділі Джек і його тато пішли до притулку для тварин. Джек давно хотів собаку. Він побачив багато собак, але одне маленьке коричневе цуценя підійшло до нього та завиляло хвостом. Джеку цуценя одразу сподобалося. Його тато поговорив із працівниками притулку, і вони забрали цуценя додому. Джек назвав його Максом. Він дав Максу трохи їжі та м'яке ліжко. Щоранку Джек виводить Макса на прогулянку. Після школи вони граються в саду. Тепер Макс — найкращий друг Джека, і Джек добре про нього піклується.",
+    "vocabulary": [
+      { "word": "puppy", "translation": "цуценя" },
+      { "word": "shelter", "translation": "притулок" },
+      { "word": "tail", "translation": "хвіст" },
+      { "word": "at once", "translation": "одразу" },
+      { "word": "soft", "translation": "м'який" },
+      { "word": "walk", "translation": "прогулянка" },
+      { "word": "take care of", "translation": "піклуватися про" }
+    ],
+    "questions": [
+      {
+        "question": "Where did Jack go last Sunday?",
+        "options": ["To a zoo", "To an animal shelter", "To a park"],
+        "correct": 1,
+        "explanation": "Джек і його тато пішли до притулку для тварин."
+      },
+      {
+        "question": "What colour was the puppy?",
+        "options": ["White", "Black", "Brown"],
+        "correct": 2,
+        "explanation": "У тексті сказано, що цуценя було маленьким і коричневим."
+      },
+      {
+        "question": "What name did Jack give the puppy?",
+        "options": ["Max", "Tom", "Lucky"],
+        "correct": 0,
+        "explanation": "Джек назвав цуценя Максом."
+      },
+      {
+        "question": "What does Jack do every morning?",
+        "options": ["Gives Max a bath", "Takes Max for a walk", "Buys Max a toy"],
+        "correct": 1,
+        "explanation": "Щоранку Джек виводить Макса на прогулянку."
+      },
+      {
+        "question": "Where do they play after school?",
+        "options": ["In the garden", "At school", "In the kitchen"],
+        "correct": 0,
+        "explanation": "Після школи Джек і Макс граються в саду."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "level": "A1",
+    "title": "A Visit to the Library",
+    "text": "Lucy loves reading books. On Wednesday, she goes to the library with her older brother, Peter. The library is near their school. It is a quiet and bright place. Lucy looks at the books about animals and chooses one about dolphins. Peter wants a book about space. A friendly librarian helps them find the books. They sit at a table and read for thirty minutes. Before they leave, they borrow the books with their library cards. Lucy is excited because she wants to read her new book at home. She says she will come back next week.",
+    "translation": "Люсі любить читати книжки. У середу вона йде до бібліотеки зі своїм старшим братом Пітером. Бібліотека розташована неподалік від їхньої школи. Це тихе та світле місце. Люсі розглядає книжки про тварин і вибирає одну про дельфінів. Пітер хоче книжку про космос. Привітна бібліотекарка допомагає їм знайти книжки. Вони сідають за стіл і читають тридцять хвилин. Перед тим як піти, вони беруть книжки додому за допомогою своїх читацьких квитків. Люсі радіє, тому що хоче прочитати нову книжку вдома. Вона каже, що повернеться наступного тижня.",
+    "vocabulary": [
+      { "word": "library", "translation": "бібліотека" },
+      { "word": "quiet", "translation": "тихий" },
+      { "word": "bright", "translation": "світлий" },
+      { "word": "choose", "translation": "обирати" },
+      { "word": "librarian", "translation": "бібліотекар" },
+      { "word": "borrow", "translation": "брати в борг; позичати" },
+      { "word": "next week", "translation": "наступного тижня" }
+    ],
+    "questions": [
+      {
+        "question": "When does Lucy go to the library?",
+        "options": ["On Monday", "On Wednesday", "On Sunday"],
+        "correct": 1,
+        "explanation": "Люсі відвідує бібліотеку в середу."
+      },
+      {
+        "question": "Who goes with Lucy?",
+        "options": ["Her mother", "Her friend", "Her older brother"],
+        "correct": 2,
+        "explanation": "До бібліотеки Люсі йде зі старшим братом Пітером."
+      },
+      {
+        "question": "What book does Lucy choose?",
+        "options": ["A book about dolphins", "A book about cars", "A book about space"],
+        "correct": 0,
+        "explanation": "Люсі обирає книжку про дельфінів."
+      },
+      {
+        "question": "What does Peter want to read about?",
+        "options": ["Animals", "Space", "Sport"],
+        "correct": 1,
+        "explanation": "Пітер хоче книжку про космос."
+      },
+      {
+        "question": "When will Lucy visit the library again?",
+        "options": ["Tomorrow", "Next month", "Next week"],
+        "correct": 2,
+        "explanation": "Люсі каже, що повернеться наступного тижня."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "level": "A1",
+    "title": "A Family Picnic",
+    "text": "It is a warm Sunday, and the Green family is going on a picnic. They drive to a beautiful park near a lake. Mum puts sandwiches, apples and juice into a basket. Dad takes a big blanket. Their children, Sam and Lily, bring a ball and a kite. They find a nice place under a tree and sit on the blanket. After lunch, Sam plays with the ball, and Lily flies her kite. Their parents walk near the lake. Later, they eat some fruit and take family photos. Everyone feels happy and relaxed. They want to have another picnic soon.",
+    "translation": "Зараз тепла неділя, і родина Грін вирушає на пікнік. Вони їдуть автомобілем до гарного парку біля озера. Мама кладе в кошик бутерброди, яблука та сік. Тато бере велику ковдру. Їхні діти, Сем і Лілі, беруть м'яч і повітряного змія. Вони знаходять гарне місце під деревом і сідають на ковдру. Після обіду Сем грається з м'ячем, а Лілі запускає повітряного змія. Їхні батьки гуляють біля озера. Пізніше вони їдять фрукти та фотографуються всією родиною. Усі почуваються щасливими та розслабленими. Вони хочуть скоро знову влаштувати пікнік.",
+    "vocabulary": [
+      { "word": "picnic", "translation": "пікнік" },
+      { "word": "lake", "translation": "озеро" },
+      { "word": "basket", "translation": "кошик" },
+      { "word": "blanket", "translation": "ковдра" },
+      { "word": "kite", "translation": "повітряний змій" },
+      { "word": "fly", "translation": "літати; запускати змія" },
+      { "word": "relaxed", "translation": "розслаблений, спокійний" }
+    ],
+    "questions": [
+      {
+        "question": "Where does the Green family go?",
+        "options": ["To a shopping centre", "To a park near a lake", "To the beach"],
+        "correct": 1,
+        "explanation": "Родина їде до парку біля озера."
+      },
+      {
+        "question": "What food does Mum put in the basket?",
+        "options": ["Sandwiches, apples and juice", "Pizza and ice cream", "Fish and rice"],
+        "correct": 0,
+        "explanation": "Мама кладе в кошик бутерброди, яблука та сік."
+      },
+      {
+        "question": "What does Dad take?",
+        "options": ["A chair", "A bicycle", "A big blanket"],
+        "correct": 2,
+        "explanation": "Тато бере велику ковдру."
+      },
+      {
+        "question": "What does Lily do after lunch?",
+        "options": ["She flies a kite", "She reads a book", "She swims"],
+        "correct": 0,
+        "explanation": "Після обіду Лілі запускає повітряного змія."
+      },
+      {
+        "question": "How does the family feel?",
+        "options": ["Angry and tired", "Happy and relaxed", "Sad and worried"],
+        "correct": 1,
+        "explanation": "Наприкінці історії сказано, що всі щасливі та розслаблені."
+      }
+    ]
+  }, 
+
+{
+  "id": 11,
+  "level": "A2",
+  "title": "The Weekend Without a Phone",
+  "text": "Last weekend, Daniel's parents suggested an unusual idea. They asked everyone in the family to spend Saturday without their phones. At first, Daniel was unhappy because he usually played games and watched videos in his free time. However, he decided to try it. In the morning, the family went cycling in the countryside. They stopped near a small lake and had lunch together. Daniel took pictures with an old camera instead of his phone. In the afternoon, he helped his father repair a bookshelf and played a board game with his younger sister. In the evening, they cooked pizza and watched the sunset from their garden. Daniel was surprised because he had enjoyed the day more than he expected. Before going to bed, he told his parents that they should do it again next month.",
+  "translation": "Минулого вихідного батьки Даніеля запропонували незвичайну ідею. Вони попросили всіх членів родини провести суботу без телефонів. Спочатку Даніель був незадоволений, тому що зазвичай грав в ігри та дивився відео у вільний час. Однак він вирішив спробувати. Вранці родина вирушила кататися на велосипедах за місто. Вони зупинилися біля невеликого озера та разом пообідали. Даніель фотографував старим фотоапаратом замість телефона. Після обіду він допоміг татові полагодити книжкову полицю та пограв у настільну гру з молодшою сестрою. Увечері вони приготували піцу та спостерігали за заходом сонця зі свого саду. Даніель здивувався, адже день йому сподобався більше, ніж він очікував. Перед сном він сказав батькам, що їм варто повторити це наступного місяця.",
+  "vocabulary": [
+    { "word": "suggest", "translation": "пропонувати" },
+    { "word": "unusual", "translation": "незвичайний" },
+    { "word": "countryside", "translation": "сільська місцевість" },
+    { "word": "instead of", "translation": "замість" },
+    { "word": "repair", "translation": "ремонтувати" },
+    { "word": "bookshelf", "translation": "книжкова полиця" },
+    { "word": "expect", "translation": "очікувати" }
+  ],
+  "questions": [
+    {
+      "question": "What did Daniel's parents suggest?",
+      "options": ["Going to another country", "Spending Saturday without phones", "Buying a new computer"],
+      "correct": 1,
+      "explanation": "Батьки запропонували провести суботу без телефонів."
+    },
+    {
+      "question": "Why was Daniel unhappy at first?",
+      "options": ["He wanted to use his phone", "He was ill", "He didn't like his family"],
+      "correct": 0,
+      "explanation": "Спочатку Даніель не хотів відмовлятися від ігор і відео на телефоні."
+    },
+    {
+      "question": "Where did the family stop during their cycling trip?",
+      "options": ["Near a lake", "At a shopping centre", "In a restaurant"],
+      "correct": 0,
+      "explanation": "Вони зупинилися біля невеликого озера."
+    },
+    {
+      "question": "What did Daniel do with his father?",
+      "options": ["Cooked dinner", "Repaired a bookshelf", "Played football"],
+      "correct": 1,
+      "explanation": "Даніель допоміг татові полагодити книжкову полицю."
+    },
+    {
+      "question": "What did Daniel think about the day?",
+      "options": ["It was boring", "It was too short", "He enjoyed it more than expected"],
+      "correct": 2,
+      "explanation": "День йому сподобався більше, ніж він очікував."
+    }
+  ]
+},
+{
+  "id": 12,
+  "level": "A2",
+  "title": "A New Student in Class",
+  "text": "On Monday morning, a new student joined Emma's class. Her name was Sofia, and she had recently moved to the town with her family. She looked nervous because she didn't know anyone. During the first lesson, Emma noticed that Sofia was sitting alone. At lunchtime, Emma invited her to sit with her and two other classmates. They talked about music, films and their favourite school subjects. Sofia said that she loved drawing and had taken art classes for three years. After school, Emma showed her the library, the sports hall and the nearest bus stop. Before they said goodbye, they exchanged phone numbers. A few days later, Sofia joined the school's art club. She was no longer worried about making friends. Emma was happy because a simple invitation had helped someone feel welcome.",
+  "translation": "У понеділок вранці до класу Емми приєдналася нова учениця. Її звали Софія, і нещодавно вона переїхала до міста разом із родиною. Вона виглядала схвильованою, тому що нікого не знала. Під час першого уроку Емма помітила, що Софія сидить сама. Під час обіду Емма запросила її сісти разом із нею та ще двома однокласниками. Вони розмовляли про музику, фільми та улюблені шкільні предмети. Софія сказала, що любить малювати та відвідувала художні заняття протягом трьох років. Після школи Емма показала їй бібліотеку, спортивну залу та найближчу автобусну зупинку. Перед прощанням вони обмінялися номерами телефонів. Через кілька днів Софія приєдналася до шкільного художнього гуртка. Вона більше не хвилювалася через пошук друзів. Емма була щаслива, адже просте запрошення допомогло комусь відчути себе бажаним гостем.",
+  "vocabulary": [
+    { "word": "join", "translation": "приєднуватися" },
+    { "word": "recently", "translation": "нещодавно" },
+    { "word": "notice", "translation": "помічати" },
+    { "word": "invite", "translation": "запрошувати" },
+    { "word": "exchange", "translation": "обмінюватися" },
+    { "word": "club", "translation": "гурток; клуб" },
+    { "word": "welcome", "translation": "бажаний; привітний" }
+  ],
+  "questions": [
+    {
+      "question": "When did Sofia join Emma's class?",
+      "options": ["On Friday", "On Monday", "On Wednesday"],
+      "correct": 1,
+      "explanation": "Софія приєдналася до класу в понеділок вранці."
+    },
+    {
+      "question": "Why did Sofia look nervous?",
+      "options": ["She had lost her bag", "She didn't know anyone", "She was late for school"],
+      "correct": 1,
+      "explanation": "Софія не знала нікого в новому класі."
+    },
+    {
+      "question": "What does Sofia love doing?",
+      "options": ["Drawing", "Swimming", "Cooking"],
+      "correct": 0,
+      "explanation": "Софія сказала, що любить малювати."
+    },
+    {
+      "question": "What did Emma show Sofia after school?",
+      "options": ["A cinema", "A shopping centre", "The library and sports hall"],
+      "correct": 2,
+      "explanation": "Емма показала бібліотеку, спортивну залу та автобусну зупинку."
+    },
+    {
+      "question": "What club did Sofia join?",
+      "options": ["A music club", "An art club", "A science club"],
+      "correct": 1,
+      "explanation": "Через кілька днів Софія приєдналася до художнього гуртка."
+    }
+  ]
+},
+{
+  "id": 13,
+  "level": "A2",
+  "title": "The Missing Backpack",
+  "text": "Yesterday, Mark had a very busy day at school. After his last lesson, he went to the library to finish his homework. When he was ready to leave, he couldn't find his backpack. He looked under the table and behind the chairs, but it wasn't there. Mark started to worry because his keys and school notebook were inside. He asked the librarian for help. She suggested checking the lost property office near the main entrance. Mark went there and found three bags on a shelf. Luckily, one of them was his. Another student had found it in the computer room and brought it to the office. Mark thanked the librarian and the student. On his way home, he decided to write his name and phone number inside his backpack.",
+  "translation": "Учора в Марка був дуже насичений день у школі. Після останнього уроку він пішов до бібліотеки, щоб закінчити домашнє завдання. Коли він уже збирався йти, то не зміг знайти свій рюкзак. Він подивився під столом і за стільцями, але рюкзака там не було. Марк почав хвилюватися, тому що всередині були його ключі та шкільний зошит. Він попросив бібліотекарку про допомогу. Вона запропонувала перевірити бюро знахідок біля головного входу. Марк пішов туди й побачив на полиці три сумки. На щастя, одна з них була його. Інший учень знайшов рюкзак у комп'ютерному класі та приніс його до бюро знахідок. Марк подякував бібліотекарці та учневі. Дорогою додому він вирішив написати своє ім'я та номер телефону всередині рюкзака.",
+  "vocabulary": [
+    { "word": "backpack", "translation": "рюкзак" },
+    { "word": "library", "translation": "бібліотека" },
+    { "word": "worry", "translation": "хвилюватися" },
+    { "word": "librarian", "translation": "бібліотекар" },
+    { "word": "suggest", "translation": "пропонувати" },
+    { "word": "luckily", "translation": "на щастя" },
+    { "word": "lost property", "translation": "бюро знахідок" }
+  ],
+  "questions": [
+    {
+      "question": "Where did Mark go after his last lesson?",
+      "options": ["To the library", "To the gym", "To the bus station"],
+      "correct": 0,
+      "explanation": "Після останнього уроку Марк пішов до бібліотеки."
+    },
+    {
+      "question": "What was inside Mark's backpack?",
+      "options": ["His lunch and jacket", "His keys and school notebook", "His sports shoes"],
+      "correct": 1,
+      "explanation": "У рюкзаку були ключі та шкільний зошит."
+    },
+    {
+      "question": "Where did the librarian suggest Mark should go?",
+      "options": ["To the computer room", "To the school office", "To the lost property office"],
+      "correct": 2,
+      "explanation": "Бібліотекарка порадила перевірити бюро знахідок."
+    },
+    {
+      "question": "Who found Mark's backpack?",
+      "options": ["Another student", "His teacher", "His brother"],
+      "correct": 0,
+      "explanation": "Рюкзак знайшов інший учень у комп'ютерному класі."
+    },
+    {
+      "question": "What did Mark decide to write inside his backpack?",
+      "options": ["His school timetable", "His name and phone number", "His favourite book"],
+      "correct": 1,
+      "explanation": "Марк вирішив написати всередині рюкзака своє ім'я та номер телефону."
+    }
+  ]
+},
+
+{
+  "id": 14,
+  "level": "A2",
+  "title": "A Trip to the Mountains",
+  "text": "Last summer, Olivia went to the mountains with her parents and younger brother. They stayed in a small wooden house near a village. Every morning, they had breakfast outside and enjoyed the fresh air. On the second day, they decided to climb a nearby mountain. The walk was quite difficult because the path was steep and rocky. Olivia wanted to stop several times, but her father encouraged her to continue. When they reached the top, they could see green forests, small villages and a beautiful river. They took many photos and ate sandwiches. On the way down, they met a family who had lost their map. Olivia's father helped them find the right path. The trip was tiring, but Olivia said it was one of the best holidays she had ever had.",
+  "translation": "Минулого літа Олівія поїхала в гори з батьками та молодшим братом. Вони зупинилися в маленькому дерев'яному будинку неподалік від села. Щоранку вони снідали надворі та насолоджувалися свіжим повітрям. Другого дня вони вирішили піднятися на сусідню гору. Прогулянка була досить складною, тому що стежка була крутою та кам'янистою. Олівія кілька разів хотіла зупинитися, але тато заохочував її продовжувати. Коли вони дісталися вершини, то побачили зелені ліси, маленькі села та красиву річку. Вони зробили багато фотографій і з'їли бутерброди. Дорогою вниз вони зустріли родину, яка загубила свою карту. Тато Олівії допоміг їм знайти правильний шлях. Подорож була виснажливою, але Олівія сказала, що це були одні з найкращих канікул у її житті.",
+  "vocabulary": [
+    { "word": "mountain", "translation": "гора" },
+    { "word": "wooden", "translation": "дерев'яний" },
+    { "word": "fresh air", "translation": "свіже повітря" },
+    { "word": "steep", "translation": "крутий" },
+    { "word": "rocky", "translation": "кам'янистий" },
+    { "word": "encourage", "translation": "заохочувати; підтримувати" },
+    { "word": "reach", "translation": "діставатися" }
+  ],
+  "questions": [
+    {
+      "question": "Where did Olivia go last summer?",
+      "options": ["To the seaside", "To the mountains", "To a big city"],
+      "correct": 1,
+      "explanation": "Минулого літа Олівія поїхала в гори."
+    },
+    {
+      "question": "Where did the family stay?",
+      "options": ["In a hotel", "In a tent", "In a small wooden house"],
+      "correct": 2,
+      "explanation": "Вони зупинилися в маленькому дерев'яному будинку."
+    },
+    {
+      "question": "Why was the walk difficult?",
+      "options": ["The path was steep and rocky", "It was very hot", "They had no food"],
+      "correct": 0,
+      "explanation": "Стежка була крутою та кам'янистою."
+    },
+    {
+      "question": "What could they see from the top?",
+      "options": ["A large airport", "Forests, villages and a river", "A busy railway station"],
+      "correct": 1,
+      "explanation": "З вершини вони побачили ліси, села та річку."
+    },
+    {
+      "question": "How did Olivia feel about the holiday?",
+      "options": ["She thought it was terrible", "She wanted to go home immediately", "She thought it was one of her best holidays"],
+      "correct": 2,
+      "explanation": "Олівія сказала, що це були одні з найкращих канікул у її житті."
+    }
+  ]
+},
+{
+  "id": 15,
+  "level": "A2",
+  "title": "The Cooking Competition",
+  "text": "Mia and her best friend Chloe decided to take part in a cooking competition at their school. They had one week to prepare a dish. Mia wanted to make a chocolate cake, while Chloe suggested making vegetable pasta. After discussing their ideas, they chose to prepare both dishes. They watched a few cooking videos and wrote a shopping list. On Saturday, they met at Mia's house and started cooking. At first, everything went well, but they accidentally added too much salt to the pasta. They decided to prepare it again. The cake was a success, and it looked beautiful. On Monday, they presented their food to the judges. They didn't win first prize, but they received a special award for teamwork. Both girls were proud because they had learned something new.",
+  "translation": "Мія та її найкраща подруга Хлоя вирішили взяти участь у кулінарному конкурсі в школі. У них був один тиждень, щоб підготувати страву. Мія хотіла зробити шоколадний торт, а Хлоя запропонувала приготувати овочеву пасту. Обговоривши свої ідеї, вони вирішили приготувати обидві страви. Вони подивилися кілька кулінарних відео та написали список покупок. У суботу вони зустрілися вдома в Мії та почали готувати. Спочатку все йшло добре, але випадково вони додали забагато солі до пасти. Вони вирішили приготувати її ще раз. Торт вдався і мав гарний вигляд. У понеділок вони представили свою їжу суддям. Вони не здобули перше місце, але отримали спеціальну нагороду за командну роботу. Обидві дівчини пишалися собою, адже навчилися чогось нового.",
+  "vocabulary": [
+    { "word": "competition", "translation": "змагання; конкурс" },
+    { "word": "take part", "translation": "брати участь" },
+    { "word": "suggest", "translation": "пропонувати" },
+    { "word": "dish", "translation": "страва" },
+    { "word": "accidentally", "translation": "випадково" },
+    { "word": "judge", "translation": "суддя" },
+    { "word": "teamwork", "translation": "командна робота" }
+  ],
+  "questions": [
+    {
+      "question": "Where was the cooking competition?",
+      "options": ["At Mia's house", "At their school", "In a restaurant"],
+      "correct": 1,
+      "explanation": "Дівчата брали участь у кулінарному конкурсі в школі."
+    },
+    {
+      "question": "What did Mia want to make?",
+      "options": ["A chocolate cake", "Vegetable soup", "Fruit salad"],
+      "correct": 0,
+      "explanation": "Мія хотіла зробити шоколадний торт."
+    },
+    {
+      "question": "What problem did they have with the pasta?",
+      "options": ["It was too cold", "They added too much salt", "They forgot to cook it"],
+      "correct": 1,
+      "explanation": "Вони випадково додали забагато солі."
+    },
+    {
+      "question": "What award did the girls receive?",
+      "options": ["The first prize", "The best cake award", "A special award for teamwork"],
+      "correct": 2,
+      "explanation": "Дівчата отримали спеціальну нагороду за командну роботу."
+    },
+    {
+      "question": "Why were Mia and Chloe proud?",
+      "options": ["They had learned something new", "They had won a lot of money", "They had finished school"],
+      "correct": 0,
+      "explanation": "Дівчата пишалися, тому що навчилися чогось нового."
+    }
+  ]
+}
+,
+{
+  "id": 16,
+  "level": "A2",
+  "title": "A Train Journey",
+  "text": "Last Saturday, Emma travelled to another city by train to visit her cousin. She had never travelled alone before, so she felt a little nervous. At the station, she checked the timetable and found her platform. The train arrived five minutes late, but Emma had enough time to find her seat. During the journey, she looked out of the window and watched small villages, green fields and rivers. An older woman sitting next to her started a conversation. She told Emma about the city and recommended a beautiful park near the centre. When Emma arrived, her cousin was waiting on the platform. They spent the afternoon walking around the city and visiting the park. Emma enjoyed the journey and decided that travelling by train was easier than she had expected.",
+  "translation": "Минулої суботи Емма поїхала потягом до іншого міста, щоб відвідати свою двоюрідну сестру. Раніше вона ніколи не подорожувала сама, тому трохи хвилювалася. На вокзалі вона перевірила розклад і знайшла свою платформу. Потяг прибув на п'ять хвилин пізніше, але Емма мала достатньо часу, щоб знайти своє місце. Під час подорожі вона дивилася у вікно та спостерігала за маленькими селами, зеленими полями й річками. Літня жінка, яка сиділа поруч, почала розмову. Вона розповіла Еммі про місто та порадила красивий парк неподалік від центру. Коли Емма приїхала, її двоюрідна сестра чекала на платформі. Вони провели день, гуляючи містом і відвідуючи парк. Еммі сподобалася подорож, і вона вирішила, що подорожувати потягом було легше, ніж вона очікувала.",
+  "vocabulary": [
+    { "word": "journey", "translation": "подорож" },
+    { "word": "platform", "translation": "платформа" },
+    { "word": "timetable", "translation": "розклад" },
+    { "word": "nervous", "translation": "схвильований, нервовий" },
+    { "word": "recommend", "translation": "рекомендувати" },
+    { "word": "arrive", "translation": "прибувати" }
+  ],
+  "questions": [
+    {
+      "question": "Why did Emma travel to another city?",
+      "options": ["To visit her cousin", "To go shopping", "To study at a school"],
+      "correct": 0,
+      "explanation": "На початку історії сказано, що Емма їхала відвідати свою двоюрідну сестру."
+    },
+    {
+      "question": "How did Emma feel before the journey?",
+      "options": ["Angry", "A little nervous", "Very bored"],
+      "correct": 1,
+      "explanation": "Вона трохи хвилювалася, тому що раніше ніколи не подорожувала сама."
+    },
+    {
+      "question": "What did Emma watch through the window?",
+      "options": ["Tall buildings only", "The sea and beaches", "Villages, fields and rivers"],
+      "correct": 2,
+      "explanation": "Під час подорожі вона спостерігала за селами, полями та річками."
+    },
+    {
+      "question": "What did the older woman recommend?",
+      "options": ["A beautiful park", "A train station", "A shopping centre"],
+      "correct": 0,
+      "explanation": "Жінка порадила Еммі красивий парк неподалік від центру міста."
+    },
+    {
+      "question": "What did Emma think about travelling by train?",
+      "options": ["It was too expensive", "It was easier than expected", "She never wanted to do it again"],
+      "correct": 1,
+      "explanation": "Наприкінці історії Емма вирішила, що подорож потягом була легшою, ніж вона очікувала."
+    }
+  ]
+},
+{
+  "id": 17,
+  "level": "A2",
+  "title": "Helping at the Animal Shelter",
+  "text": "Tom wanted to do something useful during his school holidays. One morning, he found information about a local animal shelter on the internet. He decided to visit it and ask if they needed volunteers. The manager welcomed him and explained what he could do. Tom helped clean the rooms, prepare food and take the dogs for short walks. At first, some dogs were afraid of him, but they soon became friendly. His favourite was a small brown dog called Max. Max had arrived at the shelter only a few days earlier and needed a new home. Tom visited the shelter every Saturday for a month. He also told his friends about the animals and shared their photos online. A family finally adopted Max. Tom felt proud because his free time had helped an animal find a loving home.",
+  "translation": "Том хотів зробити щось корисне під час шкільних канікул. Одного ранку він знайшов в інтернеті інформацію про місцевий притулок для тварин. Він вирішив відвідати його та запитати, чи потрібні їм волонтери. Керівник привітав його та пояснив, що він може робити. Том допомагав прибирати кімнати, готувати їжу та виводити собак на короткі прогулянки. Спочатку деякі собаки боялися його, але незабаром стали дружніми. Його улюбленцем був маленький коричневий собака на ім'я Макс. Макс прибув до притулку лише кілька днів тому і потребував нового дому. Том відвідував притулок щосуботи протягом місяця. Він також розповідав друзям про тварин і публікував їхні фотографії в інтернеті. Нарешті одна сім'я забрала Макса до себе. Том пишався собою, адже його вільний час допоміг тварині знайти люблячу домівку.",
+  "vocabulary": [
+    { "word": "shelter", "translation": "притулок" },
+    { "word": "volunteer", "translation": "волонтер" },
+    { "word": "manager", "translation": "керівник" },
+    { "word": "afraid", "translation": "наляканий" },
+    { "word": "adopt", "translation": "всиновлювати; забирати тварину додому" },
+    { "word": "proud", "translation": "гордий" }
+  ],
+  "questions": [
+    {
+      "question": "Why did Tom visit the animal shelter?",
+      "options": ["To buy a dog", "To ask about volunteering", "To meet his teacher"],
+      "correct": 1,
+      "explanation": "Том хотів дізнатися, чи потрібні притулку волонтери."
+    },
+    {
+      "question": "What jobs did Tom do at the shelter?",
+      "options": ["He cleaned rooms and walked dogs", "He painted pictures", "He repaired cars"],
+      "correct": 0,
+      "explanation": "Він прибирав кімнати, готував їжу та гуляв із собаками."
+    },
+    {
+      "question": "What was the name of Tom's favourite dog?",
+      "options": ["Charlie", "Max", "Bobby"],
+      "correct": 1,
+      "explanation": "Улюбленого маленького коричневого собаку звали Макс."
+    },
+    {
+      "question": "How did Tom help the animals online?",
+      "options": ["He sold their toys", "He wrote school essays", "He shared their photos"],
+      "correct": 2,
+      "explanation": "Том розповідав друзям про тварин і ділився їхніми фотографіями."
+    },
+    {
+      "question": "What happened to Max?",
+      "options": ["A family adopted him", "He ran away", "He moved to another shelter"],
+      "correct": 0,
+      "explanation": "Наприкінці історії одна сім'я забрала Макса до нового дому."
+    }
+  ]
+},
+{
+  "id": 18,
+  "level": "A2",
+  "title": "Learning to Take Photos",
+  "text": "Mia received a camera for her birthday. She was excited because she had always wanted to learn photography. At first, she took pictures of everything: flowers, buildings, food and even her shoes. Many photos were too dark or blurry, but Mia did not give up. She watched a few beginner videos and learned how to use natural light. Her brother also showed her how to choose interesting backgrounds. One Sunday, Mia went to a nearby park early in the morning. The light was soft, and there were very few people. She photographed birds, trees and a small lake. Later, she chose her five best pictures and showed them to her family. Everyone liked them, especially a photo of a bird sitting on a branch. Mia understood that good photography needed patience and practice. She decided to take her camera everywhere.",
+  "translation": "Мія отримала фотоапарат на день народження. Вона була схвильована, тому що завжди хотіла навчитися фотографувати. Спочатку вона фотографувала все: квіти, будівлі, їжу та навіть своє взуття. Багато фотографій були надто темними або розмитими, але Мія не здалася. Вона подивилася кілька відео для початківців і навчилася використовувати природне світло. Її брат також показав їй, як вибирати цікаве тло. Однієї неділі Мія рано-вранці пішла до найближчого парку. Світло було м'яким, а людей було дуже мало. Вона фотографувала птахів, дерева та маленьке озеро. Пізніше вона вибрала п'ять найкращих фотографій і показала їх своїй родині. Усім вони сподобалися, особливо фотографія птаха, який сидів на гілці. Мія зрозуміла, що хороша фотографія потребує терпіння та практики. Вона вирішила всюди брати із собою фотоапарат.",
+  "vocabulary": [
+    { "word": "photography", "translation": "фотографія, фотографування" },
+    { "word": "blurry", "translation": "розмитий" },
+    { "word": "natural light", "translation": "природне світло" },
+    { "word": "background", "translation": "тло, фон" },
+    { "word": "branch", "translation": "гілка" },
+    { "word": "patience", "translation": "терпіння" }
+  ],
+  "questions": [
+    {
+      "question": "What did Mia receive for her birthday?",
+      "options": ["A camera", "A bicycle", "A laptop"],
+      "correct": 0,
+      "explanation": "На початку історії сказано, що Мія отримала фотоапарат."
+    },
+    {
+      "question": "What problem did some of her first photos have?",
+      "options": ["They were too expensive", "They were too dark or blurry", "They had no colours"],
+      "correct": 1,
+      "explanation": "Її перші фотографії часто були надто темними або розмитими."
+    },
+    {
+      "question": "Who helped Mia choose interesting backgrounds?",
+      "options": ["Her teacher", "Her friend", "Her brother"],
+      "correct": 2,
+      "explanation": "Її брат показав їй, як вибирати цікаве тло."
+    },
+    {
+      "question": "When did Mia visit the park?",
+      "options": ["Early on Sunday morning", "Late on Friday evening", "On Saturday afternoon"],
+      "correct": 0,
+      "explanation": "Мія пішла до парку рано-вранці в неділю."
+    },
+    {
+      "question": "What did Mia learn about photography?",
+      "options": ["It needs expensive equipment", "It needs patience and practice", "It is always easy"],
+      "correct": 1,
+      "explanation": "Мія зрозуміла, що для хорошої фотографії потрібні терпіння та практика."
+    }
+  ]
+},
+{
+  "id": 19,
+  "level": "A2",
+  "title": "The School Project",
+  "text": "Our English teacher gave us a group project about interesting places in our country. I worked with three classmates. We decided to prepare a presentation about a small historic town near the mountains. First, we searched for information in books and on the internet. Then we chose the most interesting facts and found some old photographs. Everyone had a different task. I wrote the introduction, Anna prepared the pictures, and Mark checked the information. On Thursday, we met after school to practise our presentation. At first, we spoke too quietly and forgot some important details. We tried again and helped each other. On Friday, we presented our work to the class. Our teacher said that the presentation was clear and well organised. We were happy because we had worked together and finished everything on time.",
+  "translation": "Наш учитель англійської мови дав нам груповий проєкт про цікаві місця нашої країни. Я працював із трьома однокласниками. Ми вирішили підготувати презентацію про маленьке історичне містечко біля гір. Спочатку ми шукали інформацію в книжках та інтернеті. Потім вибрали найцікавіші факти й знайшли старі фотографії. У кожного було окреме завдання. Я написав вступ, Анна підготувала зображення, а Марк перевірив інформацію. У четвер ми зустрілися після уроків, щоб потренувати презентацію. Спочатку ми говорили надто тихо та забули деякі важливі деталі. Ми спробували ще раз і допомогли одне одному. У п'ятницю ми представили свою роботу класу. Учитель сказав, що презентація була зрозумілою та добре організованою. Ми були щасливі, тому що працювали разом і завершили все вчасно.",
+  "vocabulary": [
+    { "word": "project", "translation": "проєкт" },
+    { "word": "presentation", "translation": "презентація" },
+    { "word": "historic", "translation": "історичний" },
+    { "word": "classmate", "translation": "однокласник" },
+    { "word": "introduction", "translation": "вступ" },
+    { "word": "on time", "translation": "вчасно" }
+  ],
+  "questions": [
+    {
+      "question": "What was the school project about?",
+      "options": ["Interesting places in their country", "Famous sports stars", "Healthy food"],
+      "correct": 0,
+      "explanation": "Учитель дав групі проєкт про цікаві місця їхньої країни."
+    },
+    {
+      "question": "How many classmates worked with the narrator?",
+      "options": ["One", "Three", "Five"],
+      "correct": 1,
+      "explanation": "Оповідач працював із трьома однокласниками."
+    },
+    {
+      "question": "What was Anna responsible for?",
+      "options": ["Writing the introduction", "Checking the information", "Preparing the pictures"],
+      "correct": 2,
+      "explanation": "Анна відповідала за підготовку зображень."
+    },
+    {
+      "question": "When did the group practise?",
+      "options": ["On Thursday after school", "On Monday morning", "On Friday evening"],
+      "correct": 0,
+      "explanation": "Група зустрілася для тренування в четвер після уроків."
+    },
+    {
+      "question": "Why were the students happy?",
+      "options": ["They did not have homework", "They finished the project together and on time", "They won a sports competition"],
+      "correct": 1,
+      "explanation": "Вони були задоволені спільною роботою та тим, що все завершили вчасно."
+    }
+  ]
+},
+{
+  "id": 20,
+  "level": "A2",
+  "title": "A Surprise in the Garden",
+  "text": "One warm afternoon, Daniel was helping his grandmother in the garden. They were moving some old flowerpots when Daniel noticed a small metal box under a wooden bench. It was covered with dust, and nobody knew how long it had been there. His grandmother carefully opened it. Inside, they found several old photographs, a little notebook and a silver button. The photographs showed Daniel's grandmother when she was a child. She smiled and told him stories about her old friends and their games. The notebook belonged to her brother, who had written down funny memories from their childhood. Daniel listened with great interest. His grandmother decided to keep the things in a safe place. Before they finished working, Daniel took a photo of the box. He wanted to remember this special afternoon and the stories he had heard.",
+  "translation": "Одного теплого дня Деніел допомагав бабусі в саду. Вони пересували старі квіткові горщики, коли Деніел помітив маленьку металеву коробку під дерев'яною лавкою. Вона була вкрита пилом, і ніхто не знав, як довго вона там лежала. Його бабуся обережно відкрила її. Усередині вони знайшли кілька старих фотографій, маленький блокнот і срібний ґудзик. На фотографіях була бабуся Деніела в дитинстві. Вона усміхнулася та розповіла йому історії про своїх давніх друзів та їхні ігри. Блокнот належав її братові, який записував кумедні спогади з їхнього дитинства. Деніел слухав із великим інтересом. Бабуся вирішила зберігати ці речі в безпечному місці. Перед завершенням роботи Деніел сфотографував коробку. Він хотів запам'ятати цей особливий день і почуті історії.",
+  "vocabulary": [
+    { "word": "notice", "translation": "помічати" },
+    { "word": "flowerpot", "translation": "квітковий горщик" },
+    { "word": "dust", "translation": "пил" },
+    { "word": "carefully", "translation": "обережно" },
+    { "word": "belong to", "translation": "належати комусь" },
+    { "word": "memory", "translation": "спогад" }
+  ],
+  "questions": [
+    {
+      "question": "Where did Daniel find the metal box?",
+      "options": ["Under a wooden bench", "Inside the house", "Near the garden gate"],
+      "correct": 0,
+      "explanation": "Деніел помітив коробку під дерев'яною лавкою."
+    },
+    {
+      "question": "What was inside the box?",
+      "options": ["Money and jewellery", "Photographs, a notebook and a button", "Books and toys"],
+      "correct": 1,
+      "explanation": "У коробці були фотографії, блокнот і срібний ґудзик."
+    },
+    {
+      "question": "Who was in the old photographs?",
+      "options": ["Daniel's parents", "His school friends", "His grandmother as a child"],
+      "correct": 2,
+      "explanation": "На фотографіях була бабуся Деніела в дитинстві."
+    },
+    {
+      "question": "Who did the notebook belong to?",
+      "options": ["His grandmother's brother", "Daniel's teacher", "A neighbour"],
+      "correct": 0,
+      "explanation": "Блокнот належав братові бабусі."
+    },
+    {
+      "question": "Why did Daniel take a photo of the box?",
+      "options": ["He wanted to sell it", "He wanted to remember the afternoon", "He wanted to send it to his teacher"],
+      "correct": 1,
+      "explanation": "Він хотів зберегти пам'ять про особливий день і почуті історії."
+    }
+  ]
+}
+
+,
+{
+  "id": 21,
+  "level": "B1",
+  "title": "The Exchange Student",
+  "text": "When Sofia heard that a student from Spain would spend a month at her school, she was both curious and worried. Her teacher asked the class to help the new student feel welcome, and Sofia volunteered to be her guide. On the first day, she met Lucia near the school entrance. Although Lucia spoke English quite well, she sometimes struggled to understand jokes and informal expressions. Sofia tried to speak clearly without making her feel uncomfortable. During the following weeks, they had lunch together, explored the town and compared their school experiences. Sofia discovered that students in Spain often had a longer lunch break, while Lucia was surprised by how many clubs Sofia's school offered. They also noticed that, despite their different backgrounds, they had similar interests in music, films and travelling. Before Lucia returned home, the girls exchanged contact details and promised to stay in touch. Sofia realised that helping someone from another country had taught her more than she had expected. She had improved her English, but she had also become more confident about meeting people from different cultures.",
+  "translation": "Коли Софія почула, що учениця з Іспанії проведе місяць у її школі, вона відчула водночас цікавість і хвилювання. Учитель попросив клас допомогти новій учениці почуватися комфортно, і Софія зголосилася стати її провідницею. Першого дня вона зустріла Люсію біля входу до школи. Хоча Люсія досить добре розмовляла англійською, іноді їй було важко розуміти жарти та неформальні вислови. Софія намагалася говорити чітко, не змушуючи її почуватися незручно. Протягом наступних тижнів вони обідали разом, досліджували місто та порівнювали свій шкільний досвід. Софія дізналася, що в Іспанії учні часто мають довшу обідню перерву, а Люсія здивувалася, скільки гуртків пропонує школа Софії. Вони також помітили, що, попри різне походження, мають схожі інтереси в музиці, кіно та подорожах. Перед поверненням Люсії додому дівчата обмінялися контактами й пообіцяли підтримувати зв'язок. Софія зрозуміла, що допомога людині з іншої країни навчила її більшого, ніж вона очікувала. Вона покращила англійську, але також стала впевненішою у знайомствах із представниками інших культур.",
+  "vocabulary": [
+    { "word": "exchange student", "translation": "учень за програмою обміну" },
+    { "word": "volunteer", "translation": "зголошуватися; волонтерити" },
+    { "word": "struggle", "translation": "відчувати труднощі" },
+    { "word": "informal expression", "translation": "неформальний вислів" },
+    { "word": "background", "translation": "походження; життєвий досвід" },
+    { "word": "confident", "translation": "впевнений" }
+  ],
+  "questions": [
+    {
+      "question": "Why did Sofia become Lucia's guide?",
+      "options": ["She wanted to practise Spanish", "Her teacher asked the class to help the new student", "Lucia was her cousin"],
+      "correct": 1,
+      "explanation": "Учитель попросив учнів допомогти новій учениці адаптуватися, і Софія зголосилася."
+    },
+    {
+      "question": "What did Lucia sometimes find difficult?",
+      "options": ["Understanding jokes and informal expressions", "Finding the school building", "Reading numbers"],
+      "correct": 0,
+      "explanation": "Люсії іноді було складно розуміти жарти та неформальні вислови."
+    },
+    {
+      "question": "What surprised Lucia about Sofia's school?",
+      "options": ["The number of students", "The short lessons", "The number of clubs"],
+      "correct": 2,
+      "explanation": "Люсія здивувалася великій кількості гуртків у школі Софії."
+    },
+    {
+      "question": "What did the girls have in common?",
+      "options": ["They lived in the same country", "They liked music, films and travelling", "They attended the same primary school"],
+      "correct": 1,
+      "explanation": "Попри різне походження, вони мали схожі інтереси."
+    },
+    {
+      "question": "How did the experience change Sofia?",
+      "options": ["She became more confident and improved her English", "She decided to leave school", "She stopped meeting new people"],
+      "correct": 0,
+      "explanation": "Софія покращила англійську та стала впевненішою у спілкуванні з людьми з інших культур."
+    }
+  ]
+},
+{
+  "id": 22,
+  "level": "B1",
+  "title": "A Difficult Decision",
+  "text": "Daniel had always enjoyed playing basketball, and he was one of the strongest players on his school team. When his coach offered him a place in a regional competition, he was delighted. However, the competition required several additional training sessions every week. At the same time, Daniel was preparing for an important set of school exams. His parents advised him to think carefully before making a decision. At first, he wanted to accept the offer immediately because he was afraid of losing such a valuable opportunity. Then he spoke to his coach, who suggested that he could attend fewer training sessions until the exams were over. Daniel also created a weekly schedule to make sure he had enough time for studying and rest. After discussing the plan with his parents, he decided to take part in the competition. The next few weeks were challenging, but he learned to organise his time more effectively. Although he did not win the competition, he was proud of his progress. The experience taught him that a difficult decision does not always require choosing one goal and giving up another. Sometimes, careful planning can make both possible.",
+  "translation": "Деніел завжди любив грати в баскетбол і був одним із найсильніших гравців шкільної команди. Коли тренер запропонував йому місце в регіональному змаганні, він дуже зрадів. Однак змагання вимагало кількох додаткових тренувань щотижня. Водночас Деніел готувався до важливих шкільних іспитів. Батьки порадили йому добре подумати перед ухваленням рішення. Спочатку він хотів негайно погодитися, бо боявся втратити таку цінну можливість. Потім він поговорив із тренером, який запропонував відвідувати менше тренувань до завершення іспитів. Деніел також склав тижневий розклад, щоб переконатися, що має достатньо часу для навчання та відпочинку. Обговоривши план із батьками, він вирішив узяти участь у змаганні. Наступні кілька тижнів були складними, але він навчився ефективніше організовувати свій час. Хоча він не переміг у змаганні, він пишався своїм прогресом. Цей досвід навчив його, що складне рішення не завжди означає необхідність обрати одну мету й відмовитися від іншої. Іноді ретельне планування дозволяє досягти обох.",
+  "vocabulary": [
+    { "word": "regional competition", "translation": "регіональне змагання" },
+    { "word": "additional", "translation": "додатковий" },
+    { "word": "valuable opportunity", "translation": "цінна можливість" },
+    { "word": "attend", "translation": "відвідувати" },
+    { "word": "effectively", "translation": "ефективно" },
+    { "word": "give up", "translation": "відмовлятися; здаватися" }
+  ],
+  "questions": [
+    {
+      "question": "Why was Daniel delighted at first?",
+      "options": ["He received a new basketball", "His coach offered him a place in a competition", "His exams were cancelled"],
+      "correct": 1,
+      "explanation": "Тренер запропонував Деніелу взяти участь у регіональному змаганні."
+    },
+    {
+      "question": "What made the decision difficult?",
+      "options": ["He wanted to move abroad", "He disliked his team", "He had to prepare for exams as well"],
+      "correct": 2,
+      "explanation": "Деніел мав поєднати додаткові тренування з підготовкою до іспитів."
+    },
+    {
+      "question": "What solution did the coach suggest?",
+      "options": ["Attending fewer training sessions until the exams were over", "Leaving the team", "Studying during every training session"],
+      "correct": 0,
+      "explanation": "Тренер запропонував тимчасово зменшити кількість тренувань."
+    },
+    {
+      "question": "What helped Daniel organise his responsibilities?",
+      "options": ["A new phone", "A weekly schedule", "A longer school day"],
+      "correct": 1,
+      "explanation": "Він склав тижневий розклад для навчання, тренувань і відпочинку."
+    },
+    {
+      "question": "What lesson did Daniel learn?",
+      "options": ["Winning is the only important thing", "School activities should always come first", "Careful planning can help balance different goals"],
+      "correct": 2,
+      "explanation": "Він зрозумів, що планування може допомогти поєднувати кілька важливих цілей."
+    }
+  ]
+},
+{
+  "id": 23,
+  "level": "B1",
+  "title": "The Power of Small Changes",
+  "text": "For years, Olivia wanted to become more environmentally responsible, but she believed that individual actions could not make a real difference. She often read articles about pollution and climate change, yet she did not know where to begin. One day, her science teacher asked the class to choose one everyday habit they could improve. Olivia decided to stop buying drinks in disposable plastic bottles. Instead, she started carrying a reusable bottle and filling it at home. At first, remembering to take it with her was difficult. She placed it next to her schoolbag each evening, which quickly became part of her routine. Later, she encouraged her friends to bring reusable bags when shopping and to avoid wasting food. Some classmates joined her, while others were less interested. Olivia did not criticise them. She simply shared practical ideas and explained why she had made the changes. After several months, the school organised an environmental week, and Olivia helped prepare a small exhibition about reducing waste. She realised that one person's actions might seem limited, but they could inspire others to make better choices.",
+  "translation": "Протягом багатьох років Олівія хотіла стати відповідальнішою щодо довкілля, але вважала, що окремі дії не можуть мати справжнього значення. Вона часто читала статті про забруднення та зміну клімату, проте не знала, з чого почати. Одного дня вчитель природничих наук попросив клас обрати одну щоденну звичку, яку можна покращити. Олівія вирішила перестати купувати напої в одноразових пластикових пляшках. Натомість вона почала носити із собою багаторазову пляшку та наповнювати її вдома. Спочатку їй було складно не забувати брати її із собою. Щовечора вона клала пляшку біля шкільного рюкзака, і це швидко стало частиною її звичного розпорядку. Пізніше вона заохочувала друзів брати багаторазові сумки під час покупок і не марнувати їжу. Деякі однокласники приєдналися до неї, інші були менш зацікавлені. Олівія не критикувала їх. Вона просто ділилася практичними ідеями та пояснювала, чому змінила свої звички. Через кілька місяців школа організувала екологічний тиждень, і Олівія допомогла підготувати невелику виставку про зменшення кількості відходів. Вона зрозуміла, що дії однієї людини можуть здаватися незначними, але здатні надихнути інших робити кращий вибір.",
+  "vocabulary": [
+    { "word": "environmentally responsible", "translation": "відповідальний щодо довкілля" },
+    { "word": "pollution", "translation": "забруднення" },
+    { "word": "disposable", "translation": "одноразовий" },
+    { "word": "reusable", "translation": "багаторазовий" },
+    { "word": "routine", "translation": "звичний розпорядок" },
+    { "word": "encourage", "translation": "заохочувати" },
+    { "word": "reduce waste", "translation": "зменшувати кількість відходів" }
+  ],
+  "questions": [
+    {
+      "question": "Why did Olivia initially hesitate to make changes?",
+      "options": ["She thought individual actions would not make a real difference", "She did not care about the environment", "Her teacher told her not to"],
+      "correct": 0,
+      "explanation": "Олівія вважала, що дії однієї людини не можуть суттєво вплинути на ситуацію."
+    },
+    {
+      "question": "What was the first habit Olivia changed?",
+      "options": ["She stopped using public transport", "She stopped buying drinks in disposable plastic bottles", "She stopped reading articles"],
+      "correct": 1,
+      "explanation": "Вона почала користуватися багаторазовою пляшкою замість одноразових пластикових."
+    },
+    {
+      "question": "How did Olivia remember to take her bottle?",
+      "options": ["She asked her teacher to remind her", "She left it at school", "She placed it next to her schoolbag each evening"],
+      "correct": 2,
+      "explanation": "Щовечора вона клала пляшку біля шкільного рюкзака."
+    },
+    {
+      "question": "How did Olivia react when some classmates were not interested?",
+      "options": ["She criticised them", "She shared ideas without criticising them", "She stopped the project"],
+      "correct": 1,
+      "explanation": "Вона не критикувала однокласників, а просто ділилася практичними ідеями."
+    },
+    {
+      "question": "What did Olivia realise?",
+      "options": ["Small actions can inspire other people", "Only schools can protect the environment", "Environmental problems are impossible to solve"],
+      "correct": 0,
+      "explanation": "Вона зрозуміла, що навіть невеликі дії можуть надихнути інших."
+    }
+  ]
+},
+{
+  "id": 24,
+  "level": "B1",
+  "title": "An Unexpected Opportunity",
+  "text": "When Lucas saw a notice about a local photography competition, he almost ignored it. He enjoyed taking pictures, but he had never considered himself particularly talented. The competition was open to teenagers, and participants had to submit one photograph showing an important moment in everyday life. Lucas decided to enter after his sister encouraged him to try. He spent several afternoons walking around his neighbourhood with his camera. He wanted to capture something meaningful rather than simply take a beautiful picture. One evening, he photographed an elderly neighbour teaching a young child how to ride a bicycle. The scene reminded Lucas of his own childhood and the patience his grandfather had shown him. He submitted the photograph without expecting much. Two weeks later, the organisers contacted him and invited him to the award ceremony. Lucas did not win first prize, but his photograph received a special mention from the judges. More importantly, a local community centre asked if they could display his work. Lucas realised that opportunities sometimes appear when people are willing to try something new, even if they are unsure of their abilities.",
+  "translation": "Коли Лукас побачив оголошення про місцевий фотоконкурс, він ледь не проігнорував його. Йому подобалося фотографувати, але він ніколи не вважав себе особливо талановитим. Конкурс був відкритий для підлітків, а учасники мали подати одну фотографію, яка показувала важливий момент повсякденного життя. Лукас вирішив узяти участь після того, як сестра заохотила його спробувати. Кілька днів він гуляв своїм районом із фотоапаратом. Він хотів зафіксувати щось значуще, а не просто зробити красивий знімок. Одного вечора він сфотографував літнього сусіда, який навчав маленьку дитину їздити на велосипеді. Ця сцена нагадала Лукасу його власне дитинство та терпіння, яке виявляв до нього дідусь. Він надіслав фотографію, не очікуючи особливого результату. Через два тижні організатори зв'язалися з ним і запросили на церемонію нагородження. Лукас не здобув першого місця, але журі відзначило його фотографію особливою відзнакою. Ще важливіше те, що місцевий громадський центр попросив дозволу виставити його роботу. Лукас зрозумів, що можливості іноді з'являються тоді, коли люди готові спробувати щось нове, навіть якщо не впевнені у власних здібностях.",
+  "vocabulary": [
+    { "word": "notice", "translation": "оголошення; повідомлення" },
+    { "word": "submit", "translation": "подавати; надсилати" },
+    { "word": "capture", "translation": "зафіксувати; відобразити" },
+    { "word": "meaningful", "translation": "значущий" },
+    { "word": "award ceremony", "translation": "церемонія нагородження" },
+    { "word": "special mention", "translation": "особлива відзнака" },
+    { "word": "ability", "translation": "здібність" }
+  ],
+  "questions": [
+    {
+      "question": "Why did Lucas almost ignore the competition notice?",
+      "options": ["He disliked photography", "He did not think he was particularly talented", "He was too old to enter"],
+      "correct": 1,
+      "explanation": "Лукас любив фотографувати, але не вважав себе особливо талановитим."
+    },
+    {
+      "question": "What did participants have to photograph?",
+      "options": ["An important moment in everyday life", "A famous building", "A professional sports event"],
+      "correct": 0,
+      "explanation": "Учасники мали показати важливий момент повсякденного життя."
+    },
+    {
+      "question": "Who encouraged Lucas to enter?",
+      "options": ["His teacher", "His neighbour", "His sister"],
+      "correct": 2,
+      "explanation": "Саме сестра заохотила його взяти участь у конкурсі."
+    },
+    {
+      "question": "What did Lucas photograph?",
+      "options": ["A family having dinner", "An older neighbour teaching a child to ride a bicycle", "A group of teenagers playing football"],
+      "correct": 1,
+      "explanation": "Він сфотографував сусіда, який навчав дитину їздити на велосипеді."
+    },
+    {
+      "question": "What happened after the competition?",
+      "options": ["A community centre asked to display his photograph", "Lucas became a professional photographer immediately", "He decided to sell his camera"],
+      "correct": 0,
+      "explanation": "Громадський центр захотів виставити фотографію Лукаса."
+    }
+  ]
+},
+{
+  "id": 25,
+  "level": "B1",
+  "title": "The Town That Changed",
+  "text": "When Anna returned to her grandparents' town after several years, she was surprised by how much it had changed. The old market square had become a modern public space with benches, trees and a small outdoor stage. A new library had opened, and several empty buildings had been turned into cafés and art studios. At first, Anna felt disappointed because the town looked less familiar than she remembered. However, her grandfather explained that many changes had been suggested by local residents. For years, young people had complained that there were not enough places to meet, study or take part in cultural activities. The town council eventually organised public meetings and invited residents to share their ideas. Some projects were expensive, so the community had to decide which improvements were most important. Anna visited the library and discovered that it offered free language classes and creative workshops. She also met several teenagers who were organising a music event. By the end of her visit, Anna understood that change did not necessarily mean losing the past. It could also create new opportunities while keeping the town's history alive.",
+  "translation": "Коли Анна повернулася до міста своїх бабусі й дідуся після кількох років відсутності, вона здивувалася, наскільки сильно воно змінилося. Стара ринкова площа перетворилася на сучасний громадський простір із лавками, деревами та невеликою відкритою сценою. Відкрилася нова бібліотека, а кілька порожніх будівель перетворили на кав'ярні та художні студії. Спочатку Анна відчула розчарування, адже місто стало менш схожим на те, яким вона його пам'ятала. Однак дідусь пояснив, що багато змін запропонували місцеві жителі. Протягом багатьох років молодь скаржилася, що їй бракує місць для зустрічей, навчання та участі в культурних заходах. Зрештою міська рада організувала громадські зустрічі та запросила жителів поділитися ідеями. Деякі проєкти були дорогими, тому громаді довелося вирішувати, які покращення найважливіші. Анна відвідала бібліотеку й дізналася, що там проводять безкоштовні мовні заняття та творчі майстер-класи. Вона також познайомилася з підлітками, які організовували музичний захід. Наприкінці візиту Анна зрозуміла, що зміни не обов'язково означають втрату минулого. Вони також можуть створювати нові можливості, зберігаючи історію міста.",
+  "vocabulary": [
+    { "word": "public space", "translation": "громадський простір" },
+    { "word": "outdoor stage", "translation": "відкрита сцена" },
+    { "word": "resident", "translation": "мешканець" },
+    { "word": "town council", "translation": "міська рада" },
+    { "word": "improvement", "translation": "покращення" },
+    { "word": "workshop", "translation": "майстер-клас" },
+    { "word": "necessarily", "translation": "обов'язково" }
+  ],
+  "questions": [
+    {
+      "question": "Why was Anna surprised when she returned?",
+      "options": ["Her grandparents had moved away", "The town had changed significantly", "The town had become much smaller"],
+      "correct": 1,
+      "explanation": "Анна помітила, що за кілька років місто дуже змінилося."
+    },
+    {
+      "question": "Who suggested many of the changes?",
+      "options": ["Local residents", "Tourists", "Foreign companies"],
+      "correct": 0,
+      "explanation": "Дідусь пояснив, що багато змін запропонували місцеві жителі."
+    },
+    {
+      "question": "What had young people complained about?",
+      "options": ["There were too many libraries", "The cafés were too expensive", "There were not enough places to meet and study"],
+      "correct": 2,
+      "explanation": "Молоді бракувало місць для зустрічей, навчання та культурних заходів."
+    },
+    {
+      "question": "What activities did the new library offer?",
+      "options": ["Free language classes and creative workshops", "Driving lessons", "Professional sports training"],
+      "correct": 0,
+      "explanation": "У бібліотеці проводили безкоштовні мовні заняття та творчі майстер-класи."
+    },
+    {
+      "question": "What did Anna understand by the end of her visit?",
+      "options": ["All changes are harmful", "A town can develop while keeping its history alive", "Young people should not suggest changes"],
+      "correct": 1,
+      "explanation": "Анна зрозуміла, що розвиток може створювати нові можливості, не знищуючи історію."
+    }
+  ]
+}
+,
+{
+  "id": 26,
+  "level": "B1",
+  "title": "A Weekend Without a Plan",
+  "text": "When Jack and his friends decided to spend a weekend in a nearby village, they agreed not to organise every detail in advance. They wanted to take a break from their busy schedules and enjoy something unexpected. On Saturday morning, they arrived by bus and started walking without choosing a particular destination. At first, Jack felt uncomfortable because he usually preferred knowing exactly what would happen. However, they soon discovered a small market where local farmers were selling fresh fruit and homemade products. After buying some apples, they asked a shop owner about interesting places nearby. He recommended an old walking path that led to a hill overlooking the village. The group followed the path and stopped several times to take photographs. Later, they found a family café and tried a traditional local dish. On Sunday, they returned home tired but satisfied. Jack realised that not every successful trip needed a detailed schedule. Sometimes, leaving room for unexpected experiences could make a journey more memorable.",
+  "translation": "Коли Джек і його друзі вирішили провести вихідні в сусідньому селі, вони домовилися не планувати заздалегідь кожну деталь. Вони хотіли відпочити від насиченого розкладу та пережити щось несподіване. У суботу вранці вони приїхали автобусом і почали гуляти, не обираючи конкретного місця призначення. Спочатку Джек почувався некомфортно, адже зазвичай волів точно знати, що відбуватиметься. Однак незабаром вони знайшли маленький ринок, де місцеві фермери продавали свіжі фрукти та домашні продукти. Купивши яблука, вони запитали власника магазину про цікаві місця поблизу. Він порадив стару пішохідну стежку, яка вела на пагорб із видом на село. Група пішла цією стежкою та кілька разів зупинялася, щоб зробити фотографії. Пізніше вони знайшли сімейне кафе та скуштували традиційну місцеву страву. У неділю вони повернулися додому втомленими, але задоволеними. Джек зрозумів, що не кожна вдала подорож потребує детального розкладу. Іноді можливість пережити щось несподіване робить подорож більш пам'ятною.",
+  "vocabulary": [
+    { "word": "in advance", "translation": "заздалегідь" },
+    { "word": "destination", "translation": "місце призначення" },
+    { "word": "local farmer", "translation": "місцевий фермер" },
+    { "word": "overlook", "translation": "мати вид на щось" },
+    { "word": "traditional dish", "translation": "традиційна страва" },
+    { "word": "memorable", "translation": "пам'ятний" }
+  ],
+  "questions": [
+    {
+      "question": "Why did the friends decide not to plan every detail?",
+      "options": ["They wanted to enjoy unexpected experiences", "They had forgotten their phones", "They did not know where the village was"],
+      "correct": 0,
+      "explanation": "Друзі хотіли відпочити від насиченого графіка та спробувати щось нове."
+    },
+    {
+      "question": "Why did Jack initially feel uncomfortable?",
+      "options": ["He was hungry", "He preferred knowing what would happen", "He did not like his friends"],
+      "correct": 1,
+      "explanation": "Джек зазвичай любив заздалегідь знати план подій."
+    },
+    {
+      "question": "What did the shop owner recommend?",
+      "options": ["A shopping centre", "A museum", "An old walking path"],
+      "correct": 2,
+      "explanation": "Власник магазину порадив пішохідну стежку до пагорба."
+    },
+    {
+      "question": "What did the group do at the family café?",
+      "options": ["They tried a traditional local dish", "They met their teacher", "They booked another trip"],
+      "correct": 0,
+      "explanation": "У кафе друзі скуштували традиційну місцеву страву."
+    },
+    {
+      "question": "What did Jack learn from the weekend?",
+      "options": ["Every trip must be planned carefully", "Unexpected experiences can make trips memorable", "Travelling by bus is always difficult"],
+      "correct": 1,
+      "explanation": "Джек зрозумів, що несподівані події можуть зробити подорож особливо пам'ятною."
+    }
+  ]
+},
+{
+  "id": 27,
+  "level": "B1",
+  "title": "Working as a Team",
+  "text": "The students in Class 10 were asked to organise a charity event to raise money for a local children's centre. At first, everyone had different ideas. Some wanted to arrange a concert, while others suggested a sports competition or a small food market. Their teacher encouraged them to listen to one another before making a final decision. After a long discussion, they agreed to organise a school fair with music, games and homemade snacks. Each student received a responsibility based on their interests and skills. Maria designed posters, while David contacted local businesses to ask for donations. Several students prepared activities for younger children. During the first week, the group faced a few problems because some tasks were not completed on time. Instead of blaming each other, they held a short meeting and changed their plan. On the day of the fair, many families visited the school, and the event was a success. The students collected more money than they had expected. They also discovered that successful teamwork depends not only on individual talent but also on communication, trust and shared responsibility.",
+  "translation": "Учнів десятого класу попросили організувати благодійний захід, щоб зібрати гроші для місцевого дитячого центру. Спочатку в усіх були різні ідеї. Дехто хотів організувати концерт, інші пропонували спортивне змагання або невеликий продуктовий ярмарок. Учитель заохотив їх вислухати одне одного перед остаточним рішенням. Після тривалого обговорення вони погодилися організувати шкільний ярмарок із музикою, іграми та домашніми смаколиками. Кожен учень отримав завдання відповідно до своїх інтересів і навичок. Марія розробила плакати, а Девід зв'язався з місцевими підприємствами, щоб попросити пожертви. Кілька учнів підготували заняття для молодших дітей. Протягом першого тижня група зіткнулася з проблемами, оскільки деякі завдання не були виконані вчасно. Замість того щоб звинувачувати одне одного, вони провели коротку зустріч і змінили план. У день ярмарку школу відвідало багато сімей, і захід став успішним. Учні зібрали більше грошей, ніж очікували. Вони також зрозуміли, що успішна командна робота залежить не лише від особистого таланту, а й від спілкування, довіри та спільної відповідальності.",
+  "vocabulary": [
+    { "word": "charity event", "translation": "благодійний захід" },
+    { "word": "raise money", "translation": "збирати гроші" },
+    { "word": "responsibility", "translation": "відповідальність; обов'язок" },
+    { "word": "donation", "translation": "пожертва" },
+    { "word": "blame", "translation": "звинувачувати" },
+    { "word": "shared responsibility", "translation": "спільна відповідальність" }
+  ],
+  "questions": [
+    {
+      "question": "Why did the students organise the event?",
+      "options": ["To celebrate a school anniversary", "To raise money for a children's centre", "To choose a new class teacher"],
+      "correct": 1,
+      "explanation": "Метою заходу був збір коштів для місцевого дитячого центру."
+    },
+    {
+      "question": "What event did the students finally choose?",
+      "options": ["A school fair", "A football match", "A theatre performance"],
+      "correct": 0,
+      "explanation": "Після обговорення вони вирішили організувати шкільний ярмарок."
+    },
+    {
+      "question": "What was Maria responsible for?",
+      "options": ["Contacting businesses", "Preparing food", "Designing posters"],
+      "correct": 2,
+      "explanation": "Марія відповідала за створення плакатів."
+    },
+    {
+      "question": "How did the group deal with problems?",
+      "options": ["They cancelled the event", "They held a meeting and changed their plan", "They blamed the teacher"],
+      "correct": 1,
+      "explanation": "Учні обговорили проблеми на зустрічі та змінили план."
+    },
+    {
+      "question": "What did the students learn about teamwork?",
+      "options": ["Communication and trust are important", "Only talented people can work in teams", "Everyone should do the same task"],
+      "correct": 0,
+      "explanation": "Вони зрозуміли, що командна робота потребує спілкування, довіри та спільної відповідальності."
+    }
+  ]
+},
+{
+  "id": 28,
+  "level": "B1",
+  "title": "Finding a Digital Balance",
+  "text": "For a long time, Ethan checked his phone whenever he had a free moment. He often started watching short videos while doing homework and then found it difficult to concentrate again. One afternoon, he realised that he had spent almost two hours online without completing an important assignment. He decided to change the way he used technology. Instead of deleting all his applications, he began with a simple rule: no phone during study sessions. He placed it in another room and worked for twenty-five minutes before taking a short break. At first, the new routine felt uncomfortable, but after several days he noticed that he could finish tasks more quickly. He also started going for evening walks and meeting friends without checking messages every few minutes. Ethan did not believe that technology was bad. He understood that phones and computers were useful tools when used carefully. The important thing was to control his habits rather than allow notifications to control his attention. After a month, he felt more organised and had more time for activities he genuinely enjoyed.",
+  "translation": "Протягом тривалого часу Ітан перевіряв телефон щоразу, коли мав вільну хвилину. Він часто починав дивитися короткі відео під час виконання домашніх завдань, а потім йому було складно знову зосередитися. Одного дня після обіду він зрозумів, що провів майже дві години в інтернеті, так і не виконавши важливого завдання. Він вирішив змінити спосіб використання технологій. Замість того щоб видаляти всі застосунки, він почав із простого правила: жодного телефону під час навчання. Він залишав його в іншій кімнаті та працював двадцять п'ять хвилин, перш ніж зробити коротку перерву. Спочатку новий розпорядок здавався незвичним, але через кілька днів він помітив, що може виконувати завдання швидше. Він також почав гуляти вечорами та зустрічатися з друзями, не перевіряючи повідомлення кожні кілька хвилин. Ітан не вважав технології поганими. Він зрозумів, що телефони й комп'ютери є корисними інструментами, якщо користуватися ними обдумано. Головне — контролювати власні звички, а не дозволяти сповіщенням керувати увагою. Через місяць він почувався більш організованим і мав більше часу для занять, які йому справді подобалися.",
+  "vocabulary": [
+    { "word": "concentrate", "translation": "зосереджуватися" },
+    { "word": "assignment", "translation": "завдання" },
+    { "word": "application", "translation": "застосунок" },
+    { "word": "routine", "translation": "розпорядок" },
+    { "word": "notification", "translation": "сповіщення" },
+    { "word": "attention", "translation": "увага" },
+    { "word": "genuinely", "translation": "справді; щиро" }
+  ],
+  "questions": [
+    {
+      "question": "What problem did Ethan experience?",
+      "options": ["He could not use his computer", "He often lost concentration while studying", "He had too many school subjects"],
+      "correct": 1,
+      "explanation": "Ітан відволікався на телефон і йому було важко знову зосередитися."
+    },
+    {
+      "question": "What was his new rule?",
+      "options": ["No phone during study sessions", "No internet at weekends", "No messages after school"],
+      "correct": 0,
+      "explanation": "Він вирішив не користуватися телефоном під час навчання."
+    },
+    {
+      "question": "How long did Ethan work before taking a break?",
+      "options": ["Ten minutes", "One hour", "Twenty-five minutes"],
+      "correct": 2,
+      "explanation": "Він працював двадцять п'ять хвилин, а потім робив коротку перерву."
+    },
+    {
+      "question": "What did Ethan start doing in his free time?",
+      "options": ["Watching more videos", "Going for walks and meeting friends", "Playing computer games all evening"],
+      "correct": 1,
+      "explanation": "Він почав більше гуляти та зустрічатися з друзями."
+    },
+    {
+      "question": "What was Ethan's main conclusion?",
+      "options": ["Technology should be avoided completely", "Phones are more important than people", "People should control their technology habits"],
+      "correct": 2,
+      "explanation": "Ітан зрозумів, що потрібно контролювати власні звички користування технологіями."
+    }
+  ]
+},
+{
+  "id": 29,
+  "level": "B1",
+  "title": "A Tradition Worth Keeping",
+  "text": "Every summer, the members of the Novak family gathered at their grandparents' house in the countryside. The tradition had started many years earlier, when the grandparents first invited their children and grandchildren to spend a weekend together. As the family grew, organising the gathering became more difficult. Some relatives moved to different cities, while others had busy work schedules. Last year, only a few people managed to attend, and the grandparents worried that the tradition might disappear. Their granddaughter Kate suggested creating a shared online calendar so everyone could choose a suitable date earlier. She also proposed giving each family member a small responsibility, such as preparing a dish, organising a game or taking photographs. This made the event easier to arrange. That summer, nearly everyone arrived. The family cooked together, shared old stories and collected photographs for a digital album. Even the younger children enjoyed hearing about their grandparents' childhood. Kate realised that traditions did not have to remain exactly the same forever. They could change with people's lives while keeping the most important part: bringing family members closer together.",
+  "translation": "Щоліта члени родини Новаків збиралися в будинку бабусі й дідуся в сільській місцевості. Ця традиція почалася багато років тому, коли бабуся й дідусь уперше запросили своїх дітей та онуків провести вихідні разом. Коли родина збільшилася, організовувати зустрічі стало складніше. Деякі родичі переїхали до інших міст, а інші мали напружений робочий графік. Минулого року приїхати змогли лише кілька людей, і бабуся з дідусем хвилювалися, що традиція може зникнути. Їхня онука Кейт запропонувала створити спільний онлайн-календар, щоб усі могли заздалегідь обрати зручну дату. Вона також запропонувала доручити кожному члену родини невелике завдання, наприклад приготувати страву, організувати гру або зробити фотографії. Це полегшило організацію заходу. Того літа приїхали майже всі. Родина готувала разом, ділилася старими історіями та збирала фотографії для цифрового альбому. Навіть молодшим дітям було цікаво слухати про дитинство бабусі й дідуся. Кейт зрозуміла, що традиції не обов'язково мають залишатися незмінними назавжди. Вони можуть змінюватися разом із життям людей, зберігаючи найважливіше — об'єднувати членів родини.",
+  "vocabulary": [
+    { "word": "gather", "translation": "збиратися" },
+    { "word": "countryside", "translation": "сільська місцевість" },
+    { "word": "relative", "translation": "родич" },
+    { "word": "shared calendar", "translation": "спільний календар" },
+    { "word": "responsibility", "translation": "обов'язок; відповідальність" },
+    { "word": "disappear", "translation": "зникати" },
+    { "word": "bring closer together", "translation": "зближувати" }
+  ],
+  "questions": [
+    {
+      "question": "Where did the Novak family usually meet?",
+      "options": ["At a hotel", "At their grandparents' house in the countryside", "At a restaurant in the city"],
+      "correct": 1,
+      "explanation": "Родина традиційно збиралася в будинку бабусі й дідуся за містом."
+    },
+    {
+      "question": "Why did organising the gathering become difficult?",
+      "options": ["The house was too small", "Nobody liked the tradition", "Relatives lived in different cities and had busy schedules"],
+      "correct": 2,
+      "explanation": "Родичі жили в різних містах і мали зайнятий графік."
+    },
+    {
+      "question": "What did Kate suggest?",
+      "options": ["Creating a shared online calendar", "Cancelling the gathering", "Moving everyone to one city"],
+      "correct": 0,
+      "explanation": "Кейт запропонувала спільний онлайн-календар для вибору дати."
+    },
+    {
+      "question": "How did the family make the event easier to organise?",
+      "options": ["They hired a professional organiser", "Each person received a small responsibility", "They stopped preparing food"],
+      "correct": 1,
+      "explanation": "Кожен член родини отримав невелике завдання."
+    },
+    {
+      "question": "What did Kate learn about traditions?",
+      "options": ["They must never change", "They are only important for older people", "They can change while keeping their main meaning"],
+      "correct": 2,
+      "explanation": "Традиції можуть пристосовуватися до змін у житті, зберігаючи свою головну цінність."
+    }
+  ]
+},
+{
+  "id": 30,
+  "level": "B1",
+  "title": "The Lesson I Will Never Forget",
+  "text": "During her first year at a new school, Emily found it difficult to make friends. Most students already knew one another, and she was afraid of saying something embarrassing. One afternoon, her English teacher announced a speaking competition. Each participant had to give a short presentation about a personal experience that had taught them something important. Emily wanted to take part, but the idea of speaking in front of a large audience made her nervous. She decided to prepare a presentation about moving to a new town and starting again. For several days, she wrote notes, practised aloud and asked her older brother for feedback. On the day of the competition, her hands were shaking slightly, but she remembered her brother's advice: focus on the message rather than on people's reactions. She spoke about the difficulties of being new and the small steps that had helped her feel at home. When she finished, the audience applauded warmly. Emily did not receive the first prize, but several classmates approached her afterwards and shared similar experiences. She realised that being honest about difficulties could help people connect. The competition had given her more than a chance to speak English; it had helped her feel part of the school community.",
+  "translation": "Протягом першого року в новій школі Емілі було складно знайти друзів. Більшість учнів уже знали одне одного, і вона боялася сказати щось незручне. Одного дня після обіду вчитель англійської оголосив конкурс виступів. Кожен учасник мав підготувати коротку презентацію про особистий досвід, який навчив його чогось важливого. Емілі хотіла взяти участь, але думка про виступ перед великою аудиторією змушувала її хвилюватися. Вона вирішила підготувати презентацію про переїзд до нового міста та необхідність починати все спочатку. Кілька днів вона писала нотатки, тренувалася вголос і просила старшого брата оцінити її виступ. У день конкурсу її руки трохи тремтіли, але вона згадала пораду брата: зосередитися на повідомленні, а не на реакції людей. Вона розповіла про труднощі життя новачка та невеликі кроки, які допомогли їй почуватися як удома. Коли вона закінчила, аудиторія тепло аплодувала. Емілі не отримала першого місця, але після виступу кілька однокласників підійшли до неї та поділилися схожим досвідом. Вона зрозуміла, що щирість у розповідях про труднощі може допомогти людям зблизитися. Конкурс дав їй більше, ніж можливість говорити англійською: він допоміг їй відчути себе частиною шкільної спільноти.",
+  "vocabulary": [
+    { "word": "embarrassing", "translation": "незручний; сором'язливий" },
+    { "word": "participant", "translation": "учасник" },
+    { "word": "audience", "translation": "аудиторія; глядачі" },
+    { "word": "feedback", "translation": "відгук; зворотний зв'язок" },
+    { "word": "reaction", "translation": "реакція" },
+    { "word": "applaud", "translation": "аплодувати" },
+    { "word": "community", "translation": "спільнота" }
+  ],
+  "questions": [
+    {
+      "question": "Why did Emily find it difficult to make friends?",
+      "options": ["She did not speak English", "Most students already knew one another, and she felt nervous", "She wanted to study at another school"],
+      "correct": 1,
+      "explanation": "Емілі хвилювалася, бо більшість учнів уже були знайомі між собою."
+    },
+    {
+      "question": "What was the speaking competition about?",
+      "options": ["A personal experience that taught an important lesson", "A famous historical person", "A favourite book"],
+      "correct": 0,
+      "explanation": "Учасники мали розповісти про особистий досвід, який чогось їх навчив."
+    },
+    {
+      "question": "Who gave Emily feedback while she was preparing?",
+      "options": ["Her best friend", "Her English teacher", "Her older brother"],
+      "correct": 2,
+      "explanation": "Емілі попросила старшого брата оцінити її підготовку."
+    },
+    {
+      "question": "What advice did Emily remember before speaking?",
+      "options": ["Speak as quickly as possible", "Focus on the message rather than people's reactions", "Try to memorise every word"],
+      "correct": 1,
+      "explanation": "Брат порадив їй зосередитися на змісті виступу, а не на реакціях слухачів."
+    },
+    {
+      "question": "What was the most important result for Emily?",
+      "options": ["She won the first prize", "She received a new school uniform", "She connected with classmates and felt part of the community"],
+      "correct": 2,
+      "explanation": "Завдяки виступу Емілі знайшла спільну мову з однокласниками та відчула себе частиною шкільної спільноти."
+    }
+  ]
+}
+
+
+]

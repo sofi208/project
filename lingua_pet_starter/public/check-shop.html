@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Перевірка аксесуарів Lingua Pet</title>
+<style>
+body {
+  background: #17152b;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding: 30px;
+}
+.items {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+.item {
+  width: 260px;
+  text-align: center;
+}
+.preview {
+  width: 256px;
+  height: 256px;
+  background-color: white;
+  background-image:
+    linear-gradient(45deg,#ccc 25%,transparent 25%),
+    linear-gradient(-45deg,#ccc 25%,transparent 25%),
+    linear-gradient(45deg,transparent 75%,#ccc 75%),
+    linear-gradient(-45deg,transparent 75%,#ccc 75%);
+  background-size: 24px 24px;
+  background-position: 0 0,0 12px,12px -12px,-12px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+</style>
+</head>
+<body>
+<h1>Перевірка аксесуарів</h1>
+
+<div class="items">
+  <div class="item">
+    <div class="preview">
+      <img src="/images/shop/pink_bow.png">
+    </div>
+    <h3>Бантик</h3>
+  </div>
+
+  <div class="item">
+    <div class="preview">
+      <img src="/images/shop/pink_glasses.png">
+    </div>
+    <h3>Окуляри</h3>
+  </div>
+
+  <div class="item">
+    <div class="preview">
+      <img src="/images/shop/pink_hoodie.png">
+    </div>
+    <h3>Худі</h3>
+  </div>
+</div>
+</body>
+</html>
+

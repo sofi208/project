@@ -1,0 +1,6202 @@
+[
+  {
+    "word": "apple",
+    "translation": "яблуко",
+    "transcription": "/ˈæp.əl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "I eat an apple every day.",
+    "exampleTranslation": "Я їм яблуко щодня."
+  },
+  {
+    "word": "book",
+    "translation": "книга",
+    "transcription": "/bʊk/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "This is my favourite book.",
+    "exampleTranslation": "Це моя улюблена книга."
+  },
+  {
+    "word": "family",
+    "translation": "сім'я",
+    "transcription": "/ˈfæm.əl.i/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Family",
+    "example": "My family is very kind.",
+    "exampleTranslation": "Моя сім'я дуже добра."
+  },
+  {
+    "word": "friend",
+    "translation": "друг; подруга",
+    "transcription": "/frend/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "She is my best friend.",
+    "exampleTranslation": "Вона моя найкраща подруга."
+  },
+  {
+    "word": "house",
+    "translation": "будинок",
+    "transcription": "/haʊs/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Home",
+    "example": "Their house is big.",
+    "exampleTranslation": "Їхній будинок великий."
+  },
+  {
+    "word": "water",
+    "translation": "вода",
+    "transcription": "/ˈwɔː.tər/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "Can I have some water?",
+    "exampleTranslation": "Можна мені трохи води?"
+  },
+  {
+    "word": "beautiful",
+    "translation": "гарний; красивий",
+    "transcription": "/ˈbjuː.tɪ.fəl/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "It is a beautiful day.",
+    "exampleTranslation": "Сьогодні чудовий день."
+  },
+  {
+    "word": "happy",
+    "translation": "щасливий; радісний",
+    "transcription": "/ˈhæp.i/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Feelings",
+    "example": "I feel happy today.",
+    "exampleTranslation": "Сьогодні я почуваюся щасливим."
+  },
+  {
+    "word": "learn",
+    "translation": "вчити; навчатися",
+    "transcription": "/lɜːn/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Education",
+    "example": "I learn English at school.",
+    "exampleTranslation": "Я вивчаю англійську у школі."
+  },
+  {
+    "word": "play",
+    "translation": "грати",
+    "transcription": "/pleɪ/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Free time",
+    "example": "We play football after school.",
+    "exampleTranslation": "Ми граємо у футбол після школи."
+  },
+  {
+    "word": "animal",
+    "translation": "тварина",
+    "transcription": "/ˈænɪməl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Animals",
+    "example": "I have a small animal.",
+    "exampleTranslation": "У мене є маленька тварина."
+  },
+  {
+    "word": "answer",
+    "translation": "відповідь",
+    "transcription": "/ˈɑːnsər/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Communication",
+    "example": "I know the answer.",
+    "exampleTranslation": "Я знаю відповідь."
+  },
+  {
+    "word": "ask",
+    "translation": "запитувати",
+    "transcription": "/ɑːsk/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Communication",
+    "example": "Can I ask a question?",
+    "exampleTranslation": "Можна поставити запитання?"
+  },
+  {
+    "word": "baby",
+    "translation": "немовля",
+    "transcription": "/ˈbeɪbi/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Family",
+    "example": "The baby is sleeping.",
+    "exampleTranslation": "Немовля спить."
+  },
+  {
+    "word": "bed",
+    "translation": "ліжко",
+    "transcription": "/bed/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Home",
+    "example": "My bed is comfortable.",
+    "exampleTranslation": "Моє ліжко зручне."
+  },
+  {
+    "word": "breakfast",
+    "translation": "сніданок",
+    "transcription": "/ˈbrekfəst/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "I eat breakfast at eight.",
+    "exampleTranslation": "Я снідаю о восьмій."
+  },
+  {
+    "word": "busy",
+    "translation": "зайнятий",
+    "transcription": "/ˈbɪzi/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Daily Life",
+    "example": "I am busy today.",
+    "exampleTranslation": "Я сьогодні зайнята."
+  },
+  {
+    "word": "cat",
+    "translation": "кіт",
+    "transcription": "/kæt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Animals",
+    "example": "The cat is black.",
+    "exampleTranslation": "Кіт чорний."
+  },
+  {
+    "word": "city",
+    "translation": "місто",
+    "transcription": "/ˈsɪti/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Places",
+    "example": "I live in a big city.",
+    "exampleTranslation": "Я живу у великому місті."
+  },
+  {
+    "word": "clean",
+    "translation": "чистити; прибирати",
+    "transcription": "/kliːn/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Daily Life",
+    "example": "I clean my room.",
+    "exampleTranslation": "Я прибираю свою кімнату."
+  },
+  {
+    "word": "close",
+    "translation": "закривати; близький",
+    "transcription": "/kləʊz/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Daily Life",
+    "example": "Please close the door.",
+    "exampleTranslation": "Будь ласка, закрий двері."
+  },
+  {
+    "word": "coffee",
+    "translation": "кава",
+    "transcription": "/ˈkɒfi/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "I drink coffee every morning.",
+    "exampleTranslation": "Я п'ю каву щоранку."
+  },
+  {
+    "word": "country",
+    "translation": "країна",
+    "transcription": "/ˈkʌntri/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Places",
+    "example": "Ukraine is a beautiful country.",
+    "exampleTranslation": "Україна — красива країна."
+  },
+  {
+    "word": "dance",
+    "translation": "танцювати",
+    "transcription": "/dɑːns/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Free Time",
+    "example": "I like to dance.",
+    "exampleTranslation": "Я люблю танцювати."
+  },
+  {
+    "word": "day",
+    "translation": "день",
+    "transcription": "/deɪ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Time",
+    "example": "Have a nice day!",
+    "exampleTranslation": "Гарного дня!"
+  },
+  {
+    "word": "drink",
+    "translation": "пити; напій",
+    "transcription": "/drɪŋk/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Food",
+    "example": "I drink water every day.",
+    "exampleTranslation": "Я п'ю воду щодня."
+  },
+  {
+    "word": "easy",
+    "translation": "легкий; простий",
+    "transcription": "/ˈiːzi/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "This question is easy.",
+    "exampleTranslation": "Це запитання легке."
+  },
+  {
+    "word": "evening",
+    "translation": "вечір",
+    "transcription": "/ˈiːvnɪŋ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Time",
+    "example": "I read books in the evening.",
+    "exampleTranslation": "Я читаю книжки ввечері."
+  },
+  {
+    "word": "flower",
+    "translation": "квітка",
+    "transcription": "/ˈflaʊər/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Nature",
+    "example": "This flower is beautiful.",
+    "exampleTranslation": "Ця квітка красива."
+  },
+  {
+    "word": "food",
+    "translation": "їжа",
+    "transcription": "/fuːd/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "The food is delicious.",
+    "exampleTranslation": "Їжа смачна."
+  },
+  {
+    "word": "garden",
+    "translation": "сад",
+    "transcription": "/ˈɡɑːdn/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Nature",
+    "example": "There are flowers in the garden.",
+    "exampleTranslation": "У саду є квіти."
+  },
+  {
+    "word": "give",
+    "translation": "давати",
+    "transcription": "/ɡɪv/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Daily Life",
+    "example": "Please give me the book.",
+    "exampleTranslation": "Будь ласка, дай мені книжку."
+  },
+  {
+    "word": "help",
+    "translation": "допомагати",
+    "transcription": "/help/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Communication",
+    "example": "Can you help me?",
+    "exampleTranslation": "Ти можеш мені допомогти?"
+  },
+  {
+    "word": "home",
+    "translation": "дім; домівка",
+    "transcription": "/həʊm/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Home",
+    "example": "I am going home.",
+    "exampleTranslation": "Я йду додому."
+  },
+  {
+    "word": "kind",
+    "translation": "добрий; доброзичливий",
+    "transcription": "/kaɪnd/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Personality",
+    "example": "She is very kind.",
+    "exampleTranslation": "Вона дуже добра."
+  },
+  {
+    "word": "morning",
+    "translation": "ранок",
+    "transcription": "/ˈmɔːnɪŋ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Time",
+    "example": "I study in the morning.",
+    "exampleTranslation": "Я навчаюся вранці."
+  },
+  {
+    "word": "music",
+    "translation": "музика",
+    "transcription": "/ˈmjuːzɪk/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Free Time",
+    "example": "I listen to music every day.",
+    "exampleTranslation": "Я слухаю музику щодня."
+  },
+  {
+    "word": "open",
+    "translation": "відкривати",
+    "transcription": "/ˈəʊpən/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Daily Life",
+    "example": "Open your book, please.",
+    "exampleTranslation": "Відкрий свою книжку, будь ласка."
+  },
+  {
+    "word": "school",
+    "translation": "школа",
+    "transcription": "/skuːl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "My school is near my home.",
+    "exampleTranslation": "Моя школа біля мого дому."
+  },
+  {
+    "word": "small",
+    "translation": "маленький",
+    "transcription": "/smɔːl/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "I have a small dog.",
+    "exampleTranslation": "У мене є маленький собака."
+  },
+  {
+    "word": "big",
+    "translation": "великий",
+    "transcription": "/bɪɡ/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "They live in a big house.",
+    "exampleTranslation": "Вони живуть у великому будинку."
+  },
+  {
+    "word": "bird",
+    "translation": "птах",
+    "transcription": "/bɜːd/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Animals",
+    "example": "A bird is sitting in the tree.",
+    "exampleTranslation": "Птах сидить на дереві."
+  },
+  {
+    "word": "black",
+    "translation": "чорний",
+    "transcription": "/blæk/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Colors",
+    "example": "My cat is black.",
+    "exampleTranslation": "Мій кіт чорний."
+  },
+  {
+    "word": "blue",
+    "translation": "синій; блакитний",
+    "transcription": "/bluː/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Colors",
+    "example": "The sky is blue.",
+    "exampleTranslation": "Небо блакитне."
+  },
+  {
+    "word": "body",
+    "translation": "тіло",
+    "transcription": "/ˈbɒdi/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Health",
+    "example": "Exercise is good for your body.",
+    "exampleTranslation": "Фізичні вправи корисні для твого тіла."
+  },
+  {
+    "word": "boy",
+    "translation": "хлопчик",
+    "transcription": "/bɔɪ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "The boy is my brother.",
+    "exampleTranslation": "Цей хлопчик — мій брат."
+  },
+  {
+    "word": "bread",
+    "translation": "хліб",
+    "transcription": "/bred/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "I eat bread for breakfast.",
+    "exampleTranslation": "Я їм хліб на сніданок."
+  },
+  {
+    "word": "brother",
+    "translation": "брат",
+    "transcription": "/ˈbrʌðər/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Family",
+    "example": "My brother is a student.",
+    "exampleTranslation": "Мій брат — студент."
+  },
+  {
+    "word": "bring",
+    "translation": "приносити",
+    "transcription": "/brɪŋ/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Daily Life",
+    "example": "Please bring me a glass of water.",
+    "exampleTranslation": "Будь ласка, принеси мені склянку води."
+  },
+  {
+    "word": "bus",
+    "translation": "автобус",
+    "transcription": "/bʌs/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Transport",
+    "example": "I go to school by bus.",
+    "exampleTranslation": "Я їжджу до школи автобусом."
+  },
+  {
+    "word": "buy",
+    "translation": "купувати",
+    "transcription": "/baɪ/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Shopping",
+    "example": "I want to buy a new book.",
+    "exampleTranslation": "Я хочу купити нову книжку."
+  },
+  {
+    "word": "call",
+    "translation": "телефонувати; дзвонити",
+    "transcription": "/kɔːl/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Communication",
+    "example": "I call my mother every day.",
+    "exampleTranslation": "Я телефоную мамі щодня."
+  },
+  {
+    "word": "camera",
+    "translation": "камера; фотоапарат",
+    "transcription": "/ˈkæmərə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Technology",
+    "example": "My camera is very small.",
+    "exampleTranslation": "Мій фотоапарат дуже маленький."
+  },
+  {
+    "word": "car",
+    "translation": "автомобіль; машина",
+    "transcription": "/kɑː/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Transport",
+    "example": "My father has a new car.",
+    "exampleTranslation": "У мого батька нова машина."
+  },
+  {
+    "word": "chair",
+    "translation": "стілець",
+    "transcription": "/tʃeə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Home",
+    "example": "Please sit on this chair.",
+    "exampleTranslation": "Будь ласка, сядь на цей стілець."
+  },
+  {
+    "word": "change",
+    "translation": "змінювати",
+    "transcription": "/tʃeɪndʒ/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Daily Life",
+    "example": "I want to change my plans.",
+    "exampleTranslation": "Я хочу змінити свої плани."
+  },
+  {
+    "word": "child",
+    "translation": "дитина",
+    "transcription": "/tʃaɪld/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Family",
+    "example": "The child is playing.",
+    "exampleTranslation": "Дитина грається."
+  },
+  {
+    "word": "chocolate",
+    "translation": "шоколад",
+    "transcription": "/ˈtʃɒklət/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "I like dark chocolate.",
+    "exampleTranslation": "Я люблю чорний шоколад."
+  },
+  {
+    "word": "class",
+    "translation": "клас; заняття",
+    "transcription": "/klɑːs/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "Our English class starts at nine.",
+    "exampleTranslation": "Наше заняття з англійської починається о дев'ятій."
+  },
+  {
+    "word": "classroom",
+    "translation": "класна кімната; аудиторія",
+    "transcription": "/ˈklɑːsruːm/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "The classroom is very big.",
+    "exampleTranslation": "Аудиторія дуже велика."
+  },
+  {
+    "word": "clock",
+    "translation": "годинник",
+    "transcription": "/klɒk/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Time",
+    "example": "The clock is on the wall.",
+    "exampleTranslation": "Годинник висить на стіні."
+  },
+  {
+    "word": "clothes",
+    "translation": "одяг",
+    "transcription": "/kləʊðz/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Clothing",
+    "example": "My clothes are in the wardrobe.",
+    "exampleTranslation": "Мій одяг у шафі."
+  },
+  {
+    "word": "cloud",
+    "translation": "хмара",
+    "transcription": "/klaʊd/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Nature",
+    "example": "There is a white cloud in the sky.",
+    "exampleTranslation": "У небі є біла хмара."
+  },
+  {
+    "word": "coat",
+    "translation": "пальто; куртка",
+    "transcription": "/kəʊt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Clothing",
+    "example": "Put on your coat.",
+    "exampleTranslation": "Одягни своє пальто."
+  },
+  {
+    "word": "cold",
+    "translation": "холодний; холод",
+    "transcription": "/kəʊld/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Weather",
+    "example": "It is cold today.",
+    "exampleTranslation": "Сьогодні холодно."
+  },
+  {
+    "word": "colour",
+    "translation": "колір",
+    "transcription": "/ˈkʌlər/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Colors",
+    "example": "My favourite colour is green.",
+    "exampleTranslation": "Мій улюблений колір — зелений."
+  },
+  {
+    "word": "come",
+    "translation": "приходити; приїжджати",
+    "transcription": "/kʌm/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Movement",
+    "example": "Please come here.",
+    "exampleTranslation": "Будь ласка, підійди сюди."
+  },
+  {
+    "word": "computer",
+    "translation": "комп'ютер",
+    "transcription": "/kəmˈpjuːtər/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Technology",
+    "example": "I use a computer every day.",
+    "exampleTranslation": "Я користуюся комп'ютером щодня."
+  },
+  {
+    "word": "cook",
+    "translation": "готувати їжу",
+    "transcription": "/kʊk/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Food",
+    "example": "I cook dinner with my mother.",
+    "exampleTranslation": "Я готую вечерю з мамою."
+  },
+  {
+    "word": "cool",
+    "translation": "прохолодний; класний",
+    "transcription": "/kuːl/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "This is a cool idea.",
+    "exampleTranslation": "Це класна ідея."
+  },
+  {
+    "word": "correct",
+    "translation": "правильний; виправляти",
+    "transcription": "/kəˈrekt/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Education",
+    "example": "Your answer is correct.",
+    "exampleTranslation": "Твоя відповідь правильна."
+  },
+  {
+    "word": "cousin",
+    "translation": "двоюрідний брат; двоюрідна сестра",
+    "transcription": "/ˈkʌzn/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Family",
+    "example": "My cousin lives in London.",
+    "exampleTranslation": "Мій двоюрідний брат живе в Лондоні."
+  },
+  {
+    "word": "cow",
+    "translation": "корова",
+    "transcription": "/kaʊ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Animals",
+    "example": "The cow is in the field.",
+    "exampleTranslation": "Корова на полі."
+  },
+  {
+    "word": "cup",
+    "translation": "чашка",
+    "transcription": "/kʌp/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Home",
+    "example": "I have a cup of tea.",
+    "exampleTranslation": "У мене є чашка чаю."
+  },
+  {
+    "word": "customer",
+    "translation": "клієнт; покупець",
+    "transcription": "/ˈkʌstəmər/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Shopping",
+    "example": "The customer is waiting.",
+    "exampleTranslation": "Клієнт чекає."
+  },
+  {
+    "word": "cut",
+    "translation": "різати; вирізати",
+    "transcription": "/kʌt/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Daily Life",
+    "example": "Cut the paper carefully.",
+    "exampleTranslation": "Обережно розріж папір."
+  },
+  {
+    "word": "dad",
+    "translation": "тато",
+    "transcription": "/dæd/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Family",
+    "example": "My dad works in a bank.",
+    "exampleTranslation": "Мій тато працює в банку."
+  },
+  {
+    "word": "daughter",
+    "translation": "дочка",
+    "transcription": "/ˈdɔːtər/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Family",
+    "example": "Their daughter is five years old.",
+    "exampleTranslation": "Їхній дочці п'ять років."
+  },
+  {
+    "word": "dark",
+    "translation": "темний; темрява",
+    "transcription": "/dɑːk/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "My room is dark.",
+    "exampleTranslation": "Моя кімната темна."
+  },
+  {
+    "word": "decide",
+    "translation": "вирішувати",
+    "transcription": "/dɪˈsaɪd/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Daily Life",
+    "example": "I cannot decide what to eat.",
+    "exampleTranslation": "Я не можу вирішити, що їсти."
+  },
+  {
+    "word": "delicious",
+    "translation": "смачний",
+    "transcription": "/dɪˈlɪʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Food",
+    "example": "This cake is delicious.",
+    "exampleTranslation": "Цей торт дуже смачний."
+  },
+  {
+    "word": "describe",
+    "translation": "описувати",
+    "transcription": "/dɪˈskraɪb/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Communication",
+    "example": "Can you describe your room?",
+    "exampleTranslation": "Можеш описати свою кімнату?"
+  },
+  {
+    "word": "different",
+    "translation": "різний; відмінний",
+    "transcription": "/ˈdɪfrənt/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "We have different ideas.",
+    "exampleTranslation": "У нас різні ідеї."
+  },
+  {
+    "word": "dinner",
+    "translation": "вечеря",
+    "transcription": "/ˈdɪnər/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "Dinner is ready.",
+    "exampleTranslation": "Вечеря готова."
+  },
+  {
+    "word": "dirty",
+    "translation": "брудний",
+    "transcription": "/ˈdɜːti/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "My shoes are dirty.",
+    "exampleTranslation": "Моє взуття брудне."
+  },
+  {
+    "word": "doctor",
+    "translation": "лікар",
+    "transcription": "/ˈdɒktər/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "The doctor is here.",
+    "exampleTranslation": "Лікар тут."
+  },
+  {
+    "word": "dog",
+    "translation": "собака",
+    "transcription": "/dɒɡ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Animals",
+    "example": "I have a dog.",
+    "exampleTranslation": "У мене є собака."
+  },
+  {
+    "word": "door",
+    "translation": "двері",
+    "transcription": "/dɔːr/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Home",
+    "example": "Please close the door.",
+    "exampleTranslation": "Будь ласка, зачини двері."
+  },
+  {
+    "word": "down",
+    "translation": "вниз; унизу",
+    "transcription": "/daʊn/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Directions",
+    "example": "Sit down, please.",
+    "exampleTranslation": "Сядь, будь ласка."
+  },
+  {
+    "word": "draw",
+    "translation": "малювати",
+    "transcription": "/drɔː/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Activities",
+    "example": "I like to draw.",
+    "exampleTranslation": "Я люблю малювати."
+  },
+  {
+    "word": "dream",
+    "translation": "мрія; сон",
+    "transcription": "/driːm/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Daily Life",
+    "example": "I have a big dream.",
+    "exampleTranslation": "У мене є велика мрія."
+  },
+  {
+    "word": "dress",
+    "translation": "сукня",
+    "transcription": "/dres/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Clothes",
+    "example": "Her dress is blue.",
+    "exampleTranslation": "Її сукня синя."
+  },
+  {
+    "word": "dry",
+    "translation": "сухий",
+    "transcription": "/draɪ/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "My clothes are dry.",
+    "exampleTranslation": "Мій одяг сухий."
+  },
+  {
+    "word": "drive",
+    "translation": "водити автомобіль",
+    "transcription": "/draɪv/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Transport",
+    "example": "I can drive a car.",
+    "exampleTranslation": "Я вмію водити автомобіль."
+  },
+  {
+    "word": "early",
+    "translation": "рано; ранній",
+    "transcription": "/ˈɜːli/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Time",
+    "example": "I get up early.",
+    "exampleTranslation": "Я прокидаюся рано."
+  },
+  {
+    "word": "east",
+    "translation": "схід; східний",
+    "transcription": "/iːst/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Directions",
+    "example": "The sun rises in the east.",
+    "exampleTranslation": "Сонце сходить на сході."
+  },
+  {
+    "word": "eat",
+    "translation": "їсти",
+    "transcription": "/iːt/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Food",
+    "example": "I eat breakfast at seven.",
+    "exampleTranslation": "Я снідаю о сьомій."
+  },
+  {
+    "word": "egg",
+    "translation": "яйце",
+    "transcription": "/eɡ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "I would like an egg.",
+    "exampleTranslation": "Я хотів би яйце."
+  },
+  {
+    "word": "eight",
+    "translation": "вісім",
+    "transcription": "/eɪt/",
+    "partOfSpeech": "numeral",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "I have eight books.",
+    "exampleTranslation": "У мене є вісім книжок."
+  },
+  {
+    "word": "eighteen",
+    "translation": "вісімнадцять",
+    "transcription": "/ˌeɪˈtiːn/",
+    "partOfSpeech": "numeral",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "She is eighteen years old.",
+    "exampleTranslation": "Їй вісімнадцять років."
+  },
+  {
+    "word": "eighty",
+    "translation": "вісімдесят",
+    "transcription": "/ˈeɪti/",
+    "partOfSpeech": "numeral",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "My grandfather is eighty.",
+    "exampleTranslation": "Моєму дідусеві вісімдесят."
+  },
+  {
+    "word": "eleven",
+    "translation": "одинадцять",
+    "transcription": "/ɪˈlevən/",
+    "partOfSpeech": "numeral",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "There are eleven students.",
+    "exampleTranslation": "Є одинадцять студентів."
+  },
+  {
+    "word": "email",
+    "translation": "електронний лист; електронна пошта",
+    "transcription": "/ˈiːmeɪl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Technology",
+    "example": "I sent you an email.",
+    "exampleTranslation": "Я надіслав тобі електронного листа."
+  },
+  {
+    "word": "end",
+    "translation": "кінець; закінчувати",
+    "transcription": "/end/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Daily Life",
+    "example": "This is the end of the film.",
+    "exampleTranslation": "Це кінець фільму."
+  },
+  {
+    "word": "English",
+    "translation": "англійська мова; англійський",
+    "transcription": "/ˈɪŋɡlɪʃ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Languages",
+    "example": "I study English every day.",
+    "exampleTranslation": "Я вивчаю англійську щодня."
+  },
+  {
+    "word": "enjoy",
+    "translation": "насолоджуватися; отримувати задоволення",
+    "transcription": "/ɪnˈdʒɔɪ/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Feelings",
+    "example": "I enjoy music.",
+    "exampleTranslation": "Я насолоджуюся музикою."
+  },
+  {
+    "word": "even",
+    "translation": "навіть",
+    "transcription": "/ˈiːvən/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Common Words",
+    "example": "Even my brother likes it.",
+    "exampleTranslation": "Навіть моєму братові це подобається."
+  },
+  {
+    "word": "every",
+    "translation": "кожен; кожна; кожне",
+    "transcription": "/ˈevri/",
+    "partOfSpeech": "determiner",
+    "level": "A1",
+    "category": "Common Words",
+    "example": "I go to school every day.",
+    "exampleTranslation": "Я ходжу до школи щодня."
+  },
+  {
+    "word": "everyone",
+    "translation": "усі; кожен",
+    "transcription": "/ˈevriwʌn/",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "category": "People",
+    "example": "Everyone is happy.",
+    "exampleTranslation": "Усі щасливі."
+  },
+  {
+    "word": "everything",
+    "translation": "усе; все",
+    "transcription": "/ˈevriθɪŋ/",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "category": "Common Words",
+    "example": "Everything is ready.",
+    "exampleTranslation": "Усе готово."
+  },
+  {
+    "word": "exam",
+    "translation": "іспит; екзамен",
+    "transcription": "/ɪɡˈzæm/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "My exam is tomorrow.",
+    "exampleTranslation": "Мій іспит завтра."
+  },
+  {
+    "word": "example",
+    "translation": "приклад",
+    "transcription": "/ɪɡˈzɑːmpəl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "Can you give me an example?",
+    "exampleTranslation": "Можеш навести мені приклад?"
+  },
+  {
+    "word": "excited",
+    "translation": "схвильований; у захваті",
+    "transcription": "/ɪkˈsaɪtɪd/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Feelings",
+    "example": "I am excited about the trip.",
+    "exampleTranslation": "Я в захваті від поїздки."
+  },
+  {
+    "word": "excuse",
+    "translation": "вибачати; вибачення",
+    "transcription": "/ɪkˈskjuːz/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Communication",
+    "example": "Excuse me, where is the station?",
+    "exampleTranslation": "Вибачте, де знаходиться станція?"
+  },
+  {
+    "word": "exercise",
+    "translation": "вправа; тренуватися",
+    "transcription": "/ˈeksəsaɪz/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Activities",
+    "example": "This exercise is easy.",
+    "exampleTranslation": "Ця вправа легка."
+  },
+  {
+    "word": "expensive",
+    "translation": "дорогий",
+    "transcription": "/ɪkˈspensɪv/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Shopping",
+    "example": "This phone is expensive.",
+    "exampleTranslation": "Цей телефон дорогий."
+  },
+  {
+    "word": "explain",
+    "translation": "пояснювати",
+    "transcription": "/ɪkˈspleɪn/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Communication",
+    "example": "Can you explain this word?",
+    "exampleTranslation": "Можеш пояснити це слово?"
+  },
+  {
+    "word": "eye",
+    "translation": "око",
+    "transcription": "/aɪ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Body",
+    "example": "My eye is blue.",
+    "exampleTranslation": "Моє око блакитне."
+  },
+  {
+    "word": "face",
+    "translation": "обличчя",
+    "transcription": "/feɪs/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Body",
+    "example": "Wash your face.",
+    "exampleTranslation": "Умий обличчя."
+  },
+  {
+    "word": "fact",
+    "translation": "факт",
+    "transcription": "/fækt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Common Words",
+    "example": "This is an interesting fact.",
+    "exampleTranslation": "Це цікавий факт."
+  },
+  {
+    "word": "fall",
+    "translation": "падати; осінь",
+    "transcription": "/fɔːl/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Daily Life",
+    "example": "Leaves fall from the trees.",
+    "exampleTranslation": "Листя падає з дерев."
+  },
+  {
+    "word": "false",
+    "translation": "неправдивий; хибний",
+    "transcription": "/fɔːls/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "That answer is false.",
+    "exampleTranslation": "Ця відповідь неправильна."
+  },
+  {
+    "word": "far",
+    "translation": "далеко; далекий",
+    "transcription": "/fɑː/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Directions",
+    "example": "The school is not far.",
+    "exampleTranslation": "Школа знаходиться недалеко."
+  },
+  {
+    "word": "farm",
+    "translation": "ферма",
+    "transcription": "/fɑːm/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Places",
+    "example": "My uncle has a farm.",
+    "exampleTranslation": "У мого дядька є ферма."
+  },
+  {
+    "word": "farmer",
+    "translation": "фермер",
+    "transcription": "/ˈfɑːmə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "The farmer works every day.",
+    "exampleTranslation": "Фермер працює щодня."
+  },
+  {
+    "word": "fast",
+    "translation": "швидкий; швидко",
+    "transcription": "/fɑːst/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "This car is very fast.",
+    "exampleTranslation": "Ця машина дуже швидка."
+  },
+  {
+    "word": "father",
+    "translation": "батько",
+    "transcription": "/ˈfɑːðə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Family",
+    "example": "My father is a teacher.",
+    "exampleTranslation": "Мій батько — вчитель."
+  },
+  {
+    "word": "favourite",
+    "translation": "улюблений",
+    "transcription": "/ˈfeɪvərɪt/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "Blue is my favourite colour.",
+    "exampleTranslation": "Синій — мій улюблений колір."
+  },
+  {
+    "word": "feel",
+    "translation": "відчувати",
+    "transcription": "/fiːl/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Feelings",
+    "example": "I feel happy today.",
+    "exampleTranslation": "Сьогодні я почуваюся щасливим."
+  },
+  {
+    "word": "feeling",
+    "translation": "почуття; відчуття",
+    "transcription": "/ˈfiːlɪŋ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Feelings",
+    "example": "Happiness is a good feeling.",
+    "exampleTranslation": "Щастя — це приємне почуття."
+  },
+  {
+    "word": "few",
+    "translation": "мало; кілька",
+    "transcription": "/fjuː/",
+    "partOfSpeech": "determiner",
+    "level": "A1",
+    "category": "Common Words",
+    "example": "I have a few friends.",
+    "exampleTranslation": "У мене є кілька друзів."
+  },
+  {
+    "word": "field",
+    "translation": "поле",
+    "transcription": "/fiːld/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Nature",
+    "example": "The children play in the field.",
+    "exampleTranslation": "Діти граються на полі."
+  },
+  {
+    "word": "fifteen",
+    "translation": "п'ятнадцять",
+    "transcription": "/ˌfɪfˈtiːn/",
+    "partOfSpeech": "numeral",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "She is fifteen years old.",
+    "exampleTranslation": "Їй п'ятнадцять років."
+  },
+  {
+    "word": "fifth",
+    "translation": "п'ятий",
+    "transcription": "/fɪfθ/",
+    "partOfSpeech": "numeral",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "Today is the fifth of May.",
+    "exampleTranslation": "Сьогодні п'яте травня."
+  },
+  {
+    "word": "fifty",
+    "translation": "п'ятдесят",
+    "transcription": "/ˈfɪfti/",
+    "partOfSpeech": "numeral",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "The book costs fifty pounds.",
+    "exampleTranslation": "Книжка коштує п'ятдесят фунтів."
+  },
+  {
+    "word": "film",
+    "translation": "фільм",
+    "transcription": "/fɪlm/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Entertainment",
+    "example": "We watch a film on Sunday.",
+    "exampleTranslation": "Ми дивимося фільм у неділю."
+  },
+  {
+    "word": "find",
+    "translation": "знаходити",
+    "transcription": "/faɪnd/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Daily Life",
+    "example": "I cannot find my keys.",
+    "exampleTranslation": "Я не можу знайти свої ключі."
+  },
+  {
+    "word": "fine",
+    "translation": "добре; гаразд",
+    "transcription": "/faɪn/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Feelings",
+    "example": "I am fine, thank you.",
+    "exampleTranslation": "У мене все добре, дякую."
+  },
+  {
+    "word": "finish",
+    "translation": "закінчувати",
+    "transcription": "/ˈfɪnɪʃ/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Daily Life",
+    "example": "I finish work at five.",
+    "exampleTranslation": "Я закінчую роботу о п'ятій."
+  },
+  {
+    "word": "first",
+    "translation": "перший; спочатку",
+    "transcription": "/fɜːst/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Time",
+    "example": "This is my first lesson.",
+    "exampleTranslation": "Це мій перший урок."
+  },
+  {
+    "word": "fish",
+    "translation": "риба",
+    "transcription": "/fɪʃ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Animals",
+    "example": "I eat fish for dinner.",
+    "exampleTranslation": "Я їм рибу на вечерю."
+  },
+  {
+    "word": "five",
+    "translation": "п'ять",
+    "transcription": "/faɪv/",
+    "partOfSpeech": "numeral",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "I have five pencils.",
+    "exampleTranslation": "У мене є п'ять олівців."
+  },
+  {
+    "word": "floor",
+    "translation": "підлога; поверх",
+    "transcription": "/flɔː/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Home",
+    "example": "My room is on the second floor.",
+    "exampleTranslation": "Моя кімната на другому поверсі."
+  },
+  {
+    "word": "fly",
+    "translation": "літати; муха",
+    "transcription": "/flaɪ/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Animals",
+    "example": "Birds can fly.",
+    "exampleTranslation": "Птахи вміють літати."
+  },
+  {
+    "word": "follow",
+    "translation": "слідувати; йти за",
+    "transcription": "/ˈfɒləʊ/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Actions",
+    "example": "Follow me, please.",
+    "exampleTranslation": "Іди за мною, будь ласка."
+  },
+  {
+    "word": "foot",
+    "translation": "ступня; нога",
+    "transcription": "/fʊt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Body",
+    "example": "My foot hurts.",
+    "exampleTranslation": "У мене болить ступня."
+  },
+  {
+    "word": "football",
+    "translation": "футбол",
+    "transcription": "/ˈfʊtbɔːl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Sports",
+    "example": "We play football after school.",
+    "exampleTranslation": "Ми граємо у футбол після школи."
+  },
+  {
+    "word": "for",
+    "translation": "для; заради",
+    "transcription": "/fɔː/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "Grammar",
+    "example": "This present is for you.",
+    "exampleTranslation": "Цей подарунок для тебе."
+  },
+  {
+    "word": "forget",
+    "translation": "забувати",
+    "transcription": "/fəˈɡet/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Daily Life",
+    "example": "Do not forget your keys.",
+    "exampleTranslation": "Не забудь свої ключі."
+  },
+  {
+    "word": "forty",
+    "translation": "сорок",
+    "transcription": "/ˈfɔːti/",
+    "partOfSpeech": "numeral",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "My father is forty years old.",
+    "exampleTranslation": "Моєму батькові сорок років."
+  },
+  {
+    "word": "four",
+    "translation": "чотири",
+    "transcription": "/fɔː/",
+    "partOfSpeech": "numeral",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "I have four books.",
+    "exampleTranslation": "У мене є чотири книжки."
+  },
+  {
+    "word": "fourteen",
+    "translation": "чотирнадцять",
+    "transcription": "/ˌfɔːˈtiːn/",
+    "partOfSpeech": "numeral",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "There are fourteen students.",
+    "exampleTranslation": "Є чотирнадцять студентів."
+  },
+  {
+    "word": "free",
+    "translation": "безкоштовний; вільний",
+    "transcription": "/friː/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Common Words",
+    "example": "The museum is free today.",
+    "exampleTranslation": "Сьогодні музей безкоштовний."
+  },
+  {
+    "word": "forest",
+    "translation": "ліс",
+    "transcription": "/ˈfɒrɪst/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Nature",
+    "example": "There is a forest near my house.",
+    "exampleTranslation": "Біля мого будинку є ліс."
+  },
+  {
+    "word": "friendship",
+    "translation": "дружба",
+    "transcription": "/ˈfrendʃɪp/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "Their friendship is strong.",
+    "exampleTranslation": "Їхня дружба міцна."
+  },
+  {
+    "word": "game",
+    "translation": "гра",
+    "transcription": "/ɡeɪm/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Entertainment",
+    "example": "Let's play a game.",
+    "exampleTranslation": "Давай зіграємо в гру."
+  },
+  {
+    "word": "get",
+    "translation": "отримувати; діставати",
+    "transcription": "/ɡet/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Actions",
+    "example": "I get a letter every week.",
+    "exampleTranslation": "Я отримую лист щотижня."
+  },
+  {
+    "word": "girl",
+    "translation": "дівчинка; дівчина",
+    "transcription": "/ɡɜːl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "The girl is my sister.",
+    "exampleTranslation": "Ця дівчина — моя сестра."
+  },
+  {
+    "word": "glass",
+    "translation": "склянка; скло",
+    "transcription": "/ɡlɑːs/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Home",
+    "example": "Can I have a glass of water?",
+    "exampleTranslation": "Можна мені склянку води?"
+  },
+  {
+    "word": "go",
+    "translation": "йти; їхати",
+    "transcription": "/ɡəʊ/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Actions",
+    "example": "I go to school every day.",
+    "exampleTranslation": "Я ходжу до школи щодня."
+  },
+  {
+    "word": "good",
+    "translation": "хороший; добрий",
+    "transcription": "/ɡʊd/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "This is a good book.",
+    "exampleTranslation": "Це хороша книжка."
+  },
+  {
+    "word": "goodbye",
+    "translation": "до побачення",
+    "transcription": "/ˌɡʊdˈbaɪ/",
+    "partOfSpeech": "interjection",
+    "level": "A1",
+    "category": "Communication",
+    "example": "Goodbye, see you tomorrow!",
+    "exampleTranslation": "До побачення, побачимося завтра!"
+  },
+  {
+    "word": "grandfather",
+    "translation": "дідусь",
+    "transcription": "/ˈɡrænfɑːðə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Family",
+    "example": "My grandfather is very kind.",
+    "exampleTranslation": "Мій дідусь дуже добрий."
+  },
+  {
+    "word": "grandmother",
+    "translation": "бабуся",
+    "transcription": "/ˈɡrænmʌðə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Family",
+    "example": "My grandmother lives in a small town.",
+    "exampleTranslation": "Моя бабуся живе в маленькому місті."
+  },
+  {
+    "word": "great",
+    "translation": "чудовий; великий",
+    "transcription": "/ɡreɪt/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "We had a great day.",
+    "exampleTranslation": "У нас був чудовий день."
+  },
+  {
+    "word": "group",
+    "translation": "група",
+    "transcription": "/ɡruːp/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "We work in a small group.",
+    "exampleTranslation": "Ми працюємо в невеликій групі."
+  },
+  {
+    "word": "grow",
+    "translation": "рости; вирощувати",
+    "transcription": "/ɡrəʊ/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Nature",
+    "example": "Flowers grow in the garden.",
+    "exampleTranslation": "Квіти ростуть у саду."
+  },
+  {
+    "word": "hair",
+    "translation": "волосся",
+    "transcription": "/heə(r)/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "Her hair is long.",
+    "exampleTranslation": "У неї довге волосся."
+  },
+  {
+    "word": "half",
+    "translation": "половина",
+    "transcription": "/hɑːf/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "I ate half of the apple.",
+    "exampleTranslation": "Я з'їв половину яблука."
+  },
+  {
+    "word": "hand",
+    "translation": "рука, кисть",
+    "transcription": "/hænd/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Body",
+    "example": "Raise your hand.",
+    "exampleTranslation": "Підніми руку."
+  },
+  {
+    "word": "hard",
+    "translation": "важкий, складний",
+    "transcription": "/hɑːd/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Adjectives",
+    "example": "This question is hard.",
+    "exampleTranslation": "Це питання складне."
+  },
+  {
+    "word": "hat",
+    "translation": "капелюх, шапка",
+    "transcription": "/hæt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Clothes",
+    "example": "He has a black hat.",
+    "exampleTranslation": "У нього є чорний капелюх."
+  },
+  {
+    "word": "have",
+    "translation": "мати",
+    "transcription": "/hæv/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "I have a sister.",
+    "exampleTranslation": "У мене є сестра."
+  },
+  {
+    "word": "he",
+    "translation": "він",
+    "transcription": "/hiː/",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "category": "Pronouns",
+    "example": "He is my brother.",
+    "exampleTranslation": "Він мій брат."
+  },
+  {
+    "word": "head",
+    "translation": "голова",
+    "transcription": "/hed/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Body",
+    "example": "My head hurts.",
+    "exampleTranslation": "У мене болить голова."
+  },
+  {
+    "word": "hear",
+    "translation": "чути",
+    "transcription": "/hɪə(r)/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "I can hear music.",
+    "exampleTranslation": "Я чую музику."
+  },
+  {
+    "word": "hello",
+    "translation": "привіт",
+    "transcription": "/həˈləʊ/",
+    "partOfSpeech": "exclamation",
+    "level": "A1",
+    "category": "Greetings",
+    "example": "Hello, how are you?",
+    "exampleTranslation": "Привіт, як справи?"
+  },
+  {
+    "word": "her",
+    "translation": "її, їй",
+    "transcription": "/hɜː(r)/",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "category": "Pronouns",
+    "example": "I know her.",
+    "exampleTranslation": "Я знаю її."
+  },
+  {
+    "word": "here",
+    "translation": "тут, сюди",
+    "transcription": "/hɪə(r)/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Places",
+    "example": "Come here, please.",
+    "exampleTranslation": "Підійди сюди, будь ласка."
+  },
+  {
+    "word": "high",
+    "translation": "високий",
+    "transcription": "/haɪ/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Adjectives",
+    "example": "That building is very high.",
+    "exampleTranslation": "Та будівля дуже висока."
+  },
+  {
+    "word": "him",
+    "translation": "його, йому",
+    "transcription": "/hɪm/",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "category": "Pronouns",
+    "example": "I know him.",
+    "exampleTranslation": "Я знаю його."
+  },
+  {
+    "word": "his",
+    "translation": "його",
+    "transcription": "/hɪz/",
+    "partOfSpeech": "determiner",
+    "level": "A1",
+    "category": "Pronouns",
+    "example": "This is his book.",
+    "exampleTranslation": "Це його книга."
+  },
+  {
+    "word": "hobby",
+    "translation": "хобі, захоплення",
+    "transcription": "/ˈhɒbi/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Free time",
+    "example": "My hobby is reading.",
+    "exampleTranslation": "Моє хобі — читання."
+  },
+  {
+    "word": "holiday",
+    "translation": "свято, канікули, відпустка",
+    "transcription": "/ˈhɒlədeɪ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Travel",
+    "example": "We are on holiday.",
+    "exampleTranslation": "Ми у відпустці."
+  },
+  {
+    "word": "homework",
+    "translation": "домашнє завдання",
+    "transcription": "/ˈhəʊmwɜːk/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "I have a lot of homework.",
+    "exampleTranslation": "У мене багато домашнього завдання."
+  },
+  {
+    "word": "horse",
+    "translation": "кінь",
+    "transcription": "/hɔːs/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Animals",
+    "example": "The horse is brown.",
+    "exampleTranslation": "Кінь коричневий."
+  },
+  {
+    "word": "hospital",
+    "translation": "лікарня",
+    "transcription": "/ˈhɒspɪtl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Health",
+    "example": "She works in a hospital.",
+    "exampleTranslation": "Вона працює в лікарні."
+  },
+  {
+    "word": "hot",
+    "translation": "гарячий, спекотний",
+    "transcription": "/hɒt/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Adjectives",
+    "example": "The tea is hot.",
+    "exampleTranslation": "Чай гарячий."
+  },
+  {
+    "word": "hotel",
+    "translation": "готель",
+    "transcription": "/həʊˈtel/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Travel",
+    "example": "We are staying at a hotel.",
+    "exampleTranslation": "Ми зупинилися в готелі."
+  },
+  {
+    "word": "hour",
+    "translation": "година",
+    "transcription": "/ˈaʊə(r)/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Time",
+    "example": "I study for one hour.",
+    "exampleTranslation": "Я навчаюся одну годину."
+  },
+  {
+    "word": "how",
+    "translation": "як",
+    "transcription": "/haʊ/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Common words",
+    "example": "How are you?",
+    "exampleTranslation": "Як справи?"
+  },
+  {
+    "word": "hundred",
+    "translation": "сто",
+    "transcription": "/ˈhʌndrəd/",
+    "partOfSpeech": "number",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "There are one hundred people.",
+    "exampleTranslation": "Там сто людей."
+  },
+  {
+    "word": "hungry",
+    "translation": "голодний",
+    "transcription": "/ˈhʌŋɡri/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Food",
+    "example": "I am hungry.",
+    "exampleTranslation": "Я голодний."
+  },
+  {
+    "word": "husband",
+    "translation": "чоловік, чоловік у шлюбі",
+    "transcription": "/ˈhʌzbənd/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Family",
+    "example": "Her husband is a teacher.",
+    "exampleTranslation": "Її чоловік — учитель."
+  },
+  {
+    "word": "hey",
+    "translation": "гей, привіт",
+    "transcription": "/heɪ/",
+    "partOfSpeech": "exclamation",
+    "level": "A1",
+    "category": "Greetings",
+    "example": "Hey, look at this!",
+    "exampleTranslation": "Гей, подивись на це!"
+  },
+  {
+    "word": "hi",
+    "translation": "привіт",
+    "transcription": "/haɪ/",
+    "partOfSpeech": "exclamation",
+    "level": "A1",
+    "category": "Greetings",
+    "example": "Hi, Anna!",
+    "exampleTranslation": "Привіт, Анно!"
+  },
+  {
+    "word": "haircut",
+    "translation": "стрижка",
+    "transcription": "/ˈheəkʌt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Appearance",
+    "example": "I need a haircut.",
+    "exampleTranslation": "Мені потрібно підстригтися."
+  },
+  {
+    "word": "I",
+    "translation": "я",
+    "transcription": "/aɪ/",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "category": "Pronouns",
+    "example": "I am a student.",
+    "exampleTranslation": "Я студент."
+  },
+  {
+    "word": "ice",
+    "translation": "лід",
+    "transcription": "/aɪs/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "The ice is cold.",
+    "exampleTranslation": "Лід холодний."
+  },
+  {
+    "word": "idea",
+    "translation": "ідея, думка",
+    "transcription": "/aɪˈdɪə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Common words",
+    "example": "I have a good idea.",
+    "exampleTranslation": "У мене є гарна ідея."
+  },
+  {
+    "word": "if",
+    "translation": "якщо",
+    "transcription": "/ɪf/",
+    "partOfSpeech": "conjunction",
+    "level": "A1",
+    "category": "Common words",
+    "example": "Call me if you need help.",
+    "exampleTranslation": "Зателефонуй мені, якщо тобі потрібна допомога."
+  },
+  {
+    "word": "ill",
+    "translation": "хворий",
+    "transcription": "/ɪl/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Health",
+    "example": "She is ill today.",
+    "exampleTranslation": "Вона сьогодні хвора."
+  },
+  {
+    "word": "important",
+    "translation": "важливий",
+    "transcription": "/ɪmˈpɔːtənt/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Adjectives",
+    "example": "Family is important.",
+    "exampleTranslation": "Сім'я важлива."
+  },
+  {
+    "word": "in",
+    "translation": "у, в",
+    "transcription": "/ɪn/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "Prepositions",
+    "example": "The keys are in my bag.",
+    "exampleTranslation": "Ключі в моїй сумці."
+  },
+  {
+    "word": "insect",
+    "translation": "комаха",
+    "transcription": "/ˈɪnsekt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Animals",
+    "example": "A bee is an insect.",
+    "exampleTranslation": "Бджола — це комаха."
+  },
+  {
+    "word": "inside",
+    "translation": "усередині, всередину",
+    "transcription": "/ˌɪnˈsaɪd/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Places",
+    "example": "Come inside.",
+    "exampleTranslation": "Заходь усередину."
+  },
+  {
+    "word": "interesting",
+    "translation": "цікавий",
+    "transcription": "/ˈɪntrəstɪŋ/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Adjectives",
+    "example": "This book is interesting.",
+    "exampleTranslation": "Ця книга цікава."
+  },
+  {
+    "word": "internet",
+    "translation": "інтернет",
+    "transcription": "/ˈɪntənet/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Technology",
+    "example": "I use the internet every day.",
+    "exampleTranslation": "Я користуюся інтернетом щодня."
+  },
+  {
+    "word": "into",
+    "translation": "у, всередину",
+    "transcription": "/ˈɪntuː/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "Prepositions",
+    "example": "She goes into the room.",
+    "exampleTranslation": "Вона заходить у кімнату."
+  },
+  {
+    "word": "island",
+    "translation": "острів",
+    "transcription": "/ˈaɪlənd/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Nature",
+    "example": "We live on an island.",
+    "exampleTranslation": "Ми живемо на острові."
+  },
+  {
+    "word": "it",
+    "translation": "воно, це",
+    "transcription": "/ɪt/",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "category": "Pronouns",
+    "example": "It is a cat.",
+    "exampleTranslation": "Це кіт."
+  },
+  {
+    "word": "its",
+    "translation": "його, її (про предмет або тварину)",
+    "transcription": "/ɪts/",
+    "partOfSpeech": "determiner",
+    "level": "A1",
+    "category": "Pronouns",
+    "example": "The dog is eating its food.",
+    "exampleTranslation": "Собака їсть свою їжу."
+  },
+  {
+    "word": "jacket",
+    "translation": "куртка, піджак",
+    "transcription": "/ˈdʒækɪt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Clothes",
+    "example": "My jacket is black.",
+    "exampleTranslation": "Моя куртка чорна."
+  },
+  {
+    "word": "jam",
+    "translation": "варення, джем",
+    "transcription": "/dʒæm/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "I like strawberry jam.",
+    "exampleTranslation": "Я люблю полуничний джем."
+  },
+  {
+    "word": "January",
+    "translation": "січень",
+    "transcription": "/ˈdʒænjuəri/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Months",
+    "example": "My birthday is in January.",
+    "exampleTranslation": "Мій день народження в січні."
+  },
+  {
+    "word": "jeans",
+    "translation": "джинси",
+    "transcription": "/dʒiːnz/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Clothes",
+    "example": "These jeans are blue.",
+    "exampleTranslation": "Ці джинси сині."
+  },
+  {
+    "word": "job",
+    "translation": "робота, професія",
+    "transcription": "/dʒɒb/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Work",
+    "example": "She has a new job.",
+    "exampleTranslation": "У неї нова робота."
+  },
+  {
+    "word": "join",
+    "translation": "приєднуватися",
+    "transcription": "/dʒɔɪn/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "Can I join you?",
+    "exampleTranslation": "Можна до вас приєднатися?"
+  },
+  {
+    "word": "juice",
+    "translation": "сік",
+    "transcription": "/dʒuːs/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "I drink orange juice.",
+    "exampleTranslation": "Я п'ю апельсиновий сік."
+  },
+  {
+    "word": "July",
+    "translation": "липень",
+    "transcription": "/dʒuˈlaɪ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Months",
+    "example": "We go on holiday in July.",
+    "exampleTranslation": "Ми їдемо у відпустку в липні."
+  },
+  {
+    "word": "jump",
+    "translation": "стрибати",
+    "transcription": "/dʒʌmp/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "The children jump and play.",
+    "exampleTranslation": "Діти стрибають і граються."
+  },
+  {
+    "word": "June",
+    "translation": "червень",
+    "transcription": "/dʒuːn/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Months",
+    "example": "Summer starts in June.",
+    "exampleTranslation": "Літо починається в червні."
+  },
+  {
+    "word": "just",
+    "translation": "просто, щойно",
+    "transcription": "/dʒʌst/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Common words",
+    "example": "I just want some water.",
+    "exampleTranslation": "Я просто хочу трохи води."
+  },
+  {
+    "word": "key",
+    "translation": "ключ",
+    "transcription": "/kiː/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Everyday objects",
+    "example": "Where is my key?",
+    "exampleTranslation": "Де мій ключ?"
+  },
+  {
+    "word": "kick",
+    "translation": "бити ногою",
+    "transcription": "/kɪk/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "He can kick the ball.",
+    "exampleTranslation": "Він може вдарити по м'ячу ногою."
+  },
+  {
+    "word": "kitchen",
+    "translation": "кухня",
+    "transcription": "/ˈkɪtʃɪn/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Home",
+    "example": "My mother is in the kitchen.",
+    "exampleTranslation": "Моя мама на кухні."
+  },
+  {
+    "word": "know",
+    "translation": "знати",
+    "transcription": "/nəʊ/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "I know the answer.",
+    "exampleTranslation": "Я знаю відповідь."
+  },
+  {
+    "word": "language",
+    "translation": "мова",
+    "transcription": "/ˈlæŋɡwɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "English is an international language.",
+    "exampleTranslation": "Англійська — міжнародна мова."
+  },
+  {
+    "word": "large",
+    "translation": "великий, просторний",
+    "transcription": "/lɑːdʒ/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Adjectives",
+    "example": "They live in a large house.",
+    "exampleTranslation": "Вони живуть у великому будинку."
+  },
+  {
+    "word": "last",
+    "translation": "останній, минулий",
+    "transcription": "/lɑːst/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Common words",
+    "example": "This is my last question.",
+    "exampleTranslation": "Це моє останнє запитання."
+  },
+  {
+    "word": "late",
+    "translation": "пізній, запізнілий",
+    "transcription": "/leɪt/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Time",
+    "example": "I am late for school.",
+    "exampleTranslation": "Я запізнююся до школи."
+  },
+  {
+    "word": "laugh",
+    "translation": "сміятися",
+    "transcription": "/lɑːf/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "They laugh at the joke.",
+    "exampleTranslation": "Вони сміються з жарту."
+  },
+  {
+    "word": "leave",
+    "translation": "залишати, йти",
+    "transcription": "/liːv/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "I leave home at eight.",
+    "exampleTranslation": "Я виходжу з дому о восьмій."
+  },
+  {
+    "word": "left",
+    "translation": "лівий, ліворуч",
+    "transcription": "/left/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Directions",
+    "example": "The shop is on the left.",
+    "exampleTranslation": "Магазин ліворуч."
+  },
+  {
+    "word": "leg",
+    "translation": "нога",
+    "transcription": "/leɡ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Body",
+    "example": "My leg hurts.",
+    "exampleTranslation": "У мене болить нога."
+  },
+  {
+    "word": "lesson",
+    "translation": "урок, заняття",
+    "transcription": "/ˈlesən/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "Our English lesson starts at nine.",
+    "exampleTranslation": "Наш урок англійської починається о дев'ятій."
+  },
+  {
+    "word": "let",
+    "translation": "дозволяти",
+    "transcription": "/let/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "Let me help you.",
+    "exampleTranslation": "Дозволь мені допомогти тобі."
+  },
+  {
+    "word": "letter",
+    "translation": "лист, літера",
+    "transcription": "/ˈletə(r)/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Communication",
+    "example": "I got a letter from my friend.",
+    "exampleTranslation": "Я отримав листа від свого друга."
+  },
+  {
+    "word": "library",
+    "translation": "бібліотека",
+    "transcription": "/ˈlaɪbrəri/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "I study in the library.",
+    "exampleTranslation": "Я навчаюся в бібліотеці."
+  },
+  {
+    "word": "life",
+    "translation": "життя",
+    "transcription": "/laɪf/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Common words",
+    "example": "Life is beautiful.",
+    "exampleTranslation": "Життя прекрасне."
+  },
+  {
+    "word": "like",
+    "translation": "подобатися, любити",
+    "transcription": "/laɪk/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "I like this song.",
+    "exampleTranslation": "Мені подобається ця пісня."
+  },
+  {
+    "word": "listen",
+    "translation": "слухати",
+    "transcription": "/ˈlɪsən/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "I listen to music every day.",
+    "exampleTranslation": "Я слухаю музику щодня."
+  },
+  {
+    "word": "man",
+    "translation": "чоловік",
+    "transcription": "/mæn/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "That man is my teacher.",
+    "exampleTranslation": "Той чоловік — мій учитель."
+  },
+  {
+    "word": "many",
+    "translation": "багато",
+    "transcription": "/ˈmeni/",
+    "partOfSpeech": "determiner",
+    "level": "A1",
+    "category": "Common words",
+    "example": "How many books do you have?",
+    "exampleTranslation": "Скільки книжок у тебе є?"
+  },
+  {
+    "word": "map",
+    "translation": "карта",
+    "transcription": "/mæp/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Travel",
+    "example": "Look at the map.",
+    "exampleTranslation": "Подивись на карту."
+  },
+  {
+    "word": "March",
+    "translation": "березень",
+    "transcription": "/mɑːtʃ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Months",
+    "example": "My birthday is in March.",
+    "exampleTranslation": "Мій день народження в березні."
+  },
+  {
+    "word": "married",
+    "translation": "одружений, заміжня",
+    "transcription": "/ˈmærid/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Family",
+    "example": "My sister is married.",
+    "exampleTranslation": "Моя сестра заміжня."
+  },
+  {
+    "word": "May",
+    "translation": "травень",
+    "transcription": "/meɪ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Months",
+    "example": "The weather is warm in May.",
+    "exampleTranslation": "У травні тепла погода."
+  },
+  {
+    "word": "maybe",
+    "translation": "можливо",
+    "transcription": "/ˈmeɪbi/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Common words",
+    "example": "Maybe I will come tomorrow.",
+    "exampleTranslation": "Можливо, я прийду завтра."
+  },
+  {
+    "word": "me",
+    "translation": "мене, мені",
+    "transcription": "/miː/",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "category": "Pronouns",
+    "example": "Can you help me?",
+    "exampleTranslation": "Можеш мені допомогти?"
+  },
+  {
+    "word": "mean",
+    "translation": "означати, мати на увазі",
+    "transcription": "/miːn/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "What does this word mean?",
+    "exampleTranslation": "Що означає це слово?"
+  },
+  {
+    "word": "meat",
+    "translation": "м'ясо",
+    "transcription": "/miːt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "I don't eat meat.",
+    "exampleTranslation": "Я не їм м'яса."
+  },
+  {
+    "word": "meet",
+    "translation": "зустрічати, знайомитися",
+    "transcription": "/miːt/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "Nice to meet you.",
+    "exampleTranslation": "Приємно познайомитися."
+  },
+  {
+    "word": "milk",
+    "translation": "молоко",
+    "transcription": "/mɪlk/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "I drink milk every morning.",
+    "exampleTranslation": "Я п'ю молоко щоранку."
+  },
+  {
+    "word": "minute",
+    "translation": "хвилина",
+    "transcription": "/ˈmɪnɪt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Time",
+    "example": "Wait a minute, please.",
+    "exampleTranslation": "Зачекай хвилинку, будь ласка."
+  },
+  {
+    "word": "miss",
+    "translation": "сумувати за кимось, пропускати",
+    "transcription": "/mɪs/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "I miss my family.",
+    "exampleTranslation": "Я сумую за своєю сім'єю."
+  },
+  {
+    "word": "Monday",
+    "translation": "понеділок",
+    "transcription": "/ˈmʌndeɪ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Days",
+    "example": "I go to university on Monday.",
+    "exampleTranslation": "Я йду до університету в понеділок."
+  },
+  {
+    "word": "name",
+    "translation": "ім'я, називати",
+    "transcription": "/neɪm/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Personal information",
+    "example": "My name is Anna.",
+    "exampleTranslation": "Мене звати Анна."
+  },
+  {
+    "word": "narrow",
+    "translation": "вузький",
+    "transcription": "/ˈnærəʊ/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "This is a narrow street.",
+    "exampleTranslation": "Це вузька вулиця."
+  },
+  {
+    "word": "nation",
+    "translation": "нація",
+    "transcription": "/ˈneɪʃən/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Society",
+    "example": "We are a small nation.",
+    "exampleTranslation": "Ми невелика нація."
+  },
+  {
+    "word": "national",
+    "translation": "національний",
+    "transcription": "/ˈnæʃənəl/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Society",
+    "example": "It is a national holiday.",
+    "exampleTranslation": "Це національне свято."
+  },
+  {
+    "word": "natural",
+    "translation": "природний",
+    "transcription": "/ˈnætʃərəl/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Nature",
+    "example": "This is natural light.",
+    "exampleTranslation": "Це природне світло."
+  },
+  {
+    "word": "near",
+    "translation": "біля, близько",
+    "transcription": "/nɪə/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "Place",
+    "example": "The shop is near my house.",
+    "exampleTranslation": "Магазин біля мого будинку."
+  },
+  {
+    "word": "neck",
+    "translation": "шия",
+    "transcription": "/nek/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Body",
+    "example": "My neck hurts.",
+    "exampleTranslation": "У мене болить шия."
+  },
+  {
+    "word": "need",
+    "translation": "потребувати, потреба",
+    "transcription": "/niːd/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Daily life",
+    "example": "I need some help.",
+    "exampleTranslation": "Мені потрібна допомога."
+  },
+  {
+    "word": "never",
+    "translation": "ніколи",
+    "transcription": "/ˈnevə/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Time",
+    "example": "I never drink coffee at night.",
+    "exampleTranslation": "Я ніколи не п'ю каву вночі."
+  },
+  {
+    "word": "new",
+    "translation": "новий",
+    "transcription": "/njuː/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "I have a new phone.",
+    "exampleTranslation": "У мене новий телефон."
+  },
+  {
+    "word": "news",
+    "translation": "новини",
+    "transcription": "/njuːz/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Media",
+    "example": "I watch the news every day.",
+    "exampleTranslation": "Я дивлюся новини щодня."
+  },
+  {
+    "word": "newspaper",
+    "translation": "газета",
+    "transcription": "/ˈnjuːzpeɪpə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Media",
+    "example": "My father reads a newspaper.",
+    "exampleTranslation": "Мій батько читає газету."
+  },
+  {
+    "word": "next",
+    "translation": "наступний, поруч",
+    "transcription": "/nekst/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Time",
+    "example": "See you next week.",
+    "exampleTranslation": "Побачимося наступного тижня."
+  },
+  {
+    "word": "nice",
+    "translation": "приємний, милий",
+    "transcription": "/naɪs/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "She is a nice person.",
+    "exampleTranslation": "Вона приємна людина."
+  },
+  {
+    "word": "night",
+    "translation": "ніч",
+    "transcription": "/naɪt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Time",
+    "example": "Good night!",
+    "exampleTranslation": "На добраніч!"
+  },
+  {
+    "word": "of",
+    "translation": "з, від, про",
+    "transcription": "/ɒv/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "Grammar",
+    "example": "A cup of tea, please.",
+    "exampleTranslation": "Чашку чаю, будь ласка."
+  },
+  {
+    "word": "off",
+    "translation": "вимкнений, геть",
+    "transcription": "/ɒf/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Daily life",
+    "example": "The TV is off.",
+    "exampleTranslation": "Телевізор вимкнений."
+  },
+  {
+    "word": "office",
+    "translation": "офіс, кабінет",
+    "transcription": "/ˈɒfɪs/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Work",
+    "example": "My mother works in an office.",
+    "exampleTranslation": "Моя мама працює в офісі."
+  },
+  {
+    "word": "often",
+    "translation": "часто",
+    "transcription": "/ˈɒfən/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Frequency",
+    "example": "I often read books.",
+    "exampleTranslation": "Я часто читаю книжки."
+  },
+  {
+    "word": "oil",
+    "translation": "олія, олія для приготування",
+    "transcription": "/ɔɪl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "We need some oil.",
+    "exampleTranslation": "Нам потрібно трохи олії."
+  },
+  {
+    "word": "old",
+    "translation": "старий",
+    "transcription": "/əʊld/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "This is an old house.",
+    "exampleTranslation": "Це старий будинок."
+  },
+  {
+    "word": "on",
+    "translation": "на, увімкнений",
+    "transcription": "/ɒn/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "Grammar",
+    "example": "The book is on the table.",
+    "exampleTranslation": "Книжка на столі."
+  },
+  {
+    "word": "once",
+    "translation": "один раз, колись",
+    "transcription": "/wʌns/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Time",
+    "example": "I go there once a week.",
+    "exampleTranslation": "Я ходжу туди раз на тиждень."
+  },
+  {
+    "word": "one",
+    "translation": "один",
+    "transcription": "/wʌn/",
+    "partOfSpeech": "number",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "I have one brother.",
+    "exampleTranslation": "У мене є один брат."
+  },
+  {
+    "word": "only",
+    "translation": "тільки, єдиний",
+    "transcription": "/ˈəʊnli/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Daily life",
+    "example": "I only have one sister.",
+    "exampleTranslation": "У мене є лише одна сестра."
+  },
+  {
+    "word": "opposite",
+    "translation": "навпроти, протилежний",
+    "transcription": "/ˈɒpəzɪt/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "Place",
+    "example": "The bank is opposite the school.",
+    "exampleTranslation": "Банк навпроти школи."
+  },
+  {
+    "word": "or",
+    "translation": "або",
+    "transcription": "/ɔː/",
+    "partOfSpeech": "conjunction",
+    "level": "A1",
+    "category": "Grammar",
+    "example": "Tea or coffee?",
+    "exampleTranslation": "Чай чи кава?"
+  },
+  {
+    "word": "orange",
+    "translation": "апельсин, помаранчевий",
+    "transcription": "/ˈɒrɪndʒ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "I eat an orange every day.",
+    "exampleTranslation": "Я їм апельсин щодня."
+  },
+  {
+    "word": "order",
+    "translation": "замовляти, замовлення",
+    "transcription": "/ˈɔːdə/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Food and shopping",
+    "example": "I want to order a pizza.",
+    "exampleTranslation": "Я хочу замовити піцу."
+  },
+  {
+    "word": "other",
+    "translation": "інший, інші",
+    "transcription": "/ˈʌðə/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "I have another book.",
+    "exampleTranslation": "У мене є інша книжка."
+  },
+  {
+    "word": "page",
+    "translation": "сторінка",
+    "transcription": "/peɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "Open your book at page ten.",
+    "exampleTranslation": "Відкрий свою книжку на десятій сторінці."
+  },
+  {
+    "word": "paint",
+    "translation": "фарбувати, малювати фарбами",
+    "transcription": "/peɪnt/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Hobbies",
+    "example": "I like to paint flowers.",
+    "exampleTranslation": "Я люблю малювати квіти фарбами."
+  },
+  {
+    "word": "pair",
+    "translation": "пара",
+    "transcription": "/peə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Everyday objects",
+    "example": "I need a new pair of shoes.",
+    "exampleTranslation": "Мені потрібна нова пара взуття."
+  },
+  {
+    "word": "paper",
+    "translation": "папір",
+    "transcription": "/ˈpeɪpə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "Can I have a piece of paper?",
+    "exampleTranslation": "Можна мені аркуш паперу?"
+  },
+  {
+    "word": "parent",
+    "translation": "один із батьків",
+    "transcription": "/ˈpeərənt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Family",
+    "example": "One parent is at home.",
+    "exampleTranslation": "Один із батьків удома."
+  },
+  {
+    "word": "park",
+    "translation": "парк, паркувати",
+    "transcription": "/pɑːk/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Places",
+    "example": "We walk in the park.",
+    "exampleTranslation": "Ми гуляємо в парку."
+  },
+  {
+    "word": "part",
+    "translation": "частина",
+    "transcription": "/pɑːt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Everyday words",
+    "example": "This is my favourite part.",
+    "exampleTranslation": "Це моя улюблена частина."
+  },
+  {
+    "word": "party",
+    "translation": "вечірка, свято",
+    "transcription": "/ˈpɑːti/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Social life",
+    "example": "We have a party on Saturday.",
+    "exampleTranslation": "У нас вечірка в суботу."
+  },
+  {
+    "word": "pass",
+    "translation": "проходити, передавати",
+    "transcription": "/pɑːs/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Actions",
+    "example": "Can you pass me the salt?",
+    "exampleTranslation": "Можеш передати мені сіль?"
+  },
+  {
+    "word": "passport",
+    "translation": "паспорт",
+    "transcription": "/ˈpɑːspɔːt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Travel",
+    "example": "I have my passport.",
+    "exampleTranslation": "У мене є мій паспорт."
+  },
+  {
+    "word": "past",
+    "translation": "після, за",
+    "transcription": "/pɑːst/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "Time",
+    "example": "It is half past six.",
+    "exampleTranslation": "Пів на сьому."
+  },
+  {
+    "word": "pay",
+    "translation": "платити",
+    "transcription": "/peɪ/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Money",
+    "example": "I pay by card.",
+    "exampleTranslation": "Я плачу карткою."
+  },
+  {
+    "word": "pen",
+    "translation": "ручка",
+    "transcription": "/pen/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "This is my blue pen.",
+    "exampleTranslation": "Це моя синя ручка."
+  },
+  {
+    "word": "pencil",
+    "translation": "олівець",
+    "transcription": "/ˈpensəl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "I write with a pencil.",
+    "exampleTranslation": "Я пишу олівцем."
+  },
+  {
+    "word": "people",
+    "translation": "люди",
+    "transcription": "/ˈpiːpəl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "There are many people here.",
+    "exampleTranslation": "Тут багато людей."
+  },
+  {
+    "word": "quarter",
+    "translation": "чверть, четверта частина",
+    "transcription": "/ˈkwɔːtə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Numbers and time",
+    "example": "It is a quarter past three.",
+    "exampleTranslation": "Чверть на четверту."
+  },
+  {
+    "word": "queen",
+    "translation": "королева",
+    "transcription": "/kwiːn/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "The queen lives in a palace.",
+    "exampleTranslation": "Королева живе в палаці."
+  },
+  {
+    "word": "question",
+    "translation": "запитання, питання",
+    "transcription": "/ˈkwestʃən/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Communication",
+    "example": "Can I ask a question?",
+    "exampleTranslation": "Можна поставити запитання?"
+  },
+  {
+    "word": "quick",
+    "translation": "швидкий",
+    "transcription": "/kwɪk/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "It is a quick game.",
+    "exampleTranslation": "Це швидка гра."
+  },
+  {
+    "word": "quiet",
+    "translation": "тихий, спокійний",
+    "transcription": "/ˈkwaɪət/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "This is a quiet place.",
+    "exampleTranslation": "Це тихе місце."
+  },
+  {
+    "word": "quite",
+    "translation": "досить, цілком",
+    "transcription": "/kwaɪt/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "The film is quite good.",
+    "exampleTranslation": "Фільм досить хороший."
+  },
+  {
+    "word": "quiz",
+    "translation": "вікторина, тест",
+    "transcription": "/kwɪz/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "We have an English quiz today.",
+    "exampleTranslation": "Сьогодні у нас тест з англійської."
+  },
+  {
+    "word": "radio",
+    "translation": "радіо",
+    "transcription": "/ˈreɪdiəʊ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Technology",
+    "example": "I listen to the radio in the morning.",
+    "exampleTranslation": "Я слухаю радіо вранці."
+  },
+  {
+    "word": "rain",
+    "translation": "дощ, дощити",
+    "transcription": "/reɪn/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Weather",
+    "example": "The rain is very heavy.",
+    "exampleTranslation": "Дощ дуже сильний."
+  },
+  {
+    "word": "read",
+    "translation": "читати",
+    "transcription": "/riːd/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Education",
+    "example": "I read a book every evening.",
+    "exampleTranslation": "Я читаю книжку щовечора."
+  },
+  {
+    "word": "ready",
+    "translation": "готовий",
+    "transcription": "/ˈredi/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Daily life",
+    "example": "Are you ready?",
+    "exampleTranslation": "Ти готовий?"
+  },
+  {
+    "word": "real",
+    "translation": "справжній, реальний",
+    "transcription": "/rɪəl/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "Is this a real story?",
+    "exampleTranslation": "Це справжня історія?"
+  },
+  {
+    "word": "really",
+    "translation": "справді, дійсно, дуже",
+    "transcription": "/ˈrɪəli/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Communication",
+    "example": "I really like this song.",
+    "exampleTranslation": "Мені справді подобається ця пісня."
+  },
+  {
+    "word": "red",
+    "translation": "червоний",
+    "transcription": "/red/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Colours",
+    "example": "My favourite colour is red.",
+    "exampleTranslation": "Мій улюблений колір — червоний."
+  },
+  {
+    "word": "remember",
+    "translation": "пам'ятати, згадувати",
+    "transcription": "/rɪˈmembə/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Memory",
+    "example": "I remember your name.",
+    "exampleTranslation": "Я пам'ятаю твоє ім'я."
+  },
+  {
+    "word": "restaurant",
+    "translation": "ресторан",
+    "transcription": "/ˈrestərɒnt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food and places",
+    "example": "We eat dinner at a restaurant.",
+    "exampleTranslation": "Ми вечеряємо в ресторані."
+  },
+  {
+    "word": "rice",
+    "translation": "рис",
+    "transcription": "/raɪs/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "I like rice with vegetables.",
+    "exampleTranslation": "Я люблю рис з овочами."
+  },
+  {
+    "word": "rich",
+    "translation": "багатий",
+    "transcription": "/rɪtʃ/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "He is a rich man.",
+    "exampleTranslation": "Він багатий чоловік."
+  },
+  {
+    "word": "ride",
+    "translation": "їздити, кататися",
+    "transcription": "/raɪd/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Transport",
+    "example": "I ride my bike to school.",
+    "exampleTranslation": "Я їжджу до школи на велосипеді."
+  },
+  {
+    "word": "right",
+    "translation": "правий, правильно, право",
+    "transcription": "/raɪt/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Directions",
+    "example": "Turn right at the next street.",
+    "exampleTranslation": "Поверни праворуч на наступній вулиці."
+  },
+  {
+    "word": "river",
+    "translation": "річка",
+    "transcription": "/ˈrɪvə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Nature",
+    "example": "There is a river near our town.",
+    "exampleTranslation": "Біля нашого міста є річка."
+  },
+  {
+    "word": "road",
+    "translation": "дорога",
+    "transcription": "/rəʊd/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Transport",
+    "example": "The road is very long.",
+    "exampleTranslation": "Дорога дуже довга."
+  },
+  {
+    "word": "room",
+    "translation": "кімната",
+    "transcription": "/ruːm/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Home",
+    "example": "My room is small.",
+    "exampleTranslation": "Моя кімната маленька."
+  },
+  {
+    "word": "round",
+    "translation": "круглий, навколо",
+    "transcription": "/raʊnd/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "The table is round.",
+    "exampleTranslation": "Стіл круглий."
+  },
+  {
+    "word": "rule",
+    "translation": "правило",
+    "transcription": "/ruːl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "This is an important rule.",
+    "exampleTranslation": "Це важливе правило."
+  },
+  {
+    "word": "run",
+    "translation": "бігати, бігти",
+    "transcription": "/rʌn/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Actions",
+    "example": "I run in the park.",
+    "exampleTranslation": "Я бігаю в парку."
+  },
+  {
+    "word": "sad",
+    "translation": "сумний",
+    "transcription": "/sæd/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Feelings",
+    "example": "He is sad today.",
+    "exampleTranslation": "Сьогодні він сумний."
+  },
+  {
+    "word": "safe",
+    "translation": "безпечний",
+    "transcription": "/seɪf/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "This place is safe.",
+    "exampleTranslation": "Це місце безпечне."
+  },
+  {
+    "word": "same",
+    "translation": "той самий, однаковий",
+    "transcription": "/seɪm/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "We have the same bag.",
+    "exampleTranslation": "У нас однакові сумки."
+  },
+  {
+    "word": "sandwich",
+    "translation": "бутерброд, сендвіч",
+    "transcription": "/ˈsænwɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "I eat a sandwich for lunch.",
+    "exampleTranslation": "Я їм сендвіч на обід."
+  },
+  {
+    "word": "table",
+    "translation": "стіл, таблиця",
+    "transcription": "/ˈteɪbəl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Home",
+    "example": "The book is on the table.",
+    "exampleTranslation": "Книжка лежить на столі."
+  },
+  {
+    "word": "take",
+    "translation": "брати, взяти",
+    "transcription": "/teɪk/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Actions",
+    "example": "Take your bag with you.",
+    "exampleTranslation": "Візьми свою сумку із собою."
+  },
+  {
+    "word": "talk",
+    "translation": "говорити, розмовляти",
+    "transcription": "/tɔːk/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Communication",
+    "example": "I like to talk to my friends.",
+    "exampleTranslation": "Я люблю розмовляти зі своїми друзями."
+  },
+  {
+    "word": "tall",
+    "translation": "високий",
+    "transcription": "/tɔːl/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "My brother is very tall.",
+    "exampleTranslation": "Мій брат дуже високий."
+  },
+  {
+    "word": "taxi",
+    "translation": "таксі",
+    "transcription": "/ˈtæksi/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Transport",
+    "example": "We go home by taxi.",
+    "exampleTranslation": "Ми їдемо додому на таксі."
+  },
+  {
+    "word": "tea",
+    "translation": "чай",
+    "transcription": "/tiː/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food and drinks",
+    "example": "Would you like some tea?",
+    "exampleTranslation": "Хочеш трохи чаю?"
+  },
+  {
+    "word": "teach",
+    "translation": "навчати, викладати",
+    "transcription": "/tiːtʃ/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Education",
+    "example": "I teach English.",
+    "exampleTranslation": "Я викладаю англійську."
+  },
+  {
+    "word": "teacher",
+    "translation": "учитель, викладач",
+    "transcription": "/ˈtiːtʃə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "Our teacher is very kind.",
+    "exampleTranslation": "Наш учитель дуже добрий."
+  },
+  {
+    "word": "team",
+    "translation": "команда",
+    "transcription": "/tiːm/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "We are a good team.",
+    "exampleTranslation": "Ми хороша команда."
+  },
+  {
+    "word": "telephone",
+    "translation": "телефон",
+    "transcription": "/ˈtelɪfəʊn/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Technology",
+    "example": "The telephone is on the desk.",
+    "exampleTranslation": "Телефон лежить на письмовому столі."
+  },
+  {
+    "word": "television",
+    "translation": "телебачення, телевізор",
+    "transcription": "/ˈtelɪvɪʒən/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Technology",
+    "example": "I watch television in the evening.",
+    "exampleTranslation": "Я дивлюся телевізор увечері."
+  },
+  {
+    "word": "tell",
+    "translation": "розповідати, казати",
+    "transcription": "/tel/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Communication",
+    "example": "Tell me your name.",
+    "exampleTranslation": "Скажи мені своє ім'я."
+  },
+  {
+    "word": "ten",
+    "translation": "десять",
+    "transcription": "/ten/",
+    "partOfSpeech": "number",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "I have ten books.",
+    "exampleTranslation": "У мене десять книжок."
+  },
+  {
+    "word": "tennis",
+    "translation": "теніс",
+    "transcription": "/ˈtenɪs/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Sports",
+    "example": "They play tennis every Sunday.",
+    "exampleTranslation": "Вони грають у теніс щонеділі."
+  },
+  {
+    "word": "test",
+    "translation": "тест, перевіряти",
+    "transcription": "/test/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "We have an English test today.",
+    "exampleTranslation": "Сьогодні у нас тест з англійської."
+  },
+  {
+    "word": "than",
+    "translation": "ніж, за",
+    "transcription": "/ðæn/",
+    "partOfSpeech": "conjunction",
+    "level": "A1",
+    "category": "Grammar",
+    "example": "She is taller than me.",
+    "exampleTranslation": "Вона вища за мене."
+  },
+  {
+    "word": "thank",
+    "translation": "дякувати",
+    "transcription": "/θæŋk/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Communication",
+    "example": "I want to thank you.",
+    "exampleTranslation": "Я хочу подякувати тобі."
+  },
+  {
+    "word": "thanks",
+    "translation": "дякую",
+    "transcription": "/θæŋks/",
+    "partOfSpeech": "exclamation",
+    "level": "A1",
+    "category": "Communication",
+    "example": "Thanks for your help!",
+    "exampleTranslation": "Дякую за твою допомогу!"
+  },
+  {
+    "word": "that",
+    "translation": "той, та, те; що",
+    "transcription": "/ðæt/",
+    "partOfSpeech": "determiner",
+    "level": "A1",
+    "category": "Grammar",
+    "example": "That is my house.",
+    "exampleTranslation": "То мій будинок."
+  },
+  {
+    "word": "the",
+    "translation": "означений артикль",
+    "transcription": "/ðə/",
+    "partOfSpeech": "article",
+    "level": "A1",
+    "category": "Grammar",
+    "example": "The sun is bright.",
+    "exampleTranslation": "Сонце яскраве."
+  },
+  {
+    "word": "their",
+    "translation": "їхній, їхня, їхнє",
+    "transcription": "/ðeə/",
+    "partOfSpeech": "determiner",
+    "level": "A1",
+    "category": "Grammar",
+    "example": "Their house is big.",
+    "exampleTranslation": "Їхній будинок великий."
+  },
+  {
+    "word": "them",
+    "translation": "їх, їм",
+    "transcription": "/ðəm/",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "category": "Grammar",
+    "example": "I know them.",
+    "exampleTranslation": "Я знаю їх."
+  },
+  {
+    "word": "then",
+    "translation": "тоді, потім",
+    "transcription": "/ðen/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Time",
+    "example": "We eat and then go home.",
+    "exampleTranslation": "Ми їмо, а потім ідемо додому."
+  },
+  {
+    "word": "there",
+    "translation": "там, туди",
+    "transcription": "/ðeə/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Place",
+    "example": "My bag is over there.",
+    "exampleTranslation": "Моя сумка он там."
+  },
+  {
+    "word": "these",
+    "translation": "ці, ці ось",
+    "transcription": "/ðiːz/",
+    "partOfSpeech": "determiner",
+    "level": "A1",
+    "category": "Grammar",
+    "example": "These books are new.",
+    "exampleTranslation": "Ці книжки нові."
+  },
+  {
+    "word": "they",
+    "translation": "вони",
+    "transcription": "/ðeɪ/",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "category": "Grammar",
+    "example": "They are my friends.",
+    "exampleTranslation": "Вони мої друзі."
+  },
+  {
+    "word": "thing",
+    "translation": "річ, предмет",
+    "transcription": "/θɪŋ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Everyday words",
+    "example": "What is this thing?",
+    "exampleTranslation": "Що це за річ?"
+  },
+  {
+    "word": "think",
+    "translation": "думати, вважати",
+    "transcription": "/θɪŋk/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Thinking",
+    "example": "I think it is good.",
+    "exampleTranslation": "Я думаю, що це добре."
+  },
+  {
+    "word": "thirsty",
+    "translation": "спраглий",
+    "transcription": "/ˈθɜːsti/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Feelings",
+    "example": "I am thirsty.",
+    "exampleTranslation": "Я хочу пити."
+  },
+  {
+    "word": "this",
+    "translation": "цей, ця, це",
+    "transcription": "/ðɪs/",
+    "partOfSpeech": "determiner",
+    "level": "A1",
+    "category": "Grammar",
+    "example": "This is my phone.",
+    "exampleTranslation": "Це мій телефон."
+  },
+  {
+    "word": "those",
+    "translation": "ті, ті ось",
+    "transcription": "/ðəʊz/",
+    "partOfSpeech": "determiner",
+    "level": "A1",
+    "category": "Grammar",
+    "example": "Those are my shoes.",
+    "exampleTranslation": "То моє взуття."
+  },
+  {
+    "word": "through",
+    "translation": "через, крізь",
+    "transcription": "/θruː/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "Directions",
+    "example": "We walk through the park.",
+    "exampleTranslation": "Ми йдемо через парк."
+  },
+  {
+    "word": "Thursday",
+    "translation": "четвер",
+    "transcription": "/ˈθɜːzdeɪ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Days",
+    "example": "I have English on Thursday.",
+    "exampleTranslation": "У мене англійська в четвер."
+  },
+  {
+    "word": "ticket",
+    "translation": "квиток",
+    "transcription": "/ˈtɪkɪt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Travel",
+    "example": "I bought a train ticket.",
+    "exampleTranslation": "Я купив квиток на потяг."
+  },
+  {
+    "word": "time",
+    "translation": "час",
+    "transcription": "/taɪm/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Time",
+    "example": "What time is it?",
+    "exampleTranslation": "Котра година?"
+  },
+  {
+    "word": "tired",
+    "translation": "втомлений",
+    "transcription": "/ˈtaɪəd/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Feelings",
+    "example": "I am tired after work.",
+    "exampleTranslation": "Я втомлений після роботи."
+  },
+  {
+    "word": "to",
+    "translation": "до, в, щоб",
+    "transcription": "/tuː/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "Grammar",
+    "example": "I go to school.",
+    "exampleTranslation": "Я йду до школи."
+  },
+  {
+    "word": "today",
+    "translation": "сьогодні",
+    "transcription": "/təˈdeɪ/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Time",
+    "example": "Today is Monday.",
+    "exampleTranslation": "Сьогодні понеділок."
+  },
+  {
+    "word": "together",
+    "translation": "разом",
+    "transcription": "/təˈɡeðə/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "People",
+    "example": "We study together.",
+    "exampleTranslation": "Ми навчаємося разом."
+  },
+  {
+    "word": "tomorrow",
+    "translation": "завтра",
+    "transcription": "/təˈmɒrəʊ/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Time",
+    "example": "See you tomorrow.",
+    "exampleTranslation": "Побачимося завтра."
+  },
+  {
+    "word": "too",
+    "translation": "також, занадто",
+    "transcription": "/tuː/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Grammar",
+    "example": "I like it too.",
+    "exampleTranslation": "Мені це теж подобається."
+  },
+  {
+    "word": "tooth",
+    "translation": "зуб",
+    "transcription": "/tuːθ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Body",
+    "example": "I have a sore tooth.",
+    "exampleTranslation": "У мене болить зуб."
+  },
+  {
+    "word": "town",
+    "translation": "містечко, невелике місто",
+    "transcription": "/taʊn/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Places",
+    "example": "I live in a small town.",
+    "exampleTranslation": "Я живу в невеликому місті."
+  },
+  {
+    "word": "train",
+    "translation": "потяг, тренувати",
+    "transcription": "/treɪn/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Transport",
+    "example": "The train is late.",
+    "exampleTranslation": "Потяг запізнюється."
+  },
+  {
+    "word": "travel",
+    "translation": "подорожувати, подорож",
+    "transcription": "/ˈtrævəl/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Travel",
+    "example": "I want to travel around the world.",
+    "exampleTranslation": "Я хочу подорожувати світом."
+  },
+  {
+    "word": "try",
+    "translation": "пробувати, намагатися",
+    "transcription": "/traɪ/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "I want to try this cake.",
+    "exampleTranslation": "Я хочу спробувати цей торт."
+  },
+  {
+    "word": "Tuesday",
+    "translation": "вівторок",
+    "transcription": "/ˈtjuːzdeɪ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Days",
+    "example": "We have English on Tuesday.",
+    "exampleTranslation": "У нас англійська у вівторок."
+  },
+  {
+    "word": "turn",
+    "translation": "повертати",
+    "transcription": "/tɜːn/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "Turn left at the next street.",
+    "exampleTranslation": "Поверніть ліворуч на наступній вулиці."
+  },
+  {
+    "word": "twenty",
+    "translation": "двадцять",
+    "transcription": "/ˈtwenti/",
+    "partOfSpeech": "numeral",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "I have twenty books.",
+    "exampleTranslation": "У мене двадцять книжок."
+  },
+  {
+    "word": "two",
+    "translation": "два",
+    "transcription": "/tuː/",
+    "partOfSpeech": "numeral",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "I have two brothers.",
+    "exampleTranslation": "У мене два брати."
+  },
+  {
+    "word": "umbrella",
+    "translation": "парасолька",
+    "transcription": "/ʌmˈbrelə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Everyday objects",
+    "example": "Take your umbrella.",
+    "exampleTranslation": "Візьми свою парасольку."
+  },
+  {
+    "word": "uncle",
+    "translation": "дядько",
+    "transcription": "/ˈʌŋkəl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Family",
+    "example": "My uncle lives in London.",
+    "exampleTranslation": "Мій дядько живе в Лондоні."
+  },
+  {
+    "word": "under",
+    "translation": "під",
+    "transcription": "/ˈʌndə/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "Place and direction",
+    "example": "The cat is under the table.",
+    "exampleTranslation": "Кіт під столом."
+  },
+  {
+    "word": "understand",
+    "translation": "розуміти",
+    "transcription": "/ˌʌndəˈstænd/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Communication",
+    "example": "I understand the question.",
+    "exampleTranslation": "Я розумію запитання."
+  },
+  {
+    "word": "university",
+    "translation": "університет",
+    "transcription": "/ˌjuːnɪˈvɜːsəti/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "She studies at university.",
+    "exampleTranslation": "Вона навчається в університеті."
+  },
+  {
+    "word": "until",
+    "translation": "до, аж до",
+    "transcription": "/ənˈtɪl/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "Time",
+    "example": "I work until five.",
+    "exampleTranslation": "Я працюю до п'ятої."
+  },
+  {
+    "word": "up",
+    "translation": "вгору, нагору",
+    "transcription": "/ʌp/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Place and direction",
+    "example": "Please stand up.",
+    "exampleTranslation": "Будь ласка, встань."
+  },
+  {
+    "word": "use",
+    "translation": "використовувати",
+    "transcription": "/juːz/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "I use my phone every day.",
+    "exampleTranslation": "Я використовую телефон щодня."
+  },
+  {
+    "word": "useful",
+    "translation": "корисний",
+    "transcription": "/ˈjuːsfəl/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "This book is very useful.",
+    "exampleTranslation": "Ця книга дуже корисна."
+  },
+  {
+    "word": "usually",
+    "translation": "зазвичай",
+    "transcription": "/ˈjuːʒuəli/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Frequency",
+    "example": "I usually get up at seven.",
+    "exampleTranslation": "Я зазвичай встаю о сьомій."
+  },
+  {
+    "word": "vegetable",
+    "translation": "овоч",
+    "transcription": "/ˈvedʒtəbəl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "I eat vegetables every day.",
+    "exampleTranslation": "Я їм овочі щодня."
+  },
+  {
+    "word": "very",
+    "translation": "дуже",
+    "transcription": "/ˈveri/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Common words",
+    "example": "This book is very interesting.",
+    "exampleTranslation": "Ця книга дуже цікава."
+  },
+  {
+    "word": "video",
+    "translation": "відео",
+    "transcription": "/ˈvɪdiəʊ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Technology",
+    "example": "I watch a video every evening.",
+    "exampleTranslation": "Я дивлюся відео щовечора."
+  },
+  {
+    "word": "village",
+    "translation": "село",
+    "transcription": "/ˈvɪlɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Places",
+    "example": "My grandparents live in a village.",
+    "exampleTranslation": "Мої бабуся й дідусь живуть у селі."
+  },
+  {
+    "word": "visit",
+    "translation": "відвідувати",
+    "transcription": "/ˈvɪzɪt/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "I want to visit London.",
+    "exampleTranslation": "Я хочу відвідати Лондон."
+  },
+  {
+    "word": "visitor",
+    "translation": "відвідувач, гість",
+    "transcription": "/ˈvɪzɪtə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "The visitor is in the hall.",
+    "exampleTranslation": "Відвідувач у залі."
+  },
+  {
+    "word": "wait",
+    "translation": "чекати",
+    "transcription": "/weɪt/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "Please wait here.",
+    "exampleTranslation": "Будь ласка, зачекай тут."
+  },
+  {
+    "word": "wake",
+    "translation": "прокидатися, будити",
+    "transcription": "/weɪk/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Daily routine",
+    "example": "I wake up at seven.",
+    "exampleTranslation": "Я прокидаюся о сьомій."
+  },
+  {
+    "word": "walk",
+    "translation": "гуляти, ходити пішки",
+    "transcription": "/wɔːk/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Movement",
+    "example": "I walk to school every day.",
+    "exampleTranslation": "Я щодня ходжу до школи пішки."
+  },
+  {
+    "word": "wall",
+    "translation": "стіна",
+    "transcription": "/wɔːl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Home",
+    "example": "There is a picture on the wall.",
+    "exampleTranslation": "На стіні є картина."
+  },
+  {
+    "word": "want",
+    "translation": "хотіти",
+    "transcription": "/wɒnt/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "I want a cup of tea.",
+    "exampleTranslation": "Я хочу чашку чаю."
+  },
+  {
+    "word": "warm",
+    "translation": "теплий",
+    "transcription": "/wɔːm/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "It is warm today.",
+    "exampleTranslation": "Сьогодні тепло."
+  },
+  {
+    "word": "wash",
+    "translation": "мити, прати",
+    "transcription": "/wɒʃ/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Daily routine",
+    "example": "I wash my hands before dinner.",
+    "exampleTranslation": "Я мию руки перед вечерею."
+  },
+  {
+    "word": "watch",
+    "translation": "дивитися",
+    "transcription": "/wɒtʃ/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Free time",
+    "example": "We watch films together.",
+    "exampleTranslation": "Ми разом дивимося фільми."
+  },
+  {
+    "word": "way",
+    "translation": "шлях, спосіб",
+    "transcription": "/weɪ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Common words",
+    "example": "This is the way to the station.",
+    "exampleTranslation": "Це шлях до станції."
+  },
+  {
+    "word": "weather",
+    "translation": "погода",
+    "transcription": "/ˈweðə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Weather",
+    "example": "The weather is nice today.",
+    "exampleTranslation": "Сьогодні гарна погода."
+  },
+  {
+    "word": "website",
+    "translation": "вебсайт, сайт",
+    "transcription": "/ˈwebsaɪt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Technology",
+    "example": "I use this website every day.",
+    "exampleTranslation": "Я користуюся цим сайтом щодня."
+  },
+  {
+    "word": "Wednesday",
+    "translation": "середа",
+    "transcription": "/ˈwenzdeɪ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Days",
+    "example": "We have a test on Wednesday.",
+    "exampleTranslation": "У нас тест у середу."
+  },
+  {
+    "word": "week",
+    "translation": "тиждень",
+    "transcription": "/wiːk/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Time",
+    "example": "There are seven days in a week.",
+    "exampleTranslation": "У тижні сім днів."
+  },
+  {
+    "word": "weekend",
+    "translation": "вихідні",
+    "transcription": "/ˌwiːkˈend/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Time",
+    "example": "I visit my family at the weekend.",
+    "exampleTranslation": "Я відвідую родину на вихідних."
+  },
+  {
+    "word": "welcome",
+    "translation": "ласкаво просимо; вітати",
+    "transcription": "/ˈwelkəm/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Communication",
+    "example": "Welcome to our home!",
+    "exampleTranslation": "Ласкаво просимо до нашого дому!"
+  },
+  {
+    "word": "well",
+    "translation": "добре",
+    "transcription": "/wel/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Common words",
+    "example": "She speaks English well.",
+    "exampleTranslation": "Вона добре розмовляє англійською."
+  },
+  {
+    "word": "west",
+    "translation": "захід",
+    "transcription": "/west/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Directions",
+    "example": "The sun sets in the west.",
+    "exampleTranslation": "Сонце заходить на заході."
+  },
+  {
+    "word": "what",
+    "translation": "що, який",
+    "transcription": "/wɒt/",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "category": "Question words",
+    "example": "What is your name?",
+    "exampleTranslation": "Як тебе звати?"
+  },
+  {
+    "word": "when",
+    "translation": "коли",
+    "transcription": "/wen/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Question words",
+    "example": "When is your birthday?",
+    "exampleTranslation": "Коли твій день народження?"
+  },
+  {
+    "word": "where",
+    "translation": "де, куди",
+    "transcription": "/weə/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Question words",
+    "example": "Where do you live?",
+    "exampleTranslation": "Де ти живеш?"
+  },
+  {
+    "word": "which",
+    "translation": "який, котрий",
+    "transcription": "/wɪtʃ/",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "category": "Question words",
+    "example": "Which colour do you like?",
+    "exampleTranslation": "Який колір тобі подобається?"
+  },
+  {
+    "word": "white",
+    "translation": "білий",
+    "transcription": "/waɪt/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Colours",
+    "example": "My cat is white.",
+    "exampleTranslation": "Мій кіт білий."
+  },
+  {
+    "word": "who",
+    "translation": "хто",
+    "transcription": "/huː/",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "category": "Question words",
+    "example": "Who is your teacher?",
+    "exampleTranslation": "Хто твій учитель?"
+  },
+  {
+    "word": "why",
+    "translation": "чому",
+    "transcription": "/waɪ/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Question words",
+    "example": "Why are you happy?",
+    "exampleTranslation": "Чому ти щаслива?"
+  },
+  {
+    "word": "whose",
+    "translation": "чий, чия, чиє, чиї",
+    "transcription": "/huːz/",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "category": "Question words",
+    "example": "Whose bag is this?",
+    "exampleTranslation": "Чия це сумка?"
+  },
+  {
+    "word": "window",
+    "translation": "вікно",
+    "transcription": "/ˈwɪndəʊ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Home",
+    "example": "Please open the window.",
+    "exampleTranslation": "Будь ласка, відчини вікно."
+  },
+  {
+    "word": "winter",
+    "translation": "зима",
+    "transcription": "/ˈwɪntə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Seasons",
+    "example": "It is cold in winter.",
+    "exampleTranslation": "Взимку холодно."
+  },
+  {
+    "word": "with",
+    "translation": "з, разом із",
+    "transcription": "/wɪð/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "Common words",
+    "example": "I live with my family.",
+    "exampleTranslation": "Я живу зі своєю сім'єю."
+  },
+  {
+    "word": "without",
+    "translation": "без",
+    "transcription": "/wɪˈðaʊt/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "Common words",
+    "example": "I drink tea without sugar.",
+    "exampleTranslation": "Я п'ю чай без цукру."
+  },
+  {
+    "word": "woman",
+    "translation": "жінка",
+    "transcription": "/ˈwʊmən/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "The woman is a teacher.",
+    "exampleTranslation": "Ця жінка — вчителька."
+  },
+  {
+    "word": "wonderful",
+    "translation": "чудовий",
+    "transcription": "/ˈwʌndəfəl/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "We had a wonderful day.",
+    "exampleTranslation": "У нас був чудовий день."
+  },
+  {
+    "word": "word",
+    "translation": "слово",
+    "transcription": "/wɜːd/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Language",
+    "example": "I know this word.",
+    "exampleTranslation": "Я знаю це слово."
+  },
+  {
+    "word": "work",
+    "translation": "працювати",
+    "transcription": "/wɜːk/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Common verbs",
+    "example": "I work in a café.",
+    "exampleTranslation": "Я працюю в кафе."
+  },
+  {
+    "word": "worker",
+    "translation": "працівник",
+    "transcription": "/ˈwɜːkə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Jobs",
+    "example": "My father is a factory worker.",
+    "exampleTranslation": "Мій батько — працівник заводу."
+  },
+  {
+    "word": "world",
+    "translation": "світ",
+    "transcription": "/wɜːld/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Common words",
+    "example": "I want to travel around the world.",
+    "exampleTranslation": "Я хочу подорожувати світом."
+  },
+  {
+    "word": "write",
+    "translation": "писати",
+    "transcription": "/raɪt/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Communication",
+    "example": "Please write your name.",
+    "exampleTranslation": "Будь ласка, напиши своє ім'я."
+  },
+  {
+    "word": "writer",
+    "translation": "письменник, автор",
+    "transcription": "/ˈraɪtə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Jobs",
+    "example": "She is a famous writer.",
+    "exampleTranslation": "Вона відома письменниця."
+  },
+  {
+    "word": "wrong",
+    "translation": "неправильний, помилковий",
+    "transcription": "/rɒŋ/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Descriptions",
+    "example": "Your answer is wrong.",
+    "exampleTranslation": "Твоя відповідь неправильна."
+  },
+  {
+    "word": "year",
+    "translation": "рік",
+    "transcription": "/jɪə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Time",
+    "example": "There are twelve months in a year.",
+    "exampleTranslation": "У році дванадцять місяців."
+  },
+  {
+    "word": "yellow",
+    "translation": "жовтий",
+    "transcription": "/ˈjel.əʊ/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "colours",
+    "example": "The sun is yellow.",
+    "exampleTranslation": "Сонце жовте."
+  },
+  {
+    "word": "yes",
+    "translation": "так",
+    "transcription": "/jes/",
+    "partOfSpeech": "exclamation",
+    "level": "A1",
+    "category": "common expressions",
+    "example": "Yes, I understand.",
+    "exampleTranslation": "Так, я розумію."
+  },
+  {
+    "word": "yesterday",
+    "translation": "учора",
+    "transcription": "/ˈjes.tə.deɪ/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "time",
+    "example": "I was at home yesterday.",
+    "exampleTranslation": "Учора я був удома."
+  },
+  {
+    "word": "yet",
+    "translation": "ще; поки що",
+    "transcription": "/jet/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "time",
+    "example": "I am not ready yet.",
+    "exampleTranslation": "Я ще не готовий."
+  },
+  {
+    "word": "yoghurt",
+    "translation": "йогурт",
+    "transcription": "/ˈjɒɡ.ət/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "food",
+    "example": "I eat yoghurt for breakfast.",
+    "exampleTranslation": "Я їм йогурт на сніданок."
+  },
+  {
+    "word": "yoga",
+    "translation": "йога",
+    "transcription": "/ˈjəʊ.ɡə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "activities",
+    "example": "She does yoga every morning.",
+    "exampleTranslation": "Вона займається йогою щоранку."
+  },
+  {
+    "word": "you",
+    "translation": "ти; ви",
+    "transcription": "/juː/",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "category": "people",
+    "example": "You are my friend.",
+    "exampleTranslation": "Ти мій друг."
+  },
+  {
+    "word": "young",
+    "translation": "молодий",
+    "transcription": "/jʌŋ/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "people",
+    "example": "He is very young.",
+    "exampleTranslation": "Він дуже молодий."
+  },
+  {
+    "word": "your",
+    "translation": "твій; ваш",
+    "transcription": "/jɔː/",
+    "partOfSpeech": "determiner",
+    "level": "A1",
+    "category": "people",
+    "example": "What is your name?",
+    "exampleTranslation": "Як тебе звати?"
+  },
+  {
+    "word": "yourself",
+    "translation": "себе; сам; сама",
+    "transcription": "/jɔːˈself/",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "category": "people",
+    "example": "Do it yourself.",
+    "exampleTranslation": "Зроби це самостійно."
+  },
+  {
+    "word": "yummy",
+    "translation": "смачний",
+    "transcription": "/ˈjʌm.i/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "food",
+    "example": "This cake is yummy.",
+    "exampleTranslation": "Цей торт дуже смачний."
+  },
+  {
+    "word": "zero",
+    "translation": "нуль",
+    "transcription": "/ˈzɪə.rəʊ/",
+    "partOfSpeech": "number",
+    "level": "A1",
+    "category": "numbers",
+    "example": "Two minus two is zero.",
+    "exampleTranslation": "Два мінус два дорівнює нулю."
+  },
+  {
+    "word": "zoo",
+    "translation": "зоопарк",
+    "transcription": "/zuː/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "animals",
+    "example": "We went to the zoo.",
+    "exampleTranslation": "Ми ходили до зоопарку."
+  },
+  {
+    "word": "about",
+    "translation": "про; приблизно",
+    "transcription": "/əˈbaʊt/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "common words",
+    "example": "This book is about animals.",
+    "exampleTranslation": "Ця книга про тварин."
+  },
+  {
+    "word": "above",
+    "translation": "над; вище",
+    "transcription": "/əˈbʌv/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "places",
+    "example": "The picture is above the sofa.",
+    "exampleTranslation": "Картина над диваном."
+  },
+  {
+    "word": "add",
+    "translation": "додавати",
+    "transcription": "/æd/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "actions",
+    "example": "Add some milk to the tea.",
+    "exampleTranslation": "Додай трохи молока до чаю."
+  },
+  {
+    "word": "address",
+    "translation": "адреса",
+    "transcription": "/əˈdres/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "everyday life",
+    "example": "What is your address?",
+    "exampleTranslation": "Яка твоя адреса?"
+  },
+  {
+    "word": "adult",
+    "translation": "дорослий",
+    "transcription": "/ˈæd.ʌlt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "people",
+    "example": "An adult must buy the ticket.",
+    "exampleTranslation": "Дорослий повинен купити квиток."
+  },
+  {
+    "word": "afraid",
+    "translation": "наляканий; той, хто боїться",
+    "transcription": "/əˈfreɪd/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "feelings",
+    "example": "I am afraid of dogs.",
+    "exampleTranslation": "Я боюся собак."
+  },
+  {
+    "word": "after",
+    "translation": "після",
+    "transcription": "/ˈɑːf.tə/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "time",
+    "example": "We play after school.",
+    "exampleTranslation": "Ми граємо після школи."
+  },
+  {
+    "word": "afternoon",
+    "translation": "друга половина дня",
+    "transcription": "/ˌɑːf.təˈnuːn/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "time",
+    "example": "I study in the afternoon.",
+    "exampleTranslation": "Я навчаюся в другій половині дня."
+  },
+  {
+    "word": "again",
+    "translation": "знову",
+    "transcription": "/əˈɡen/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "common words",
+    "example": "Please say that again.",
+    "exampleTranslation": "Будь ласка, скажи це ще раз."
+  },
+  {
+    "word": "age",
+    "translation": "вік",
+    "transcription": "/eɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "people",
+    "example": "What is your age?",
+    "exampleTranslation": "Скільки тобі років?"
+  },
+  {
+    "word": "ago",
+    "translation": "тому",
+    "transcription": "/əˈɡəʊ/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "time",
+    "example": "I saw him two days ago.",
+    "exampleTranslation": "Я бачив його два дні тому."
+  },
+  {
+    "word": "air",
+    "translation": "повітря",
+    "transcription": "/eə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "nature",
+    "example": "The air is fresh today.",
+    "exampleTranslation": "Сьогодні свіже повітря."
+  },
+  {
+    "word": "airport",
+    "translation": "аеропорт",
+    "transcription": "/ˈeə.pɔːt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "travel",
+    "example": "We are at the airport.",
+    "exampleTranslation": "Ми в аеропорту."
+  },
+  {
+    "word": "all",
+    "translation": "весь; усі",
+    "transcription": "/ɔːl/",
+    "partOfSpeech": "determiner",
+    "level": "A1",
+    "category": "common words",
+    "example": "All my friends are here.",
+    "exampleTranslation": "Усі мої друзі тут."
+  },
+  {
+    "word": "also",
+    "translation": "також",
+    "transcription": "/ˈɔːl.səʊ/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "common words",
+    "example": "I also like music.",
+    "exampleTranslation": "Мені також подобається музика."
+  },
+  {
+    "word": "always",
+    "translation": "завжди",
+    "transcription": "/ˈɔːl.weɪz/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "time",
+    "example": "I always drink tea in the morning.",
+    "exampleTranslation": "Я завжди п'ю чай вранці."
+  },
+  {
+    "word": "amazing",
+    "translation": "дивовижний; неймовірний",
+    "transcription": "/əˈmeɪ.zɪŋ/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "feelings",
+    "example": "This place is amazing.",
+    "exampleTranslation": "Це місце дивовижне."
+  },
+  {
+    "word": "an",
+    "translation": "неозначений артикль",
+    "transcription": "/ən/",
+    "partOfSpeech": "article",
+    "level": "A1",
+    "category": "grammar",
+    "example": "She has an apple.",
+    "exampleTranslation": "У неї є яблуко."
+  },
+  {
+    "word": "and",
+    "translation": "і; та",
+    "transcription": "/ænd/",
+    "partOfSpeech": "conjunction",
+    "level": "A1",
+    "category": "grammar",
+    "example": "I like tea and coffee.",
+    "exampleTranslation": "Я люблю чай і каву."
+  },
+  {
+    "word": "angry",
+    "translation": "сердитий; злий",
+    "transcription": "/ˈæŋ.ɡri/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "feelings",
+    "example": "My brother is angry.",
+    "exampleTranslation": "Мій брат сердитий."
+  },
+  {
+    "word": "another",
+    "translation": "інший; ще один",
+    "transcription": "/əˈnʌð.ə/",
+    "partOfSpeech": "determiner",
+    "level": "A1",
+    "category": "common words",
+    "example": "Can I have another cup of tea?",
+    "exampleTranslation": "Можна мені ще одну чашку чаю?"
+  },
+  {
+    "word": "any",
+    "translation": "будь-який; скільки-небудь",
+    "transcription": "/ˈen.i/",
+    "partOfSpeech": "determiner",
+    "level": "A1",
+    "category": "grammar",
+    "example": "Do you have any questions?",
+    "exampleTranslation": "У тебе є якісь запитання?"
+  },
+  {
+    "word": "anyone",
+    "translation": "будь-хто; хтось",
+    "transcription": "/ˈen.i.wʌn/",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "category": "people",
+    "example": "Is anyone at home?",
+    "exampleTranslation": "Хтось є вдома?"
+  },
+  {
+    "word": "anything",
+    "translation": "будь-що; щось",
+    "transcription": "/ˈen.i.θɪŋ/",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "category": "common words",
+    "example": "Do you need anything?",
+    "exampleTranslation": "Тобі щось потрібно?"
+  },
+  {
+    "word": "apartment",
+    "translation": "квартира",
+    "transcription": "/əˈpɑːt.mənt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "home",
+    "example": "They live in a small apartment.",
+    "exampleTranslation": "Вони живуть у маленькій квартирі."
+  },
+  {
+    "word": "April",
+    "translation": "квітень",
+    "transcription": "/ˈeɪ.prəl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Months",
+    "example": "My birthday is in April.",
+    "exampleTranslation": "Мій день народження у квітні."
+  },
+  {
+    "word": "area",
+    "translation": "район; територія",
+    "transcription": "/ˈeə.ri.ə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "places",
+    "example": "This is a quiet area.",
+    "exampleTranslation": "Це тихий район."
+  },
+  {
+    "word": "around",
+    "translation": "навколо; приблизно",
+    "transcription": "/əˈraʊnd/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "places",
+    "example": "There are trees around the house.",
+    "exampleTranslation": "Навколо будинку є дерева."
+  },
+  {
+    "word": "art",
+    "translation": "мистецтво",
+    "transcription": "/ɑːt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "hobbies",
+    "example": "I love art.",
+    "exampleTranslation": "Я люблю мистецтво."
+  },
+  {
+    "word": "artist",
+    "translation": "художник; митець",
+    "transcription": "/ˈɑː.tɪst/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "professions",
+    "example": "My sister is an artist.",
+    "exampleTranslation": "Моя сестра — художниця."
+  },
+  {
+    "word": "as",
+    "translation": "як; оскільки",
+    "transcription": "/æz/",
+    "partOfSpeech": "conjunction",
+    "level": "A1",
+    "category": "grammar",
+    "example": "She works as a teacher.",
+    "exampleTranslation": "Вона працює вчителькою."
+  },
+  {
+    "word": "at",
+    "translation": "у; на; біля",
+    "transcription": "/æt/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "grammar",
+    "example": "I am at home.",
+    "exampleTranslation": "Я вдома."
+  },
+  {
+    "word": "aunt",
+    "translation": "тітка",
+    "transcription": "/ɑːnt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "family",
+    "example": "My aunt lives in London.",
+    "exampleTranslation": "Моя тітка живе в Лондоні."
+  },
+  {
+    "word": "autumn",
+    "translation": "осінь",
+    "transcription": "/ˈɔː.təm/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Seasons",
+    "example": "The leaves are yellow in autumn.",
+    "exampleTranslation": "Восени листя жовте."
+  },
+  {
+    "word": "away",
+    "translation": "геть; далеко",
+    "transcription": "/əˈweɪ/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "places",
+    "example": "My school is not far away.",
+    "exampleTranslation": "Моя школа знаходиться недалеко."
+  },
+  {
+    "word": "back",
+    "translation": "назад",
+    "transcription": "/bæk/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "directions",
+    "example": "Come back soon.",
+    "exampleTranslation": "Повертайся швидше."
+  },
+  {
+    "word": "bad",
+    "translation": "поганий",
+    "transcription": "/bæd/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "descriptions",
+    "example": "This is a bad idea.",
+    "exampleTranslation": "Це погана ідея."
+  },
+  {
+    "word": "bag",
+    "translation": "сумка; пакет",
+    "transcription": "/bæɡ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "everyday objects",
+    "example": "My bag is black.",
+    "exampleTranslation": "Моя сумка чорна."
+  },
+  {
+    "word": "ball",
+    "translation": "м'яч",
+    "transcription": "/bɔːl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "sports",
+    "example": "The boy has a red ball.",
+    "exampleTranslation": "У хлопчика є червоний м'яч."
+  },
+  {
+    "word": "banana",
+    "translation": "банан",
+    "transcription": "/bəˈnɑː.nə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "food",
+    "example": "I eat a banana every day.",
+    "exampleTranslation": "Я їм банан щодня."
+  },
+  {
+    "word": "bank",
+    "translation": "банк",
+    "transcription": "/bæŋk/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "places",
+    "example": "The bank is near my house.",
+    "exampleTranslation": "Банк знаходиться біля мого будинку."
+  },
+  {
+    "word": "bathroom",
+    "translation": "ванна кімната",
+    "transcription": "/ˈbɑːθ.ruːm/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "home",
+    "example": "The bathroom is upstairs.",
+    "exampleTranslation": "Ванна кімната нагорі."
+  },
+  {
+    "word": "beach",
+    "translation": "пляж",
+    "transcription": "/biːtʃ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "places",
+    "example": "We go to the beach in summer.",
+    "exampleTranslation": "Ми ходимо на пляж улітку."
+  },
+  {
+    "word": "because",
+    "translation": "тому що",
+    "transcription": "/bɪˈkɒz/",
+    "partOfSpeech": "conjunction",
+    "level": "A1",
+    "category": "grammar",
+    "example": "I am happy because you are here.",
+    "exampleTranslation": "Я щасливий, тому що ти тут."
+  },
+  {
+    "word": "before",
+    "translation": "до; перед",
+    "transcription": "/bɪˈfɔː/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "time",
+    "example": "Wash your hands before dinner.",
+    "exampleTranslation": "Помий руки перед вечерею."
+  },
+  {
+    "word": "become",
+    "translation": "ставати",
+    "transcription": "/bɪˈkʌm/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "actions",
+    "example": "I want to become a teacher.",
+    "exampleTranslation": "Я хочу стати вчителем."
+  },
+  {
+    "word": "bedroom",
+    "translation": "спальня",
+    "transcription": "/ˈbed.ruːm/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "home",
+    "example": "My bedroom is small.",
+    "exampleTranslation": "Моя спальня маленька."
+  },
+  {
+    "word": "beef",
+    "translation": "яловичина",
+    "transcription": "/biːf/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "food",
+    "example": "We have beef for dinner.",
+    "exampleTranslation": "На вечерю в нас яловичина."
+  },
+  {
+    "word": "begin",
+    "translation": "починати",
+    "transcription": "/bɪˈɡɪn/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "actions",
+    "example": "The lesson begins at nine.",
+    "exampleTranslation": "Урок починається о дев'ятій."
+  },
+  {
+    "word": "behind",
+    "translation": "позаду; за",
+    "transcription": "/bɪˈhaɪnd/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "places",
+    "example": "The garden is behind the house.",
+    "exampleTranslation": "Сад позаду будинку."
+  },
+  {
+    "word": "below",
+    "translation": "нижче; під",
+    "transcription": "/bɪˈləʊ/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "places",
+    "example": "The temperature is below zero.",
+    "exampleTranslation": "Температура нижче нуля."
+  },
+  {
+    "word": "best",
+    "translation": "найкращий",
+    "transcription": "/best/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "descriptions",
+    "example": "She is my best friend.",
+    "exampleTranslation": "Вона моя найкраща подруга."
+  },
+  {
+    "word": "better",
+    "translation": "кращий; краще",
+    "transcription": "/ˈbet.ə/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "descriptions",
+    "example": "This book is better.",
+    "exampleTranslation": "Ця книга краща."
+  },
+  {
+    "word": "between",
+    "translation": "між",
+    "transcription": "/bɪˈtwiːn/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "places",
+    "example": "The shop is between the bank and the school.",
+    "exampleTranslation": "Магазин між банком і школою."
+  },
+  {
+    "word": "bicycle",
+    "translation": "велосипед",
+    "transcription": "/ˈbaɪ.sɪ.kəl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "transport",
+    "example": "I have a new bicycle.",
+    "exampleTranslation": "У мене новий велосипед."
+  },
+  {
+    "word": "birthday",
+    "translation": "день народження",
+    "transcription": "/ˈbɜːθ.deɪ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "celebrations",
+    "example": "Today is my birthday.",
+    "exampleTranslation": "Сьогодні мій день народження."
+  },
+  {
+    "word": "boat",
+    "translation": "човен; корабель",
+    "transcription": "/bəʊt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "transport",
+    "example": "We travel by boat.",
+    "exampleTranslation": "Ми подорожуємо човном."
+  },
+  {
+    "word": "bottle",
+    "translation": "пляшка",
+    "transcription": "/ˈbɒt.əl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "everyday objects",
+    "example": "There is a bottle of water on the table.",
+    "exampleTranslation": "На столі стоїть пляшка води."
+  },
+  {
+    "word": "box",
+    "translation": "коробка",
+    "transcription": "/bɒks/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "everyday objects",
+    "example": "The present is in a box.",
+    "exampleTranslation": "Подарунок у коробці."
+  },
+  {
+    "word": "break",
+    "translation": "ламати; розбивати",
+    "transcription": "/breɪk/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "actions",
+    "example": "Be careful not to break the glass.",
+    "exampleTranslation": "Будь обережний, щоб не розбити склянку."
+  },
+  {
+    "word": "bridge",
+    "translation": "міст",
+    "transcription": "/brɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "places",
+    "example": "The bridge is very old.",
+    "exampleTranslation": "Міст дуже старий."
+  },
+  {
+    "word": "bright",
+    "translation": "яскравий; світлий",
+    "transcription": "/braɪt/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "descriptions",
+    "example": "The room is bright.",
+    "exampleTranslation": "Кімната світла."
+  },
+  {
+    "word": "Britain",
+    "translation": "Велика Британія",
+    "transcription": "/ˈbrɪt.ən/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "countries",
+    "example": "My friend lives in Britain.",
+    "exampleTranslation": "Мій друг живе у Великій Британії."
+  },
+  {
+    "word": "British",
+    "translation": "британський",
+    "transcription": "/ˈbrɪt.ɪʃ/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "nationalities",
+    "example": "She has a British friend.",
+    "exampleTranslation": "У неї є британський друг."
+  },
+  {
+    "word": "brown",
+    "translation": "коричневий",
+    "transcription": "/braʊn/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "colours",
+    "example": "The dog is brown.",
+    "exampleTranslation": "Собака коричневий."
+  },
+  {
+    "word": "build",
+    "translation": "будувати",
+    "transcription": "/bɪld/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "actions",
+    "example": "They want to build a house.",
+    "exampleTranslation": "Вони хочуть побудувати будинок."
+  },
+  {
+    "word": "building",
+    "translation": "будівля",
+    "transcription": "/ˈbɪl.dɪŋ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "places",
+    "example": "That building is very tall.",
+    "exampleTranslation": "Та будівля дуже висока."
+  },
+  {
+    "word": "business",
+    "translation": "бізнес; справа",
+    "transcription": "/ˈbɪz.nəs/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "work",
+    "example": "My father has a small business.",
+    "exampleTranslation": "У мого батька є невеликий бізнес."
+  },
+  {
+    "word": "but",
+    "translation": "але",
+    "transcription": "/bət/",
+    "partOfSpeech": "conjunction",
+    "level": "A1",
+    "category": "grammar",
+    "example": "I like tea, but I don't like coffee.",
+    "exampleTranslation": "Я люблю чай, але не люблю каву."
+  },
+  {
+    "word": "butter",
+    "translation": "вершкове масло",
+    "transcription": "/ˈbʌt.ə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "food",
+    "example": "I put butter on my bread.",
+    "exampleTranslation": "Я намазую хліб вершковим маслом."
+  },
+  {
+    "word": "button",
+    "translation": "ґудзик; кнопка",
+    "transcription": "/ˈbʌt.ən/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "everyday objects",
+    "example": "Press this button.",
+    "exampleTranslation": "Натисни цю кнопку."
+  },
+  {
+    "word": "by",
+    "translation": "біля; за допомогою",
+    "transcription": "/baɪ/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "grammar",
+    "example": "I go to school by bus.",
+    "exampleTranslation": "Я їжджу до школи автобусом."
+  },
+  {
+    "word": "cafe",
+    "translation": "кафе",
+    "transcription": "/ˈkæf.eɪ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "places",
+    "example": "We meet at a cafe.",
+    "exampleTranslation": "Ми зустрічаємося в кафе."
+  },
+  {
+    "word": "cake",
+    "translation": "торт; пиріг",
+    "transcription": "/keɪk/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "food",
+    "example": "She makes a chocolate cake.",
+    "exampleTranslation": "Вона готує шоколадний торт."
+  },
+  {
+    "word": "calendar",
+    "translation": "календар",
+    "transcription": "/ˈkæl.ən.də/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "everyday objects",
+    "example": "There is a calendar on the wall.",
+    "exampleTranslation": "На стіні висить календар."
+  },
+  {
+    "word": "camp",
+    "translation": "табір; кемпінг",
+    "transcription": "/kæmp/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Places",
+    "example": "We sleep in a tent at the camp.",
+    "exampleTranslation": "Ми спимо в наметі в таборі."
+  },
+  {
+    "word": "can",
+    "translation": "могти; вміти",
+    "transcription": "/kæn/",
+    "partOfSpeech": "modal verb",
+    "level": "A1",
+    "category": "Verbs",
+    "example": "I can swim.",
+    "exampleTranslation": "Я вмію плавати."
+  },
+  {
+    "word": "candle",
+    "translation": "свічка",
+    "transcription": "/ˈkændl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Objects",
+    "example": "There is a candle on the table.",
+    "exampleTranslation": "На столі є свічка."
+  },
+  {
+    "word": "capital",
+    "translation": "столиця",
+    "transcription": "/ˈkæpɪtl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Places",
+    "example": "Kyiv is the capital of Ukraine.",
+    "exampleTranslation": "Київ — столиця України."
+  },
+  {
+    "word": "carpet",
+    "translation": "килим",
+    "transcription": "/ˈkɑːpɪt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Objects",
+    "example": "The carpet is blue.",
+    "exampleTranslation": "Килим синій."
+  },
+  {
+    "word": "carry",
+    "translation": "нести; переносити",
+    "transcription": "/ˈkæri/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Verbs",
+    "example": "Can you carry this bag?",
+    "exampleTranslation": "Можеш понести цю сумку?"
+  },
+  {
+    "word": "case",
+    "translation": "випадок; справа",
+    "transcription": "/keɪs/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "General",
+    "example": "In this case, you are right.",
+    "exampleTranslation": "У цьому випадку ти маєш рацію."
+  },
+  {
+    "word": "castle",
+    "translation": "замок",
+    "transcription": "/ˈkɑːsl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Places",
+    "example": "The old castle is beautiful.",
+    "exampleTranslation": "Старий замок красивий."
+  },
+  {
+    "word": "chain",
+    "translation": "ланцюг",
+    "transcription": "/tʃeɪn/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Objects",
+    "example": "The bike has a new chain.",
+    "exampleTranslation": "У велосипеда новий ланцюг."
+  },
+  {
+    "word": "chat",
+    "translation": "спілкуватися; чат",
+    "transcription": "/tʃæt/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Verbs",
+    "example": "I chat with my friends online.",
+    "exampleTranslation": "Я спілкуюся з друзями онлайн."
+  },
+  {
+    "word": "cheap",
+    "translation": "дешевий",
+    "transcription": "/tʃiːp/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Adjectives",
+    "example": "This book is cheap.",
+    "exampleTranslation": "Ця книга дешева."
+  },
+  {
+    "word": "check",
+    "translation": "перевіряти",
+    "transcription": "/tʃek/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Verbs",
+    "example": "Please check your answer.",
+    "exampleTranslation": "Будь ласка, перевір свою відповідь."
+  },
+  {
+    "word": "cheese",
+    "translation": "сир",
+    "transcription": "/tʃiːz/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "I like cheese and bread.",
+    "exampleTranslation": "Я люблю сир і хліб."
+  },
+  {
+    "word": "chef",
+    "translation": "шеф-кухар",
+    "transcription": "/ʃef/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "My brother is a chef.",
+    "exampleTranslation": "Мій брат — шеф-кухар."
+  },
+  {
+    "word": "chicken",
+    "translation": "курка; курятина",
+    "transcription": "/ˈtʃɪkɪn/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "We have chicken for dinner.",
+    "exampleTranslation": "На вечерю в нас курятина."
+  },
+  {
+    "word": "children",
+    "translation": "діти",
+    "transcription": "/ˈtʃɪldrən/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "The children are playing in the garden.",
+    "exampleTranslation": "Діти граються в саду."
+  },
+  {
+    "word": "Christmas",
+    "translation": "Різдво",
+    "transcription": "/ˈkrɪsməs/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Holidays",
+    "example": "We visit our family at Christmas.",
+    "exampleTranslation": "На Різдво ми відвідуємо свою родину."
+  },
+  {
+    "word": "cinema",
+    "translation": "кінотеатр; кіно",
+    "transcription": "/ˈsɪnəmə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Places",
+    "example": "We go to the cinema on Friday.",
+    "exampleTranslation": "У п'ятницю ми йдемо в кінотеатр."
+  },
+  {
+    "word": "circle",
+    "translation": "коло; круг",
+    "transcription": "/ˈsɜːkl/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Shapes",
+    "example": "Draw a big circle.",
+    "exampleTranslation": "Намалюй велике коло."
+  },
+  {
+    "word": "classmate",
+    "translation": "однокласник; одногрупник",
+    "transcription": "/ˈklɑːsmeɪt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "My classmate sits next to me.",
+    "exampleTranslation": "Мій однокласник сидить поруч зі мною."
+  },
+  {
+    "word": "cleaner",
+    "translation": "прибиральник; засіб для чищення",
+    "transcription": "/ˈkliːnə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "The cleaner works in our school.",
+    "exampleTranslation": "Прибиральник працює в нашій школі."
+  },
+  {
+    "word": "clear",
+    "translation": "чистий; зрозумілий; ясний",
+    "transcription": "/klɪə/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Adjectives",
+    "example": "The instructions are clear.",
+    "exampleTranslation": "Інструкції зрозумілі."
+  },
+  {
+    "word": "clever",
+    "translation": "розумний; кмітливий",
+    "transcription": "/ˈklevə/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Adjectives",
+    "example": "She is a clever student.",
+    "exampleTranslation": "Вона кмітлива студентка."
+  },
+  {
+    "word": "climb",
+    "translation": "підійматися; лазити",
+    "transcription": "/klaɪm/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Verbs",
+    "example": "They climb the mountain.",
+    "exampleTranslation": "Вони підіймаються на гору."
+  },
+  {
+    "word": "club",
+    "translation": "клуб; гурток",
+    "transcription": "/klʌb/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Places",
+    "example": "I am in a music club.",
+    "exampleTranslation": "Я відвідую музичний гурток."
+  },
+  {
+    "word": "coach",
+    "translation": "тренер",
+    "transcription": "/kəʊtʃ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "Our coach is very friendly.",
+    "exampleTranslation": "Наш тренер дуже привітний."
+  },
+  {
+    "word": "coast",
+    "translation": "узбережжя",
+    "transcription": "/kəʊst/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Nature",
+    "example": "We walk along the coast.",
+    "exampleTranslation": "Ми гуляємо вздовж узбережжя."
+  },
+  {
+    "word": "comb",
+    "translation": "гребінець",
+    "transcription": "/kəʊm/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Objects",
+    "example": "I need a comb for my hair.",
+    "exampleTranslation": "Мені потрібен гребінець для волосся."
+  },
+  {
+    "word": "comic",
+    "translation": "комікс; комічний",
+    "transcription": "/ˈkɒmɪk/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Entertainment",
+    "example": "He reads a comic every week.",
+    "exampleTranslation": "Він читає комікс щотижня."
+  },
+  {
+    "word": "copy",
+    "translation": "копіювати; копія",
+    "transcription": "/ˈkɒpi/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Verbs",
+    "example": "Please copy this sentence.",
+    "exampleTranslation": "Будь ласка, скопіюй це речення."
+  },
+  {
+    "word": "corner",
+    "translation": "кут; ріг",
+    "transcription": "/ˈkɔːnə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Places",
+    "example": "The shop is on the corner.",
+    "exampleTranslation": "Магазин знаходиться на розі."
+  },
+  {
+    "word": "cost",
+    "translation": "коштувати; вартість",
+    "transcription": "/kɒst/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Verbs",
+    "example": "How much does this book cost?",
+    "exampleTranslation": "Скільки коштує ця книга?"
+  },
+  {
+    "word": "cough",
+    "translation": "кашель; кашляти",
+    "transcription": "/kɒf/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Health",
+    "example": "I cough when I have a cold.",
+    "exampleTranslation": "Я кашляю, коли застуджений."
+  },
+  {
+    "word": "count",
+    "translation": "рахувати",
+    "transcription": "/kaʊnt/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Verbs",
+    "example": "Can you count to ten?",
+    "exampleTranslation": "Ти можеш порахувати до десяти?"
+  },
+  {
+    "word": "course",
+    "translation": "курс; навчальний курс",
+    "transcription": "/kɔːs/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "I have an English course.",
+    "exampleTranslation": "У мене є курс англійської мови."
+  },
+  {
+    "word": "cream",
+    "translation": "вершки; крем",
+    "transcription": "/kriːm/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "I like ice cream.",
+    "exampleTranslation": "Я люблю морозиво."
+  },
+  {
+    "word": "create",
+    "translation": "створювати",
+    "transcription": "/kriˈeɪt/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Verbs",
+    "example": "We create a new project.",
+    "exampleTranslation": "Ми створюємо новий проєкт."
+  },
+  {
+    "word": "cross",
+    "translation": "перетинати; хрест",
+    "transcription": "/krɒs/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Verbs",
+    "example": "Cross the street carefully.",
+    "exampleTranslation": "Обережно переходь вулицю."
+  },
+  {
+    "word": "cry",
+    "translation": "плакати",
+    "transcription": "/kraɪ/",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "category": "Verbs",
+    "example": "The baby is crying.",
+    "exampleTranslation": "Дитина плаче."
+  },
+  {
+    "word": "culture",
+    "translation": "культура",
+    "transcription": "/ˈkʌltʃə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "General",
+    "example": "I like learning about different cultures.",
+    "exampleTranslation": "Мені подобається дізнаватися про різні культури."
+  },
+  {
+    "word": "cupboard",
+    "translation": "шафа; кухонна шафка",
+    "transcription": "/ˈkʌbəd/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Objects",
+    "example": "The cups are in the cupboard.",
+    "exampleTranslation": "Чашки в шафці."
+  },
+  {
+    "word": "curtain",
+    "translation": "штора; завіса",
+    "transcription": "/ˈkɜːtn/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Objects",
+    "example": "Open the curtains, please.",
+    "exampleTranslation": "Відкрий штори, будь ласка."
+  },
+  {
+    "word": "cute",
+    "translation": "милий; симпатичний",
+    "transcription": "/kjuːt/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Adjectives",
+    "example": "Your dog is very cute.",
+    "exampleTranslation": "Твій собака дуже милий."
+  },
+  {
+    "word": "curry",
+    "translation": "карі; страва з карі",
+    "transcription": "/ˈkʌri/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "We have chicken curry for dinner.",
+    "exampleTranslation": "На вечерю в нас курка карі."
+  },
+  {
+    "word": "date",
+    "translation": "дата; побачення",
+    "transcription": "/deɪt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Time",
+    "example": "What is the date today?",
+    "exampleTranslation": "Яка сьогодні дата?"
+  },
+  {
+    "word": "December",
+    "translation": "грудень",
+    "transcription": "/dɪˈsembə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Months",
+    "example": "My birthday is in December.",
+    "exampleTranslation": "Мій день народження у грудні."
+  },
+  {
+    "word": "deep",
+    "translation": "глибокий",
+    "transcription": "/diːp/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Adjectives",
+    "example": "The water is very deep.",
+    "exampleTranslation": "Вода дуже глибока."
+  },
+  {
+    "word": "dentist",
+    "translation": "стоматолог",
+    "transcription": "/ˈdentɪst/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "I have an appointment with the dentist.",
+    "exampleTranslation": "У мене запис до стоматолога."
+  },
+  {
+    "word": "desk",
+    "translation": "письмовий стіл; парта",
+    "transcription": "/desk/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Objects",
+    "example": "My books are on the desk.",
+    "exampleTranslation": "Мої книги лежать на письмовому столі."
+  },
+  {
+    "word": "diary",
+    "translation": "щоденник",
+    "transcription": "/ˈdaɪəri/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Objects",
+    "example": "I write in my diary every evening.",
+    "exampleTranslation": "Я пишу у своєму щоденнику щовечора."
+  },
+  {
+    "word": "dictionary",
+    "translation": "словник",
+    "transcription": "/ˈdɪkʃənəri/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Education",
+    "example": "I use a dictionary to learn new words.",
+    "exampleTranslation": "Я використовую словник, щоб вивчати нові слова."
+  },
+  {
+    "word": "difficult",
+    "translation": "складний; важкий",
+    "transcription": "/ˈdɪfɪkəlt/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Adjectives",
+    "example": "This question is difficult.",
+    "exampleTranslation": "Це запитання складне."
+  },
+  {
+    "word": "dish",
+    "translation": "страва; тарілка",
+    "transcription": "/dɪʃ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Food",
+    "example": "This is my favourite dish.",
+    "exampleTranslation": "Це моя улюблена страва."
+  },
+  {
+    "word": "dollar",
+    "translation": "долар",
+    "transcription": "/ˈdɒlə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Money",
+    "example": "The book costs ten dollars.",
+    "exampleTranslation": "Книга коштує десять доларів."
+  },
+  {
+    "word": "dolphin",
+    "translation": "дельфін",
+    "transcription": "/ˈdɒlfɪn/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Animals",
+    "example": "The dolphin can swim very fast.",
+    "exampleTranslation": "Дельфін може дуже швидко плавати."
+  },
+  {
+    "word": "double",
+    "translation": "подвійний; удвічі більший",
+    "transcription": "/ˈdʌbl/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Adjectives",
+    "example": "We need a double room.",
+    "exampleTranslation": "Нам потрібен двомісний номер."
+  },
+  {
+    "word": "downstairs",
+    "translation": "внизу; на нижньому поверсі",
+    "transcription": "/ˌdaʊnˈsteəz/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "Places",
+    "example": "My parents are downstairs.",
+    "exampleTranslation": "Мої батьки внизу."
+  },
+  {
+    "word": "during",
+    "translation": "під час; протягом",
+    "transcription": "/ˈdjʊərɪŋ/",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "category": "Time",
+    "example": "I read during the break.",
+    "exampleTranslation": "Я читаю під час перерви."
+  },
+  {
+    "word": "DVD",
+    "translation": "DVD-диск",
+    "transcription": "/ˌdiː viː ˈdiː/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Technology",
+    "example": "We watched a film on DVD.",
+    "exampleTranslation": "Ми подивилися фільм на DVD."
+  },
+  {
+    "word": "each",
+    "translation": "кожен; кожна; кожне",
+    "transcription": "/iːtʃ/",
+    "partOfSpeech": "determiner",
+    "level": "A1",
+    "category": "General",
+    "example": "Each student has a book.",
+    "exampleTranslation": "Кожен студент має книгу."
+  },
+  {
+    "word": "ear",
+    "translation": "вухо",
+    "transcription": "/ɪə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Body",
+    "example": "My ear hurts.",
+    "exampleTranslation": "У мене болить вухо."
+  },
+  {
+    "word": "earth",
+    "translation": "Земля",
+    "transcription": "/ɜːθ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Nature",
+    "example": "The Earth goes around the Sun.",
+    "exampleTranslation": "Земля обертається навколо Сонця."
+  },
+  {
+    "word": "elephant",
+    "translation": "слон",
+    "transcription": "/ˈelɪfənt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Animals",
+    "example": "The elephant is a very big animal.",
+    "exampleTranslation": "Слон — дуже велика тварина."
+  },
+  {
+    "word": "else",
+    "translation": "ще; іще; інший",
+    "transcription": "/els/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "General",
+    "example": "Would you like anything else?",
+    "exampleTranslation": "Ти хотів би ще щось?"
+  },
+  {
+    "word": "empty",
+    "translation": "порожній",
+    "transcription": "/ˈempti/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Adjectives",
+    "example": "The glass is empty.",
+    "exampleTranslation": "Склянка порожня."
+  },
+  {
+    "word": "everybody",
+    "translation": "усі; кожен",
+    "transcription": "/ˈevribɒdi/",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "category": "People",
+    "example": "Everybody is happy today.",
+    "exampleTranslation": "Сьогодні всі щасливі."
+  },
+  {
+    "word": "everywhere",
+    "translation": "усюди; скрізь",
+    "transcription": "/ˈevriweə/",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "category": "General",
+    "example": "I looked everywhere for my keys.",
+    "exampleTranslation": "Я шукав свої ключі всюди."
+  },
+  {
+    "word": "exit",
+    "translation": "вихід",
+    "transcription": "/ˈeksɪt/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Places",
+    "example": "Where is the exit?",
+    "exampleTranslation": "Де вихід?"
+  },
+  {
+    "word": "extra",
+    "translation": "додатковий; зайвий",
+    "transcription": "/ˈekstrə/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Adjectives",
+    "example": "I need an extra chair.",
+    "exampleTranslation": "Мені потрібен додатковий стілець."
+  },
+  {
+    "word": "factory",
+    "translation": "фабрика; завод",
+    "transcription": "/ˈfæktəri/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Places",
+    "example": "My father works in a factory.",
+    "exampleTranslation": "Мій батько працює на заводі."
+  },
+  {
+    "word": "fair",
+    "translation": "справедливий; чесний",
+    "transcription": "/feə/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Adjectives",
+    "example": "That is a fair question.",
+    "exampleTranslation": "Це справедливе запитання."
+  },
+  {
+    "word": "famous",
+    "translation": "відомий; знаменитий",
+    "transcription": "/ˈfeɪməs/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Adjectives",
+    "example": "She is a famous singer.",
+    "exampleTranslation": "Вона відома співачка."
+  },
+  {
+    "word": "fan",
+    "translation": "шанувальник; вентилятор",
+    "transcription": "/fæn/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "People",
+    "example": "I am a fan of this football team.",
+    "exampleTranslation": "Я вболіваю за цю футбольну команду."
+  },
+  {
+    "word": "fantastic",
+    "translation": "чудовий; фантастичний",
+    "transcription": "/fænˈtæstɪk/",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "category": "Adjectives",
+    "example": "We had a fantastic day.",
+    "exampleTranslation": "У нас був чудовий день."
+  },
+  {
+    "word": "February",
+    "translation": "лютий",
+    "transcription": "/ˈfebruəri/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Months",
+    "example": "My birthday is in February.",
+    "exampleTranslation": "Мій день народження в лютому."
+  },
+  {
+    "word": "August",
+    "translation": "серпень",
+    "transcription": "/ˈɔːɡəst/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Months",
+    "example": "We go on holiday in August.",
+    "exampleTranslation": "Ми їдемо у відпустку в серпні."
+  },
+  {
+    "word": "September",
+    "translation": "вересень",
+    "transcription": "/sepˈtembə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Months",
+    "example": "School starts in September.",
+    "exampleTranslation": "Школа починається у вересні."
+  },
+  {
+    "word": "October",
+    "translation": "жовтень",
+    "transcription": "/ɒkˈtəʊbə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Months",
+    "example": "My birthday is in October.",
+    "exampleTranslation": "Мій день народження у жовтні."
+  },
+  {
+    "word": "November",
+    "translation": "листопад",
+    "transcription": "/nəʊˈvembə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Months",
+    "example": "It is cold in November.",
+    "exampleTranslation": "У листопаді холодно."
+  },
+  {
+    "word": "Friday",
+    "translation": "п'ятниця",
+    "transcription": "/ˈfraɪdeɪ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Days",
+    "example": "I have English on Friday.",
+    "exampleTranslation": "У мене англійська в п'ятницю."
+  },
+  {
+    "word": "Saturday",
+    "translation": "субота",
+    "transcription": "/ˈsætədeɪ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Days",
+    "example": "We play football on Saturday.",
+    "exampleTranslation": "Ми граємо у футбол у суботу."
+  },
+  {
+    "word": "Sunday",
+    "translation": "неділя",
+    "transcription": "/ˈsʌndeɪ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Days",
+    "example": "I visit my family on Sunday.",
+    "exampleTranslation": "Я відвідую свою родину в неділю."
+  },
+  {
+    "word": "Spring",
+    "translation": "весна",
+    "transcription": "/sprɪŋ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Seasons",
+    "example": "Flowers grow in spring.",
+    "exampleTranslation": "Навесні ростуть квіти."
+  },
+  {
+    "word": "Summer",
+    "translation": "літо",
+    "transcription": "/ˈsʌmə/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Seasons",
+    "example": "We swim in summer.",
+    "exampleTranslation": "Ми плаваємо влітку."
+  },
+  {
+    "word": "North",
+    "translation": "північ",
+    "transcription": "/nɔːθ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Directions",
+    "example": "The north of the country is cold.",
+    "exampleTranslation": "На півночі країни холодно."
+  },
+  {
+    "word": "South",
+    "translation": "південь",
+    "transcription": "/saʊθ/",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "category": "Directions",
+    "example": "The south of the country is warm.",
+    "exampleTranslation": "На півдні країни тепло."
+  },
+  {
+    "word": "three",
+    "translation": "три",
+    "transcription": "/θriː/",
+    "partOfSpeech": "number",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "I have three books.",
+    "exampleTranslation": "У мене є три книги."
+  },
+  {
+    "word": "six",
+    "translation": "шість",
+    "transcription": "/sɪks/",
+    "partOfSpeech": "number",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "She is six years old.",
+    "exampleTranslation": "Їй шість років."
+  },
+  {
+    "word": "seven",
+    "translation": "сім",
+    "transcription": "/ˈsevən/",
+    "partOfSpeech": "number",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "There are seven days in a week.",
+    "exampleTranslation": "У тижні сім днів."
+  },
+  {
+    "word": "nine",
+    "translation": "дев'ять",
+    "transcription": "/naɪn/",
+    "partOfSpeech": "number",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "The bus leaves at nine.",
+    "exampleTranslation": "Автобус відправляється о дев'ятій."
+  },
+  {
+    "word": "twelve",
+    "translation": "дванадцять",
+    "transcription": "/twelv/",
+    "partOfSpeech": "number",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "There are twelve months in a year.",
+    "exampleTranslation": "У році дванадцять місяців."
+  },
+  {
+    "word": "thirteen",
+    "translation": "тринадцять",
+    "transcription": "/ˌθɜːˈtiːn/",
+    "partOfSpeech": "number",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "My brother is thirteen years old.",
+    "exampleTranslation": "Моєму братові тринадцять років."
+  },
+  {
+    "word": "sixteen",
+    "translation": "шістнадцять",
+    "transcription": "/ˌsɪkˈstiːn/",
+    "partOfSpeech": "number",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "The room has sixteen chairs.",
+    "exampleTranslation": "У кімнаті шістнадцять стільців."
+  },
+  {
+    "word": "seventeen",
+    "translation": "сімнадцять",
+    "transcription": "/ˌsevənˈtiːn/",
+    "partOfSpeech": "number",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "There are seventeen students in the class.",
+    "exampleTranslation": "У класі сімнадцять учнів."
+  },
+  {
+    "word": "nineteen",
+    "translation": "дев'ятнадцять",
+    "transcription": "/ˌnaɪnˈtiːn/",
+    "partOfSpeech": "number",
+    "level": "A1",
+    "category": "Numbers",
+    "example": "The bus arrives in nineteen minutes.",
+    "exampleTranslation": "Автобус прибуде через дев'ятнадцять хвилин."
+  }
+]
